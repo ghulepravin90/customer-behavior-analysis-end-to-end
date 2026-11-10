@@ -1,0 +1,1501 @@
+Customer_ID,Age,Gender,Item_Purchased,Category,Purchase_Amount,Location,Size,Color,Season,Review_Rating,Subscription_Status,Shipping_Type,Discount_Applied,Promo_Code_Used,Previous_Purchases,Payment_Method,Frequency_of_Purchases
+CUST-0001,35,Female,Running Shoes,Footwear, $143.12 ,Florida,M,Black,Summer,5.0,No,Standard,No,No,13,Cash,Quarterly
+CUST-0002,66,male,T-Shirt,Clothing,68.69,New York,XL,White,Fall,5.0,No,Express,Yes,Yes,1,PayPal,Weekly
+CUST-0003,41,Female,Belt,Accessories,113.35,Arizona,N/A,Gray,Summer,4.4,No,Next Day Air,No,No,7,Credit Card,Bi-Weekly
+CUST-0004,43,male,Jeans,Clothing,130.01,Colorado,XL,Navy,Fall,3.8,No,Standard,No,No,15,PayPal,Annually
+CUST-0005,25,Female,Sandals,Footwear,100.79,California,S,Blue,Fall,2.5,Yes,Standard,No,No,7,PayPal,Annually
+CUST-0006,37,Other,Face Serum,Beauty & Grooming,103.02,North Carolina,N/A,Olive,Winter,1.4,No,Free Shipping,Yes,Yes,1,Cash,Quarterly
+CUST-0007,52,Other,Running Shoes,Footwear,182.29,Georgia,M,Blue,Winter,5.0,No,2-Day Shipping,No,No,8,Venmo,Annually
+CUST-0008,22,FEMALE,Jeans,Clothing,32.75,Georgia,M,Brown,Summer,5.0,Yes,Standard,No,No,6,Credit Card,Weekly
+CUST-0009,69,Other,Jeans,Clothing,47.03,New York,XL,White,Spring,4.7,No,2-Day Shipping,No,No,23,Debit Card,Bi-Weekly
+CUST-0010,28,female,Jacket,Clothing,55.50,Georgia,XL,Navy,Summer,4.0,No,Express,No,No,43,Debit Card,Annually
+CUST-0011,21,MALE,Shorts,Clothing,46.37,Florida,N/A,Black,Spring,4.7,No,Standard,Yes,Yes,12,Cash,Monthly
+CUST-0012,22,Male,Tablet Case,Electronics,89.35,New York,N/A,Gray,Fall,4.5,No,Free Shipping,No,No,1,Cash,Annually
+CUST-0013,26,male,T-Shirt,Clothing,110.38,Illinois,N/A,Brown,Fall,5.0,Yes,Express,Yes,Yes,3,PayPal,Quarterly
+CUST-0014,18,Male,Dress,Clothing,128.95,Illinois,L,Black,Fall,3.2,No,Express,No,No,6,PayPal,Bi-Weekly
+CUST-0015,69,Female,Headphones,Electronics,139.99,Florida,N/A,Blue,Summer,5.0,No,Standard,No,No,39,Apple Pay,Monthly
+CUST-0016,32,Male,Sandals,Footwear,170.33,Georgia,L,Black,Spring,5.0,Yes,2-Day Shipping,Yes,Yes,3,Debit Card,Annually
+CUST-0017,54,Female,Backpack,Accessories,112.19,Colorado,N/A,Gray,Fall,4.8,No,Next Day Air,No,No,34,Venmo,Monthly
+CUST-0018,62,male,Skincare Set,Beauty & Grooming,35.66,Pennsylvania,N/A,Black,Fall,4.5,No,Next Day Air,Yes,Yes,7,Cash,Bi-Weekly
+CUST-0019,60,FEMALE,Moisturizer,Beauty & Grooming,92.59,California,N/A,Gray,Winter,4.0,No,2-Day Shipping,No,No,20,PayPal,Bi-Weekly
+CUST-0020, -5 ,Other,Shorts,Clothing,73.89,New York,XL,Navy,Winter,4.7,No,2-Day Shipping,No,No,5,Debit Card,Annually
+CUST-0021,48,female,Sunglasses,Accessories,96.66,Arizona,N/A,Blue,Summer,3.4,No,Standard,Yes,Yes,31,Credit Card,Quarterly
+CUST-0022,44,Male,Sandals,Footwear,156.62,Ohio,S,Olive,Fall,5.0,No,Free Shipping,No,No,3,Debit Card,Quarterly
+CUST-0023,,male,Smartwatch,Electronics,171.20,Colorado,N/A,Black,Spring,4.2,No,Standard,Yes,Yes,20,Apple Pay,Quarterly
+CUST-0024,19,FEMALE,Perfume,Beauty & Grooming,78.66,Florida,N/A,Gray,Spring,4.2,Yes,Next Day Air,No,No,7,Apple Pay,Bi-Weekly
+CUST-0025,63,Male,Boots,Footwear,48.72,Arizona,M,White,Summer,2.4,No,Next Day Air,Yes,No,21,Cash,Monthly
+CUST-0026,18,Other,Bluetooth Speaker,Electronics,246.32,Arizona,N/A,Blue,Winter,4.8,No,Standard,Yes,No,7,Debit Card,Annually
+CUST-0027,19,female,Sunglasses,Accessories,42.13,Georgia,N/A,Black,Summer,2.8,No,Express,Yes,Yes,8,Credit Card,Monthly
+CUST-0028,37,FEMALE,Moisturizer,Beauty & Grooming,49.77,Illinois,N/A,Blue,Fall,3.8,Yes,Standard,No,No,14,Cash,Quarterly
+CUST-0029,66,MALE,Moisturizer,Beauty & Grooming,47.20,Texas,N/A,Blue,Spring,5.0,No,2-Day Shipping,No,No,8,Venmo,Monthly
+CUST-0030,29,Male,Watch,Accessories,66.63,North Carolina,N/A,Blue,Spring,5.0,No,Express,No,No,4,Debit Card,Quarterly
+CUST-0031,45,male,Face Serum,Beauty & Grooming,76.30,New York,N/A,Navy,Summer,3.0,Yes,Express,No,No,17,Cash,Monthly
+CUST-0032,61,Female,Hat,Accessories,35.77,Illinois,N/A,Navy,Spring,2.4,No,Free Shipping,No,No,3,Cash,Quarterly
+CUST-0033,49,female,Sweater,Clothing,29.58,North Carolina,N/A,Black,Fall,4.2,No,Next Day Air,No,No,43,Debit Card,Quarterly
+CUST-0034,44,male,Hat,Accessories,58.22,Georgia,N/A,Black,Winter,2.4,No,2-Day Shipping,Yes,Yes,5,Debit Card,Quarterly
+CUST-0035,57,Other,Bluetooth Speaker,Electronics,271.56,New York,N/A,Black,Summer,5.0,No,Express,Yes,No,1,Cash,Bi-Weekly
+CUST-0036,50,FEMALE,Watch,Accessories,40.59,Georgia,N/A,Navy,Spring,3.5,No,Free Shipping,Yes,Yes,5,Cash,Quarterly
+CUST-0037,48,male,Scarf,Accessories,112.95,Pennsylvania,N/A,Gray,Winter,1.8,No,2-Day Shipping,Yes,No,2,Debit Card,Weekly
+CUST-0038,39,Other,Shorts,Clothing,122.18,Texas,S,Brown,Fall,4.8,No,Standard,Yes,Yes,6,Cash,Quarterly
+CUST-0039,22,Female,Sunglasses,Accessories,25.34,Arizona,N/A,Blue,Spring,1.0,No,Express,Yes,Yes,2,PayPal,Weekly
+CUST-0040,61,Female,Tablet Case,Electronics,100.11,Illinois,N/A,Navy,Spring,4.4,No,Standard,No,No,3,PayPal,Quarterly
+CUST-0041,42,MALE,Scarf,Accessories, $17.30 ,Colorado,N/A,Black,Winter,5.0,No,Standard,No,No,16,Cash,Bi-Weekly
+CUST-0042,59,Male,Watch,Accessories,28.80,Florida,N/A,Navy,Fall,4.4,No,Standard,No,No,6,Apple Pay,Weekly
+CUST-0043,66,Female,Tablet Case,Electronics,171.83,Colorado,N/A,Blue,Winter,5.0,Yes,Standard,Yes,No,2,Cash,Weekly
+CUST-0044,62,male,Headphones,Electronics,160.62,Texas,N/A,Red,Winter,4.8,No,Express,No,No,6,Credit Card,Quarterly
+CUST-0045,35,Male,Sunglasses,Accessories,104.82,Colorado,N/A,Olive,Spring,4.2,No,2-Day Shipping,No,No,31,Cash,Annually
+CUST-0046,39,Female,Loafers,Footwear,165.32,Texas,N/A,Black,Fall,5.0,No,Express,No,No,25,PayPal,Weekly
+CUST-0047,55,male,Jeans,Clothing,55.52,Washington,N/A,White,Winter,4.7,Yes,Free Shipping,No,No,1,Credit Card,Quarterly
+CUST-0048,24,female,Headphones,Electronics,67.18,Arizona,N/A,Olive,Winter,5.0,No,Express,No,No,14,Debit Card,Quarterly
+CUST-0049,70,female,Bluetooth Speaker,Electronics,100.00,Ohio,N/A,White,Spring,5.0,No,Free Shipping,Yes,Yes,42,Venmo,Monthly
+CUST-0050,60,Other,Headphones,Electronics,182.37,Florida,N/A,White,Fall,5.0,Yes,Standard,Yes,Yes,5,Venmo,Annually
+CUST-0051,,FEMALE,Backpack,Accessories,47.44,North Carolina,N/A,Red,Spring,3.8,No,Standard,No,No,2,Apple Pay,Monthly
+CUST-0052,54,MALE,T-Shirt,Clothing,42.89,North Carolina,XL,Red,Fall,3.7,Yes,Express,Yes,Yes,1,PayPal,Quarterly
+CUST-0053,31,male,Running Shoes,Footwear,86.97,Georgia,M,Olive,Spring,4.8,Yes,Standard,No,No,5,Debit Card,Quarterly
+CUST-0054,38,Female,Hair Dryer,Beauty & Grooming,41.90,Georgia,N/A,White,Winter,5.0,No,Standard,Yes,Yes,41,PayPal,Monthly
+CUST-0055,59,Other,Running Shoes,Footwear,82.12,Colorado,XL,Brown,Winter,4.7,No,2-Day Shipping,Yes,No,23,Debit Card,Monthly
+CUST-0056,40,MALE,Hoodie,Clothing,78.10,New York,N/A,Red,Winter,4.8,No,Express,No,No,23,Venmo,Bi-Weekly
+CUST-0057,69,Other,Hat,Accessories,19.11,North Carolina,N/A,Navy,Fall,4.4,No,Free Shipping,No,No,45,Cash,Monthly
+CUST-0058,61,female,Belt,Accessories,110.17,Texas,N/A,Olive,Fall,5.0,No,Standard,No,No,42,Debit Card,Monthly
+CUST-0059,65,FEMALE,Perfume,Beauty & Grooming,36.22,Ohio,N/A,Gray,Summer,5.0,Yes,Free Shipping,Yes,No,1,Cash,Monthly
+CUST-0060,56,female,Running Shoes,Footwear,145.46,Washington,M,Brown,Fall,5.0,Yes,Standard,No,No,2,Apple Pay,Annually
+CUST-0061,36,Other,Tablet Case,Electronics,239.32,Colorado,N/A,Brown,Fall,4.0,No,Express,Yes,Yes,39,Venmo,Bi-Weekly
+CUST-0062,32,Other,Wireless Charger,Electronics,130.36,Florida,N/A,Black,Fall,5.0,No,Free Shipping,Yes,Yes,2,Cash,Quarterly
+CUST-0063, -5 ,Male,Hoodie,Clothing,49.80,Florida,L,White,Spring,3.8,No,Express,Yes,No,24,Venmo,Bi-Weekly
+CUST-0064,18,MALE,Sunglasses,Accessories,85.16,Georgia,N/A,Black,Winter,5.0,No,2-Day Shipping,Yes,Yes,11,Venmo,Monthly
+CUST-0065,39,Other,Sandals,Footwear,114.39,California,L,Gray,Spring,5.0,No,Standard,Yes,No,14,Apple Pay,Monthly
+CUST-0066,59,male,Backpack,Accessories,57.00,Texas,N/A,Brown,Winter,4.7,Yes,Standard,No,No,2,Venmo,Monthly
+CUST-0067,60,male,Watch,Accessories,87.43,Washington,N/A,Red,Fall,4.0,Yes,Next Day Air,Yes,No,2,Venmo,Quarterly
+CUST-0068,67,FEMALE,Belt,Accessories,78.53,New York,N/A,Navy,Fall,4.8,No,2-Day Shipping,Yes,Yes,1,Apple Pay,Monthly
+CUST-0069,57,male,Smartwatch,Electronics,264.16,Colorado,N/A,Olive,Fall,5.0,No,2-Day Shipping,No,No,6,PayPal,Monthly
+CUST-0070,30,Other,Running Shoes,Footwear,48.81,North Carolina,S,White,Fall,4.8,No,Express,No,No,18,Cash,Weekly
+CUST-0071,40,Female,Face Serum,Beauty & Grooming,24.99,Texas,N/A,Blue,Summer,3.8,Yes,2-Day Shipping,No,No,14,Cash,Annually
+CUST-0072,57,MALE,Sweater,Clothing,98.71,Washington,N/A,Black,Spring,2.8,No,Standard,Yes,Yes,17,Cash,Monthly
+CUST-0073,61,female,Watch,Accessories,61.16,Washington,N/A,Olive,Fall,5.0,No,Express,Yes,Yes,39,PayPal,Bi-Weekly
+CUST-0074,42,Other,Hair Dryer,Beauty & Grooming,71.99,Texas,N/A,Brown,Winter,4.4,No,Standard,Yes,Yes,1,Credit Card,Monthly
+CUST-0075,59,FEMALE,Wireless Charger,Electronics,260.03,Washington,N/A,Black,Winter,2.7,Yes,Express,Yes,Yes,11,PayPal,Weekly
+CUST-0076,39,MALE,Sunglasses,Accessories,67.51,Ohio,N/A,Brown,Summer,4.7,Yes,2-Day Shipping,Yes,Yes,5,Apple Pay,Annually
+CUST-0077,63,MALE,Watch,Accessories,85.75,Arizona,N/A,Black,Winter,3.8,No,Free Shipping,No,No,2,Venmo,Annually
+CUST-0078,70,FEMALE,Sneakers,Footwear,146.58,Florida,XL,Brown,Spring,5.0,Yes,Standard,No,No,13,Debit Card,Annually
+CUST-0079,67,Other,Scarf,Accessories,44.30,Illinois,N/A,Gray,Winter,4.4,No,2-Day Shipping,No,No,5,Debit Card,Quarterly
+CUST-0080,69,Female,Backpack,Accessories,51.37,Florida,N/A,Blue,Fall,3.7,No,Standard,Yes,No,11,Debit Card,Monthly
+CUST-0081,67,Female,Sweater,Clothing,137.46,Illinois,L,Blue,Spring,5.0,No,Standard,No,No,13,Debit Card,Bi-Weekly
+CUST-0082,43,Other,Smartwatch,Electronics,258.57,New York,N/A,Olive,Fall,4.8,No,Express,No,No,2,Credit Card,Monthly
+CUST-0083,34,FEMALE,Sneakers,Footwear,159.66,Pennsylvania,XL,Olive,Spring,4.0,Yes,Standard,Yes,Yes,16,Apple Pay,Monthly
+CUST-0084,34,FEMALE,Hat,Accessories,63.87,Arizona,N/A,Blue,Spring,4.4,No,Standard,No,No,5,Apple Pay,Quarterly
+CUST-0085,66,MALE,Running Shoes,Footwear,131.39,North Carolina,S,Black,Summer,4.2,Yes,Free Shipping,No,No,4,Credit Card,Annually
+CUST-0086,26,MALE,Bluetooth Speaker,Electronics,113.58,California,N/A,Gray,Spring,1.4,No,Express,Yes,No,3,Debit Card,Bi-Weekly
+CUST-0087,64,FEMALE,Wireless Charger,Electronics,266.23,Colorado,N/A,Navy,Fall,2.7,No,Standard,No,No,3,Debit Card,Annually
+CUST-0088,32,Female,Wireless Charger,Electronics,230.20,North Carolina,N/A,Black,Summer,3.0,No,Express,No,No,9,Debit Card,Quarterly
+CUST-0089,67,Male,Loafers,Footwear,78.95,Washington,M,Blue,Summer,5.0,Yes,Standard,Yes,No,6,Cash,Quarterly
+CUST-0090,40,FEMALE,Tablet Case,Electronics,131.00,Florida,N/A,Blue,Summer,5.0,No,2-Day Shipping,No,No,32,Apple Pay,Bi-Weekly
+CUST-0091,46,Other,Backpack,Accessories, $20.41 ,New York,N/A,Gray,Summer,4.4,No,2-Day Shipping,Yes,Yes,7,Debit Card,Bi-Weekly
+CUST-0092,43,Female,Moisturizer,Beauty & Grooming,43.54,Ohio,N/A,Brown,Spring,5.0,No,Free Shipping,No,No,15,Cash,Bi-Weekly
+CUST-0093,,MALE,Face Serum,Beauty & Grooming,71.28,Georgia,N/A,Olive,Fall,5.0,No,Next Day Air,No,No,50,Apple Pay,Bi-Weekly
+CUST-0094,29,MALE,Sweater,Clothing,28.89,Colorado,M,White,Summer,1.7,No,Standard,No,No,6,Debit Card,Weekly
+CUST-0095,,MALE,Headphones,Electronics,108.11,Pennsylvania,N/A,Navy,Spring,5.0,Yes,Standard,No,No,20,Credit Card,Monthly
+CUST-0096,33,FEMALE,Boots,Footwear,167.94,Pennsylvania,XL,Brown,Spring,4.8,Yes,Express,No,No,7,Credit Card,Annually
+CUST-0097,62,MALE,Wireless Charger,Electronics, $264.32 ,Washington,N/A,Black,Summer,4.8,No,2-Day Shipping,Yes,Yes,6,Venmo,Monthly
+CUST-0098,68,FEMALE,Sweater,Clothing,110.73,North Carolina,N/A,Red,Fall,1.4,No,Express,Yes,Yes,20,Credit Card,Annually
+CUST-0099,22,Male,Sunglasses,Accessories,31.20,Illinois,N/A,Brown,Fall,5.0,Yes,Standard,No,No,8,Credit Card,Monthly
+CUST-0100,68,male,Headphones,Electronics,264.79,North Carolina,N/A,Navy,Winter,3.4,No,Express,Yes,Yes,1,Apple Pay,Monthly
+CUST-0101,49,MALE,Skincare Set,Beauty & Grooming,95.75,Washington,N/A,Brown,Fall,4.8,No,Standard,Yes,No,20,Apple Pay,Monthly
+CUST-0102,54,Other,Boots,Footwear,163.39,Georgia,M,Black,Winter,5.0,No,Standard,No,No,4,Cash,Quarterly
+CUST-0103,34,FEMALE,Sandals,Footwear,55.72,Arizona,XL,Black,Fall,5.0,No,2-Day Shipping,Yes,Yes,9,Venmo,Quarterly
+CUST-0104,68,female,T-Shirt,Clothing,36.34,Washington,XL,Brown,Summer,4.0,No,Standard,No,No,48,PayPal,Monthly
+CUST-0105,31,MALE,Wireless Charger,Electronics,116.32,New York,N/A,Black,Fall,4.8,No,2-Day Shipping,No,No,3,Venmo,Quarterly
+CUST-0106,43,FEMALE,Running Shoes,Footwear,107.66,Pennsylvania,S,Gray,Summer,3.8,No,Standard,Yes,No,35,PayPal,Quarterly
+CUST-0107,49,MALE,Scarf,Accessories,26.99,Colorado,N/A,Blue,Spring,4.4,Yes,Standard,Yes,Yes,12,Venmo,Quarterly
+CUST-0108,52,FEMALE,Loafers,Footwear,86.88,California,XL,Navy,Summer,5.0,No,Express,No,No,4,PayPal,Weekly
+CUST-0109,32,male,Hoodie,Clothing,50.86,Georgia,S,White,Fall,5.0,No,Free Shipping,No,No,21,Credit Card,Bi-Weekly
+CUST-0110,46,male,Backpack,Accessories,96.44,Washington,N/A,Red,Summer,4.2,No,Free Shipping,No,No,2,Apple Pay,Monthly
+CUST-0111,50,FEMALE,Jeans,Clothing,135.72,Texas,M,Navy,Fall,5.0,No,Standard,No,No,10,Cash,Weekly
+CUST-0112,62,male,Bluetooth Speaker,Electronics,221.84,Colorado,N/A,Olive,Spring,5.0,Yes,Express,Yes,Yes,12,Venmo,Quarterly
+CUST-0113,66,Male,T-Shirt,Clothing,97.01,Pennsylvania,M,Navy,Fall,3.4,Yes,Express,Yes,Yes,17,Cash,Bi-Weekly
+CUST-0114,24,Male,Sandals,Footwear,131.08,New York,XL,Navy,Winter,2.5,Yes,Free Shipping,Yes,Yes,12,Cash,Bi-Weekly
+CUST-0115,57,FEMALE,Sandals,Footwear,75.89,Florida,S,White,Summer,5.0,No,Express,No,No,10,PayPal,Annually
+CUST-0116,36,Other,Shorts,Clothing,122.41,Colorado,S,Gray,Winter,4.2,No,Next Day Air,No,No,3,PayPal,Quarterly
+CUST-0117,41,MALE,Sandals,Footwear, $156.70 ,California,XL,Blue,Winter,4.5,Yes,Express,No,No,24,PayPal,Bi-Weekly
+CUST-0118,58,Other,Hoodie,Clothing,105.35,Ohio,N/A,Black,Fall,4.8,No,Standard,No,No,19,Venmo,Annually
+CUST-0119,28,male,Boots,Footwear,62.12,Illinois,N/A,White,Winter,4.4,Yes,Free Shipping,Yes,Yes,6,Cash,Weekly
+CUST-0120,20,Other,Jeans,Clothing, $30.29 ,Arizona,XL,Gray,Fall,3.8,No,Free Shipping,No,No,46,Credit Card,Bi-Weekly
+CUST-0121,20,female,Jacket,Clothing,124.59,Illinois,N/A,Blue,Summer,4.7,No,2-Day Shipping,No,No,7,PayPal,Bi-Weekly
+CUST-0122,,female,Jeans,Clothing,87.28,Pennsylvania,L,White,Summer,4.2,No,2-Day Shipping,No,No,33,Credit Card,Weekly
+CUST-0123,51,female,Watch,Accessories,25.04,North Carolina,N/A,Black,Winter,4.2,Yes,Standard,Yes,No,3,Debit Card,Monthly
+CUST-0124,26,Other,Perfume,Beauty & Grooming,68.23,Florida,N/A,Brown,Fall,4.0,Yes,Free Shipping,Yes,No,18,PayPal,Weekly
+CUST-0125,43,MALE,Dress,Clothing,59.37,Georgia,M,White,Winter,2.2,Yes,Standard,No,No,20,Apple Pay,Weekly
+CUST-0126,70,Male,T-Shirt,Clothing,47.74,New York,S,Brown,Spring,3.7,No,Free Shipping,No,No,19,PayPal,Bi-Weekly
+CUST-0127,27,Male,Face Serum,Beauty & Grooming,63.11,Pennsylvania,N/A,Navy,Winter,3.7,Yes,2-Day Shipping,No,No,37,Cash,Monthly
+CUST-0128,40,MALE,Moisturizer,Beauty & Grooming,100.62,California,N/A,Brown,Fall,5.0,No,Standard,No,No,6,Credit Card,Bi-Weekly
+CUST-0129,42,male,Running Shoes,Footwear,91.11,Washington,N/A,Navy,Summer,5.0,No,Standard,Yes,Yes,23,Credit Card,Monthly
+CUST-0130,26,male,Boots,Footwear,66.42,Washington,S,Olive,Winter,4.4,No,Standard,Yes,No,6,Apple Pay,Bi-Weekly
+CUST-0131,57,Other,Sunglasses,Accessories,54.73,California,N/A,Red,Spring,3.4,No,2-Day Shipping,Yes,Yes,10,PayPal,Monthly
+CUST-0132,23,Other,Watch,Accessories,87.78,California,N/A,Red,Winter,5.0,No,Express,Yes,Yes,40,Venmo,Bi-Weekly
+CUST-0133,20,male,Hoodie,Clothing,55.03,New York,L,Brown,Spring,4.8,Yes,2-Day Shipping,Yes,Yes,16,Cash,Monthly
+CUST-0134,43,MALE,Hair Dryer,Beauty & Grooming,79.58,Florida,N/A,White,Spring,3.8,No,Standard,No,No,23,Cash,Monthly
+CUST-0135,29,male,Wireless Charger,Electronics,102.17,Texas,N/A,White,Spring,4.7,No,Free Shipping,Yes,Yes,5,Cash,Quarterly
+CUST-0136,37,Male,Headphones,Electronics,207.77,Ohio,N/A,Navy,Summer,5.0,Yes,Express,No,No,6,PayPal,Annually
+CUST-0137,69,Male,Jacket,Clothing, $88.98 ,Arizona,N/A,Red,Spring,4.2,No,Next Day Air,No,No,28,Venmo,Weekly
+CUST-0138,40,female,Watch,Accessories,64.67,Colorado,N/A,Red,Spring,4.4,No,Standard,No,No,18,Apple Pay,Monthly
+CUST-0139,62,FEMALE,Shorts,Clothing,51.22,North Carolina,S,Gray,Winter,3.5,No,Free Shipping,No,No,2,Credit Card,Monthly
+CUST-0140,67,Other,Face Serum,Beauty & Grooming,42.45,Washington,N/A,Gray,Fall,4.5,No,Next Day Air,Yes,Yes,2,Debit Card,Annually
+CUST-0141,34,FEMALE,Hoodie,Clothing,28.16,Florida,M,Blue,Winter,4.8,Yes,2-Day Shipping,No,No,16,Venmo,Monthly
+CUST-0142,35,female,Wireless Charger,Electronics,167.76,California,N/A,Olive,Fall,4.0,No,Standard,Yes,Yes,6,Apple Pay,Bi-Weekly
+CUST-0143,21,Other,Hair Dryer,Beauty & Grooming,109.77,Pennsylvania,N/A,Red,Winter,5.0,No,Next Day Air,Yes,No,7,Debit Card,Monthly
+CUST-0144,60,MALE,Boots,Footwear,63.55,Colorado,L,White,Summer,4.8,No,Express,No,No,4,Credit Card,Quarterly
+CUST-0145,55,MALE,Jacket,Clothing,127.28,Texas,M,Gray,Fall,4.7,No,2-Day Shipping,Yes,No,27,Debit Card,Monthly
+CUST-0146,58,Male,Jacket,Clothing,56.46,New York,M,Red,Winter,4.5,No,Standard,Yes,Yes,35,Venmo,Bi-Weekly
+CUST-0147,,Male,Running Shoes,Footwear,94.93,California,L,Blue,Winter,5.0,No,Express,No,No,40,Apple Pay,Bi-Weekly
+CUST-0148,69,female,Jeans,Clothing,50.80,Arizona,S,Red,Fall,5.0,Yes,2-Day Shipping,No,No,11,Debit Card,Quarterly
+CUST-0149,48,FEMALE,Running Shoes,Footwear,136.40,North Carolina,M,Red,Spring,4.7,Yes,Standard,Yes,Yes,33,Venmo,Bi-Weekly
+CUST-0150,28,Male,Hair Dryer,Beauty & Grooming,21.15,New York,N/A,Brown,Summer,5.0,Yes,Free Shipping,No,No,3,Apple Pay,Quarterly
+CUST-0151,20,Other,Belt,Accessories,92.55,Texas,N/A,Navy,Fall,4.5,No,Standard,No,No,11,Debit Card,Quarterly
+CUST-0152,42,FEMALE,Bluetooth Speaker,Electronics,212.52,Texas,N/A,White,Winter,5.0,No,Next Day Air,Yes,Yes,12,Debit Card,Quarterly
+CUST-0153,20,Male,Hat,Accessories,86.18,Colorado,N/A,Olive,Spring,4.8,Yes,Standard,No,No,5,Venmo,Weekly
+CUST-0154,,Female,Hair Dryer,Beauty & Grooming,41.68,California,N/A,Gray,Winter,4.2,Yes,Express,No,No,40,Debit Card,Monthly
+CUST-0155,59,Male,Jacket,Clothing,72.42,Illinois,N/A,Gray,Winter,5.0,No,Free Shipping,No,No,5,Debit Card,Monthly
+CUST-0156,66,FEMALE,Sneakers,Footwear,165.33,California,M,Brown,Summer,5.0,No,Standard,No,No,37,PayPal,Quarterly
+CUST-0157,39,Male,Headphones,Electronics,231.90,Georgia,N/A,Navy,Winter,1.8,Yes,2-Day Shipping,No,No,2,Cash,Annually
+CUST-0158,24,female,Face Serum,Beauty & Grooming,102.43,Illinois,N/A,Red,Fall,5.0,No,Standard,No,No,7,Cash,Annually
+CUST-0159,53,FEMALE,Running Shoes,Footwear,148.59,Texas,N/A,Olive,Spring,5.0,No,Next Day Air,No,No,7,Venmo,Monthly
+CUST-0160,18,MALE,T-Shirt,Clothing,68.80,Colorado,L,Navy,Spring,4.4,Yes,Express,Yes,Yes,5,PayPal,Annually
+CUST-0161,68,Other,Hat,Accessories,55.69,Georgia,N/A,Black,Spring,5.0,No,Free Shipping,No,No,6,Cash,Monthly
+CUST-0162,56,Female,Boots,Footwear,187.60,California,XL,Blue,Fall,3.7,No,Standard,No,No,18,Venmo,Weekly
+CUST-0163,60,male,Tablet Case,Electronics,168.98,Georgia,N/A,Navy,Winter,4.5,Yes,Standard,Yes,Yes,24,Debit Card,Annually
+CUST-0164,18,Male,Watch,Accessories,111.45,Pennsylvania,N/A,White,Winter,3.8,No,2-Day Shipping,No,No,4,Debit Card,Weekly
+CUST-0165,38,MALE,T-Shirt,Clothing,44.25,Florida,XL,White,Summer,4.8,No,Free Shipping,No,No,12,Credit Card,Quarterly
+CUST-0166,22,Male,Boots,Footwear,128.37,Pennsylvania,L,Black,Winter,4.7,Yes,Free Shipping,Yes,No,27,Apple Pay,Annually
+CUST-0167,37,MALE,Hoodie,Clothing,113.01,Texas,XL,Blue,Summer,4.8,No,2-Day Shipping,Yes,No,26,Credit Card,Annually
+CUST-0168,23,male,Boots,Footwear,176.32,Illinois,M,White,Summer,4.7,No,Free Shipping,No,No,5,Credit Card,Monthly
+CUST-0169,30,FEMALE,Hair Dryer,Beauty & Grooming,45.66,Florida,N/A,Olive,Winter,4.7,No,Next Day Air,Yes,Yes,2,Credit Card,Monthly
+CUST-0170,65,FEMALE,Wireless Charger,Electronics,258.86,Illinois,N/A,Brown,Spring,3.7,Yes,Standard,No,No,10,Cash,Weekly
+CUST-0171,58,Male,Face Serum,Beauty & Grooming,68.91,Ohio,N/A,Navy,Fall,4.7,No,Standard,No,No,24,Credit Card,Bi-Weekly
+CUST-0172,57,FEMALE,Loafers,Footwear,68.09,Arizona,XL,Olive,Spring,3.5,Yes,Standard,Yes,Yes,4,Debit Card,Quarterly
+CUST-0173,59,male,Dress,Clothing,136.37,Pennsylvania,XL,Olive,Spring,4.5,No,Standard,Yes,No,5,Credit Card,Annually
+CUST-0174,32,Male,Moisturizer,Beauty & Grooming,30.65,Washington,N/A,White,Winter,4.5,Yes,Standard,No,No,26,PayPal,Annually
+CUST-0175,50,Male,Skincare Set,Beauty & Grooming,73.94,California,N/A,Blue,Spring,3.7,No,Free Shipping,Yes,No,7,PayPal,Annually
+CUST-0176,64,FEMALE,Watch,Accessories,54.71,Georgia,N/A,Red,Summer,4.2,No,Next Day Air,Yes,No,23,Cash,Bi-Weekly
+CUST-0177,18,Other,Tablet Case,Electronics,144.38,Pennsylvania,N/A,Olive,Spring,4.4,No,Standard,No,No,4,Apple Pay,Bi-Weekly
+CUST-0178,,FEMALE,Sweater,Clothing,85.09,New York,M,Red,Fall,3.7,No,Express,Yes,Yes,23,PayPal,Monthly
+CUST-0179,37,MALE,Hat,Accessories,105.70,Texas,N/A,White,Summer,4.4,No,Next Day Air,No,No,37,Cash,Weekly
+CUST-0180,48,MALE,Headphones,Electronics,44.63,North Carolina,N/A,Blue,Spring,5.0,No,Express,Yes,Yes,9,Venmo,Annually
+CUST-0181,28,FEMALE,Hoodie,Clothing,52.51,Pennsylvania,XL,Gray,Spring,5.0,No,Express,No,No,3,Apple Pay,Bi-Weekly
+CUST-0182,43,MALE,Hoodie,Clothing,45.13,Georgia,L,Blue,Winter,5.0,No,Standard,Yes,No,7,Credit Card,Quarterly
+CUST-0183,58,Other,Running Shoes,Footwear,104.80,Illinois,S,Red,Fall,2.2,No,Express,No,No,6,PayPal,Quarterly
+CUST-0184,33,Other,Sunglasses,Accessories,102.82,New York,N/A,Brown,Spring,5.0,No,Free Shipping,Yes,Yes,5,Apple Pay,Quarterly
+CUST-0185,50,male,Smartwatch,Electronics, $142.91 ,Washington,N/A,Red,Summer,4.0,No,Express,No,No,31,Debit Card,Annually
+CUST-0186,34,Female,Moisturizer,Beauty & Grooming,64.89,Arizona,N/A,Olive,Fall,5.0,No,Next Day Air,No,No,6,Apple Pay,Bi-Weekly
+CUST-0187,30,Female,Sandals,Footwear,70.61,Arizona,L,Brown,Fall,3.7,Yes,Standard,Yes,Yes,1,Debit Card,Monthly
+CUST-0188,53,Other,Belt,Accessories,106.07,Colorado,N/A,Navy,Fall,4.8,No,Free Shipping,No,No,44,Apple Pay,Quarterly
+CUST-0189,28,FEMALE,Watch,Accessories,104.13,Washington,N/A,Blue,Fall,4.5,No,Express,No,No,4,Debit Card,Bi-Weekly
+CUST-0190,64,Female,Hat,Accessories,32.53,Georgia,N/A,Black,Spring,5.0,No,Standard,Yes,Yes,3,PayPal,Bi-Weekly
+CUST-0191,26,Female,Skincare Set,Beauty & Grooming,62.85,Georgia,N/A,Blue,Winter,3.8,No,Next Day Air,No,No,4,Venmo,Annually
+CUST-0192,52,Female,Jacket,Clothing,60.40,Texas,L,Blue,Winter,4.8,No,2-Day Shipping,No,No,38,Apple Pay,Annually
+CUST-0193, -5 ,male,Sandals,Footwear,108.38,Florida,L,White,Winter,4.7,No,2-Day Shipping,No,No,16,Debit Card,Bi-Weekly
+CUST-0194,36,Male,Tablet Case,Electronics,116.76,California,N/A,Navy,Spring,4.2,No,Free Shipping,Yes,Yes,17,Debit Card,Monthly
+CUST-0195,39,Male,Sneakers,Footwear,101.90,Pennsylvania,S,White,Summer,4.5,Yes,2-Day Shipping,Yes,No,46,PayPal,Quarterly
+CUST-0196,38,Female,Dress,Clothing,132.80,Colorado,M,White,Summer,4.4,Yes,Free Shipping,No,No,9,Venmo,Quarterly
+CUST-0197,67,Male,Running Shoes,Footwear,144.46,Washington,M,White,Summer,4.4,No,Free Shipping,No,No,14,Credit Card,Quarterly
+CUST-0198,20,female,Tablet Case,Electronics,82.59,Illinois,N/A,Navy,Spring,4.5,No,Standard,Yes,Yes,13,Credit Card,Annually
+CUST-0199,33,male,Dress,Clothing,136.22,Illinois,L,Red,Fall,2.7,No,Standard,No,No,26,PayPal,Weekly
+CUST-0200,54,FEMALE,Bluetooth Speaker,Electronics,128.42,Florida,N/A,Brown,Spring,4.8,Yes,Express,No,No,9,Venmo,Monthly
+CUST-0201,37,Male,Loafers,Footwear,150.15,Colorado,M,Red,Spring,5.0,No,Express,No,No,13,Venmo,Quarterly
+CUST-0202,52,MALE,Wireless Charger,Electronics,250.44,Arizona,N/A,Olive,Summer,4.2,No,Express,No,No,4,Credit Card,Weekly
+CUST-0203,51,Female,Backpack,Accessories,104.85,Illinois,N/A,Navy,Spring,1.4,Yes,Standard,No,No,17,Credit Card,Annually
+CUST-0204,64,Male,Watch,Accessories,87.41,Illinois,N/A,Black,Winter,2.0,No,Standard,No,No,1,PayPal,Annually
+CUST-0205,58,female,Hoodie,Clothing,85.30,Colorado,XL,Brown,Spring,3.4,No,Standard,Yes,Yes,3,Credit Card,Quarterly
+CUST-0206,26,Other,Sandals,Footwear,115.74,Florida,M,White,Fall,5.0,No,Next Day Air,Yes,Yes,19,Venmo,Weekly
+CUST-0207,40,MALE,Tablet Case,Electronics,85.92,New York,N/A,White,Spring,3.7,No,Free Shipping,No,No,47,Credit Card,Monthly
+CUST-0208,31,FEMALE,Skincare Set,Beauty & Grooming,85.69,Arizona,N/A,Black,Winter,4.8,No,Standard,Yes,Yes,22,Cash,Weekly
+CUST-0209,60,Other,Backpack,Accessories,83.19,New York,N/A,Olive,Winter,5.0,Yes,Standard,No,No,1,PayPal,Annually
+CUST-0210,65,Female,Hoodie,Clothing,103.70,California,L,Red,Spring,5.0,Yes,Standard,Yes,Yes,6,Venmo,Bi-Weekly
+CUST-0211,45,male,Moisturizer,Beauty & Grooming,81.56,Texas,N/A,Blue,Summer,4.2,No,Express,Yes,Yes,2,Apple Pay,Bi-Weekly
+CUST-0212,44,female,Watch,Accessories,81.87,Texas,N/A,Navy,Spring,5.0,No,Next Day Air,No,No,8,Apple Pay,Weekly
+CUST-0213,50,Other,Hair Dryer,Beauty & Grooming,32.38,California,N/A,Red,Spring,5.0,Yes,Next Day Air,Yes,Yes,39,Venmo,Quarterly
+CUST-0214,33,female,Headphones,Electronics,135.51,Georgia,N/A,Black,Spring,4.0,No,Standard,No,No,20,Venmo,Weekly
+CUST-0215,37,Other,Watch,Accessories,111.50,Colorado,N/A,Brown,Spring,5.0,Yes,Next Day Air,No,No,18,Debit Card,Weekly
+CUST-0216,63,Female,Headphones,Electronics,238.10,New York,N/A,Brown,Fall,2.8,No,Free Shipping,No,No,20,Credit Card,Bi-Weekly
+CUST-0217,60,Other,Running Shoes,Footwear,70.94,Ohio,L,Navy,Spring,5.0,Yes,Free Shipping,Yes,Yes,5,Debit Card,Bi-Weekly
+CUST-0218,47,female,Headphones,Electronics,105.92,Florida,N/A,Black,Summer,3.8,No,Standard,Yes,Yes,10,Credit Card,Weekly
+CUST-0219,61,male,Face Serum,Beauty & Grooming, $52.42 ,Illinois,N/A,Olive,Fall,5.0,No,Free Shipping,Yes,Yes,33,Apple Pay,Annually
+CUST-0220,31,MALE,T-Shirt,Clothing,90.71,Arizona,L,Red,Fall,3.7,No,Express,Yes,Yes,4,PayPal,Annually
+CUST-0221,30,Male,T-Shirt,Clothing,78.46,California,L,Olive,Summer,1.2,No,Standard,Yes,Yes,1,Cash,Monthly
+CUST-0222,57,Male,Running Shoes,Footwear,94.00,Ohio,M,Brown,Fall,4.5,No,Standard,No,No,5,Venmo,Weekly
+CUST-0223,69,Other,Backpack,Accessories,18.27,North Carolina,N/A,Red,Summer,4.4,No,Standard,Yes,Yes,22,Apple Pay,Bi-Weekly
+CUST-0224,41,Other,Shorts,Clothing,48.24,Washington,XL,Blue,Fall,3.0,No,2-Day Shipping,No,No,48,Credit Card,Quarterly
+CUST-0225,25,Male,Backpack,Accessories,24.14,Colorado,N/A,Blue,Spring,4.4,No,Standard,Yes,Yes,6,Credit Card,Monthly
+CUST-0226,18,MALE,Face Serum,Beauty & Grooming,104.90,North Carolina,N/A,Gray,Summer,2.7,No,Express,Yes,Yes,20,Credit Card,Weekly
+CUST-0227,56,MALE,Tablet Case,Electronics,228.39,Ohio,N/A,Navy,Spring,5.0,No,Express,No,No,2,PayPal,Bi-Weekly
+CUST-0228,41,female,Boots,Footwear,172.95,Ohio,M,Blue,Fall,4.2,No,Express,No,No,42,Cash,Weekly
+CUST-0229,43,MALE,Smartwatch,Electronics,132.87,North Carolina,N/A,Red,Winter,4.4,No,Standard,No,No,47,Venmo,Quarterly
+CUST-0230,38,MALE,Shorts,Clothing,76.20,Pennsylvania,L,Brown,Spring,2.2,No,2-Day Shipping,No,No,29,Cash,Bi-Weekly
+CUST-0231,57,MALE,Smartwatch,Electronics,237.56,Pennsylvania,N/A,Olive,Spring,4.7,No,Express,Yes,Yes,1,Credit Card,Annually
+CUST-0232,36,Other,Jeans,Clothing,74.65,Florida,M,Brown,Summer,3.5,No,Express,Yes,Yes,8,Credit Card,Weekly
+CUST-0233,60,female,Sneakers,Footwear,161.86,North Carolina,M,Brown,Winter,4.5,No,Standard,No,No,40,Cash,Bi-Weekly
+CUST-0234,52,MALE,Backpack,Accessories,89.01,Texas,N/A,Blue,Winter,4.7,No,Standard,No,No,1,Cash,Annually
+CUST-0235,21,male,Perfume,Beauty & Grooming,57.89,Illinois,N/A,Blue,Summer,1.7,No,Free Shipping,No,No,40,Venmo,Bi-Weekly
+CUST-0236,36,Other,Perfume,Beauty & Grooming,45.01,Illinois,N/A,Blue,Fall,1.0,No,2-Day Shipping,No,No,13,Apple Pay,Bi-Weekly
+CUST-0237,20,male,Jeans,Clothing,93.49,Colorado,XL,Navy,Summer,4.4,Yes,Standard,No,No,39,Debit Card,Quarterly
+CUST-0238,66,MALE,Sandals,Footwear,101.56,Ohio,XL,Olive,Spring,2.7,No,2-Day Shipping,No,No,3,Apple Pay,Monthly
+CUST-0239,55,female,Smartwatch,Electronics,121.04,Georgia,N/A,Black,Spring,5.0,No,Express,No,No,3,PayPal,Weekly
+CUST-0240,,Male,Sweater,Clothing,100.51,North Carolina,M,Red,Summer,5.0,Yes,Standard,No,No,39,Apple Pay,Quarterly
+CUST-0241,67,male,Sunglasses,Accessories,21.55,Illinois,N/A,Navy,Winter,2.2,No,Standard,No,No,49,Debit Card,Bi-Weekly
+CUST-0242,46,FEMALE,Backpack,Accessories,91.39,Colorado,N/A,Black,Spring,4.4,Yes,Standard,Yes,Yes,4,Debit Card,Quarterly
+CUST-0243,68,Male,Skincare Set,Beauty & Grooming,71.05,Washington,N/A,Olive,Fall,4.8,No,Next Day Air,Yes,No,7,Apple Pay,Bi-Weekly
+CUST-0244,42,FEMALE,Boots,Footwear,174.99,Arizona,M,Navy,Spring,3.8,No,Standard,Yes,No,7,Debit Card,Weekly
+CUST-0245,68,FEMALE,Jacket,Clothing,38.59,Texas,N/A,Gray,Spring,1.2,No,Standard,No,No,12,Credit Card,Bi-Weekly
+CUST-0246,70,Other,Jacket,Clothing,95.29,North Carolina,M,White,Summer,4.8,No,Standard,No,No,14,Credit Card,Annually
+CUST-0247,35,Female,Smartwatch,Electronics,271.05,Colorado,N/A,Red,Summer,1.5,Yes,Standard,No,No,3,Debit Card,Quarterly
+CUST-0248,58,male,Hair Dryer,Beauty & Grooming,36.20,New York,N/A,Blue,Fall,4.7,Yes,Standard,No,No,36,Venmo,Annually
+CUST-0249,60,Female,Backpack,Accessories,86.95,Colorado,N/A,Black,Spring,4.4,Yes,Standard,No,No,1,Cash,Weekly
+CUST-0250,68,Male,Tablet Case,Electronics,186.14,Colorado,N/A,Olive,Summer,5.0,Yes,Standard,Yes,Yes,23,Credit Card,Quarterly
+CUST-0251,47,Female,Wireless Charger,Electronics,283.77,Arizona,N/A,Black,Fall,3.5,No,Standard,Yes,No,6,Venmo,Bi-Weekly
+CUST-0252,32,Male,Tablet Case,Electronics,248.43,Arizona,N/A,Gray,Summer,4.7,Yes,2-Day Shipping,No,No,4,Credit Card,Weekly
+CUST-0253,50,Male,Tablet Case,Electronics,59.99,California,N/A,Red,Summer,3.4,Yes,2-Day Shipping,Yes,Yes,39,Venmo,Annually
+CUST-0254,,female,Smartwatch,Electronics,129.46,Colorado,N/A,White,Winter,5.0,No,Standard,No,No,5,PayPal,Weekly
+CUST-0255,21,MALE,Backpack,Accessories,80.01,New York,N/A,Gray,Summer,5.0,No,Next Day Air,No,No,6,PayPal,Bi-Weekly
+CUST-0256,50,FEMALE,Wireless Charger,Electronics,162.87,Georgia,N/A,Blue,Winter,4.8,No,Free Shipping,No,No,39,Credit Card,Weekly
+CUST-0257,22,Male,Boots,Footwear, $66.45 ,Pennsylvania,N/A,Navy,Winter,4.5,No,Standard,Yes,Yes,5,Cash,Monthly
+CUST-0258,59,Other,Watch,Accessories,103.40,Illinois,N/A,Navy,Fall,3.4,No,Free Shipping,Yes,Yes,13,Cash,Annually
+CUST-0259,63,FEMALE,Running Shoes,Footwear,50.97,Georgia,S,Olive,Fall,3.5,No,Standard,Yes,No,2,Debit Card,Monthly
+CUST-0260,52,MALE,Hat,Accessories,45.43,Texas,N/A,Brown,Fall,4.8,No,Standard,No,No,25,Debit Card,Annually
+CUST-0261,23,male,Sweater,Clothing, $98.75 ,Georgia,XL,White,Winter,3.4,No,Express,Yes,Yes,4,Apple Pay,Quarterly
+CUST-0262,40,male,Tablet Case,Electronics,288.11,Arizona,N/A,Red,Winter,3.7,No,Standard,Yes,No,20,Credit Card,Weekly
+CUST-0263,44,Female,Hair Dryer,Beauty & Grooming,54.36,California,N/A,Blue,Fall,4.8,No,Standard,Yes,Yes,4,Credit Card,Monthly
+CUST-0264,62,FEMALE,Sneakers,Footwear,85.20,North Carolina,XL,Blue,Winter,5.0,No,Free Shipping,Yes,Yes,22,Cash,Bi-Weekly
+CUST-0265,41,female,Backpack,Accessories,113.31,New York,N/A,Navy,Fall,5.0,No,Standard,No,No,3,PayPal,Weekly
+CUST-0266,67,female,Wireless Charger,Electronics,163.36,Georgia,N/A,White,Winter,4.0,Yes,Standard,Yes,Yes,22,Venmo,Annually
+CUST-0267,63,male,Dress,Clothing,118.68,Texas,S,Red,Spring,2.5,No,Standard,Yes,No,11,Apple Pay,Weekly
+CUST-0268,66,Male,Sweater,Clothing,48.62,Illinois,N/A,Olive,Fall,3.7,No,Next Day Air,No,No,43,Credit Card,Annually
+CUST-0269,36,Female,Perfume,Beauty & Grooming,83.70,North Carolina,N/A,Navy,Winter,4.0,Yes,Express,Yes,Yes,18,Credit Card,Quarterly
+CUST-0270,66,male,Scarf,Accessories,66.84,Colorado,N/A,Brown,Summer,4.4,No,Express,No,No,6,Apple Pay,Bi-Weekly
+CUST-0271,,FEMALE,Headphones,Electronics,65.40,New York,N/A,Navy,Spring,4.2,No,Next Day Air,No,No,38,Cash,Quarterly
+CUST-0272,55,MALE,Hat,Accessories,85.00,Texas,N/A,Brown,Spring,2.5,No,Next Day Air,Yes,Yes,27,Debit Card,Weekly
+CUST-0273,61,male,Boots,Footwear,58.97,Florida,L,Brown,Winter,4.7,No,Free Shipping,No,No,21,Credit Card,Quarterly
+CUST-0274,46,female,T-Shirt,Clothing,45.34,Illinois,XL,Brown,Spring,4.5,No,Next Day Air,No,No,5,Credit Card,Quarterly
+CUST-0275,42,MALE,Belt,Accessories,19.74,California,N/A,Olive,Winter,2.4,No,Express,Yes,Yes,10,Cash,Weekly
+CUST-0276,28,Male,Moisturizer,Beauty & Grooming, $57.91 ,Ohio,N/A,Black,Fall,4.5,No,Standard,No,No,23,Venmo,Monthly
+CUST-0277,45,Female,Headphones,Electronics,47.12,Florida,N/A,White,Spring,4.4,Yes,Free Shipping,No,No,6,Apple Pay,Annually
+CUST-0278,52,male,Sandals,Footwear, $135.62 ,Arizona,N/A,Navy,Winter,3.8,No,Standard,No,No,4,Venmo,Weekly
+CUST-0279,27,Female,Boots,Footwear,104.49,Illinois,L,Navy,Fall,4.2,No,Standard,Yes,Yes,5,Debit Card,Quarterly
+CUST-0280,28,male,Sneakers,Footwear,161.51,Ohio,S,Black,Spring,4.4,No,2-Day Shipping,Yes,Yes,12,PayPal,Weekly
+CUST-0281,25,MALE,Face Serum,Beauty & Grooming,92.60,North Carolina,N/A,Red,Summer,5.0,Yes,Standard,No,No,9,Debit Card,Annually
+CUST-0282,38,MALE,Bluetooth Speaker,Electronics,273.93,Illinois,N/A,Black,Spring,5.0,No,Standard,No,No,20,Apple Pay,Monthly
+CUST-0283,52,Other,Sandals,Footwear,176.92,Florida,L,Gray,Summer,5.0,No,Free Shipping,No,No,10,Debit Card,Quarterly
+CUST-0284,39,FEMALE,Headphones,Electronics,124.72,Arizona,N/A,Olive,Winter,4.0,No,Standard,No,No,14,Cash,Monthly
+CUST-0285,28,Female,Skincare Set,Beauty & Grooming,63.05,Illinois,N/A,Navy,Fall,5.0,Yes,Express,Yes,Yes,1,Credit Card,Annually
+CUST-0286,23,female,Boots,Footwear,69.47,Washington,M,White,Spring,5.0,No,2-Day Shipping,No,No,14,PayPal,Monthly
+CUST-0287,26,female,Loafers,Footwear,164.49,California,L,Blue,Summer,4.2,No,Next Day Air,No,No,29,Apple Pay,Quarterly
+CUST-0288,63,female,Moisturizer,Beauty & Grooming,62.38,North Carolina,N/A,Black,Spring,3.7,No,2-Day Shipping,No,No,42,Credit Card,Annually
+CUST-0289,49,male,Smartwatch,Electronics,101.40,Ohio,N/A,Blue,Fall,5.0,No,Standard,No,No,4,PayPal,Monthly
+CUST-0290,27,MALE,Headphones,Electronics,154.91,New York,N/A,Brown,Spring,4.8,No,Express,Yes,No,36,Credit Card,Bi-Weekly
+CUST-0291,28,FEMALE,Moisturizer,Beauty & Grooming,20.37,Texas,N/A,Red,Spring,3.5,No,2-Day Shipping,Yes,Yes,11,Apple Pay,Bi-Weekly
+CUST-0292,,female,Bluetooth Speaker,Electronics,119.00,Ohio,N/A,Olive,Summer,3.0,No,Standard,No,No,5,Debit Card,Weekly
+CUST-0293,67,Other,Headphones,Electronics,137.61,Texas,N/A,White,Fall,4.5,No,2-Day Shipping,No,No,11,Apple Pay,Annually
+CUST-0294,42,female,Scarf,Accessories,59.37,New York,N/A,Black,Fall,5.0,Yes,Next Day Air,Yes,Yes,3,Debit Card,Quarterly
+CUST-0295,37,Female,Boots,Footwear,120.85,New York,N/A,Red,Winter,2.8,No,Free Shipping,Yes,Yes,22,PayPal,Bi-Weekly
+CUST-0296,44,FEMALE,Belt,Accessories,85.38,Texas,N/A,Gray,Summer,2.7,Yes,Next Day Air,No,No,37,Credit Card,Weekly
+CUST-0297,62,female,Hair Dryer,Beauty & Grooming,106.68,Illinois,N/A,White,Summer,3.2,Yes,Standard,No,No,12,Cash,Bi-Weekly
+CUST-0298,68,MALE,Sneakers,Footwear,112.20,Arizona,XL,Brown,Winter,1.5,No,Standard,No,No,8,Credit Card,Quarterly
+CUST-0299,65,MALE,Face Serum,Beauty & Grooming,85.22,Ohio,N/A,Gray,Spring,4.5,No,Express,Yes,Yes,19,Debit Card,Quarterly
+CUST-0300,,male,Sandals,Footwear,78.65,Arizona,XL,Navy,Fall,5.0,No,Free Shipping,No,No,7,PayPal,Annually
+CUST-0301,23,FEMALE,Smartwatch,Electronics,237.34,Florida,N/A,Gray,Spring,5.0,No,Express,Yes,No,10,Apple Pay,Quarterly
+CUST-0302,53,Female,Wireless Charger,Electronics,231.37,Arizona,N/A,White,Spring,5.0,No,2-Day Shipping,No,No,5,Credit Card,Annually
+CUST-0303,58,Male,Boots,Footwear,87.36,Colorado,L,Olive,Summer,2.2,No,Express,No,No,3,Apple Pay,Annually
+CUST-0304,63,Other,Wireless Charger,Electronics,170.06,Pennsylvania,N/A,Red,Winter,5.0,No,Express,Yes,Yes,50,Venmo,Weekly
+CUST-0305,67,Female,Headphones,Electronics,73.49,Arizona,N/A,Blue,Winter,4.8,No,Free Shipping,No,No,16,Venmo,Annually
+CUST-0306,46,FEMALE,Loafers,Footwear,134.64,Florida,L,White,Spring,4.5,No,Free Shipping,Yes,No,17,Venmo,Monthly
+CUST-0307,19,Other,Face Serum,Beauty & Grooming,65.47,Washington,N/A,Blue,Fall,2.8,No,Express,No,No,35,PayPal,Annually
+CUST-0308,58,FEMALE,Face Serum,Beauty & Grooming,71.55,Pennsylvania,N/A,Gray,Spring,4.7,Yes,Free Shipping,No,No,38,Debit Card,Weekly
+CUST-0309,26,female,Sandals,Footwear,143.14,North Carolina,XL,Red,Winter,4.5,No,Express,Yes,Yes,6,Venmo,Annually
+CUST-0310,48,Male,Loafers,Footwear,183.01,California,N/A,Navy,Spring,4.4,No,Express,No,No,43,Debit Card,Weekly
+CUST-0311,36,Female,Sandals,Footwear,124.39,Ohio,L,Red,Winter,5.0,Yes,Standard,No,No,2,Cash,Monthly
+CUST-0312,57,female,Smartwatch,Electronics,205.96,New York,N/A,Navy,Spring,4.8,No,Next Day Air,No,No,44,Venmo,Annually
+CUST-0313,51,Female,Tablet Case,Electronics,80.83,Florida,N/A,Brown,Spring,5.0,No,Next Day Air,No,No,13,Debit Card,Weekly
+CUST-0314,34,Male,T-Shirt,Clothing,87.30,Colorado,M,Black,Fall,3.8,Yes,Express,Yes,Yes,11,Credit Card,Bi-Weekly
+CUST-0315,33,female,Face Serum,Beauty & Grooming,56.64,Pennsylvania,N/A,Gray,Spring,3.7,No,Standard,No,No,21,Debit Card,Weekly
+CUST-0316,68,Female,Scarf,Accessories,71.44,California,N/A,Brown,Fall,4.2,Yes,2-Day Shipping,No,No,4,Apple Pay,Bi-Weekly
+CUST-0317,20,Female,Face Serum,Beauty & Grooming,85.26,Pennsylvania,N/A,Gray,Fall,5.0,No,2-Day Shipping,No,No,3,Apple Pay,Bi-Weekly
+CUST-0318,19,FEMALE,Sneakers,Footwear,45.62,Ohio,XL,White,Spring,4.8,No,Standard,No,No,4,PayPal,Weekly
+CUST-0319,30,female,Jeans,Clothing,110.46,Colorado,L,Gray,Summer,5.0,Yes,Express,No,No,20,Credit Card,Monthly
+CUST-0320,53,Female,Face Serum,Beauty & Grooming,43.37,Florida,N/A,Blue,Summer,5.0,No,Next Day Air,No,No,4,Credit Card,Quarterly
+CUST-0321,21,Other,Watch,Accessories,27.78,California,N/A,Gray,Spring,3.5,No,Standard,Yes,Yes,6,PayPal,Quarterly
+CUST-0322,30,Female,Belt,Accessories,17.93,Washington,N/A,Blue,Summer,2.2,No,Free Shipping,No,No,10,Venmo,Annually
+CUST-0323,46,MALE,T-Shirt,Clothing,137.07,California,XL,Black,Fall,4.5,Yes,Next Day Air,No,No,11,Venmo,Quarterly
+CUST-0324,60,MALE,Jacket,Clothing,69.15,California,XL,Olive,Summer,2.0,No,Standard,No,No,43,PayPal,Annually
+CUST-0325,64,MALE,Smartwatch,Electronics,114.48,Washington,N/A,Blue,Summer,3.4,No,Standard,No,No,2,Credit Card,Bi-Weekly
+CUST-0326,21,female,Sunglasses,Accessories,36.13,Arizona,N/A,Brown,Fall,5.0,No,Next Day Air,Yes,Yes,1,Debit Card,Bi-Weekly
+CUST-0327,62,Female,Tablet Case,Electronics,242.74,Pennsylvania,N/A,Navy,Spring,4.0,No,Express,Yes,Yes,3,Credit Card,Weekly
+CUST-0328,32,male,Boots,Footwear,80.66,Colorado,M,Red,Spring,4.2,No,Standard,No,No,7,Venmo,Quarterly
+CUST-0329,27,Female,Running Shoes,Footwear,145.68,North Carolina,N/A,Gray,Fall,5.0,Yes,Next Day Air,Yes,Yes,4,PayPal,Weekly
+CUST-0330,57,Male,Loafers,Footwear,172.95,Arizona,L,Brown,Winter,4.7,No,2-Day Shipping,No,No,32,PayPal,Quarterly
+CUST-0331,37,female,Tablet Case,Electronics,56.61,Georgia,N/A,Olive,Summer,4.5,No,Standard,No,No,23,Apple Pay,Monthly
+CUST-0332,32,male,Hoodie,Clothing,128.67,Florida,S,White,Spring,4.7,Yes,Standard,Yes,Yes,3,PayPal,Annually
+CUST-0333,66,FEMALE,Moisturizer,Beauty & Grooming,56.34,North Carolina,N/A,Black,Winter,4.2,No,Standard,No,No,22,Cash,Quarterly
+CUST-0334,30,female,Smartwatch,Electronics,70.43,Arizona,N/A,Black,Winter,5.0,No,Express,No,No,5,Apple Pay,Monthly
+CUST-0335,20,Female,Boots,Footwear,160.88,Pennsylvania,S,Red,Summer,4.4,No,Express,No,No,28,Cash,Annually
+CUST-0336,56,female,Jeans,Clothing,47.88,Ohio,S,Olive,Spring,3.5,No,2-Day Shipping,Yes,Yes,14,PayPal,Bi-Weekly
+CUST-0337,60,female,Loafers,Footwear,90.00,Texas,XL,White,Winter,4.2,No,2-Day Shipping,No,No,6,Credit Card,Monthly
+CUST-0338,40,FEMALE,Watch,Accessories,33.39,Ohio,N/A,Red,Summer,4.0,No,2-Day Shipping,Yes,No,3,Cash,Weekly
+CUST-0339,31,female,Tablet Case,Electronics,163.62,Texas,N/A,Blue,Summer,4.5,Yes,Next Day Air,No,No,20,PayPal,Quarterly
+CUST-0340,63,Female,Hat,Accessories,22.16,Texas,N/A,Brown,Fall,5.0,No,Next Day Air,Yes,Yes,8,Cash,Monthly
+CUST-0341,31,FEMALE,Dress,Clothing,86.21,Colorado,S,Red,Fall,4.7,Yes,Free Shipping,No,No,15,PayPal,Weekly
+CUST-0342,,Male,Hoodie,Clothing,119.36,Colorado,M,Navy,Spring,4.0,No,Standard,No,No,4,Debit Card,Weekly
+CUST-0343,38,Female,Jacket,Clothing,100.21,North Carolina,L,Black,Spring,5.0,No,Next Day Air,No,No,42,Venmo,Bi-Weekly
+CUST-0344,38,FEMALE,Smartwatch,Electronics,116.08,Washington,N/A,Black,Winter,4.8,No,Express,No,No,25,Venmo,Weekly
+CUST-0345,66,Female,Perfume,Beauty & Grooming, $38.39 ,Arizona,N/A,Brown,Fall,3.4,No,Free Shipping,No,No,3,Credit Card,Bi-Weekly
+CUST-0346,33,Female,Perfume,Beauty & Grooming,84.76,Pennsylvania,N/A,Olive,Summer,4.0,Yes,Express,No,No,29,PayPal,Bi-Weekly
+CUST-0347,68,Female,Loafers,Footwear,150.12,Florida,L,Blue,Winter,5.0,No,Free Shipping,Yes,No,22,Debit Card,Annually
+CUST-0348,27,Other,Headphones,Electronics,266.15,Georgia,N/A,Navy,Fall,4.4,No,Express,No,No,29,Cash,Quarterly
+CUST-0349,18,Male,Moisturizer,Beauty & Grooming,53.58,Colorado,N/A,White,Winter,5.0,No,Express,Yes,Yes,6,Apple Pay,Annually
+CUST-0350,41,FEMALE,Dress,Clothing,69.31,Arizona,S,Navy,Fall,4.8,Yes,Standard,No,No,11,Credit Card,Quarterly
+CUST-0351,23,MALE,Sandals,Footwear,106.90,North Carolina,L,Red,Spring,2.7,No,Standard,Yes,No,17,Credit Card,Bi-Weekly
+CUST-0352, -5 ,Male,Tablet Case,Electronics,79.98,Ohio,N/A,Navy,Spring,4.2,Yes,Standard,Yes,No,4,Debit Card,Annually
+CUST-0353,23,male,Jacket,Clothing,39.34,California,S,Blue,Spring,4.0,Yes,Express,Yes,Yes,4,Debit Card,Monthly
+CUST-0354,61,male,Sunglasses,Accessories,54.74,New York,N/A,Black,Winter,5.0,No,2-Day Shipping,Yes,Yes,15,Apple Pay,Quarterly
+CUST-0355,48,MALE,Smartwatch,Electronics,117.16,Arizona,N/A,Olive,Winter,3.5,No,Next Day Air,Yes,Yes,6,Cash,Weekly
+CUST-0356,30,FEMALE,Loafers,Footwear,158.80,Colorado,N/A,Brown,Summer,5.0,No,Express,Yes,Yes,1,Debit Card,Weekly
+CUST-0357,42,Other,Sunglasses,Accessories,114.91,Colorado,N/A,Brown,Spring,5.0,No,2-Day Shipping,No,No,4,Cash,Quarterly
+CUST-0358,45,Other,Running Shoes,Footwear,87.19,New York,N/A,Olive,Summer,5.0,No,Standard,Yes,Yes,3,Apple Pay,Bi-Weekly
+CUST-0359,32,Male,Headphones,Electronics,275.44,Ohio,N/A,Navy,Fall,3.8,No,Free Shipping,Yes,Yes,3,Cash,Annually
+CUST-0360,49,male,Headphones,Electronics,88.71,Arizona,N/A,Black,Summer,5.0,No,2-Day Shipping,No,No,5,Debit Card,Monthly
+CUST-0361,40,Other,Bluetooth Speaker,Electronics,270.38,New York,N/A,Navy,Fall,5.0,No,Standard,No,No,5,PayPal,Quarterly
+CUST-0362,27,Female,Running Shoes,Footwear,46.32,Texas,XL,Red,Summer,5.0,No,Express,No,No,41,Cash,Monthly
+CUST-0363,58,FEMALE,Smartwatch,Electronics,210.44,Pennsylvania,N/A,White,Winter,5.0,No,Next Day Air,No,No,28,Credit Card,Weekly
+CUST-0364,50,Female,Sweater,Clothing,90.89,Ohio,XL,Blue,Summer,2.0,No,Free Shipping,No,No,4,Venmo,Annually
+CUST-0365,22,MALE,Face Serum,Beauty & Grooming,106.91,Texas,N/A,Navy,Spring,4.4,Yes,Standard,Yes,Yes,1,Credit Card,Weekly
+CUST-0366,52,Female,Headphones,Electronics,265.68,Texas,N/A,Brown,Fall,4.4,No,Express,No,No,9,PayPal,Bi-Weekly
+CUST-0367,26,MALE,Skincare Set,Beauty & Grooming,69.49,Colorado,N/A,Navy,Winter,4.4,No,2-Day Shipping,Yes,Yes,14,Cash,Monthly
+CUST-0368,50,MALE,Sandals,Footwear,90.87,Illinois,S,White,Winter,2.8,Yes,2-Day Shipping,No,No,50,PayPal,Monthly
+CUST-0369,,female,Sandals,Footwear,158.50,Ohio,S,Olive,Fall,4.7,Yes,Standard,Yes,No,50,Cash,Annually
+CUST-0370,43,female,Skincare Set,Beauty & Grooming,32.84,Illinois,N/A,Black,Fall,5.0,No,Express,No,No,22,Venmo,Monthly
+CUST-0371,63,Other,Boots,Footwear,57.61,New York,M,White,Summer,4.0,No,Express,No,No,4,Cash,Annually
+CUST-0372,49,MALE,Perfume,Beauty & Grooming,84.27,Arizona,N/A,Olive,Summer,5.0,No,Free Shipping,No,No,5,Debit Card,Bi-Weekly
+CUST-0373,51,Female,Sneakers,Footwear,64.33,New York,L,Gray,Spring,4.5,No,Standard,No,No,17,Cash,Annually
+CUST-0374,47,MALE,Headphones,Electronics,125.24,Texas,N/A,Red,Fall,1.5,No,Standard,No,No,28,Debit Card,Weekly
+CUST-0375,32,female,Wireless Charger,Electronics,241.94,Ohio,N/A,Navy,Summer,4.5,Yes,2-Day Shipping,No,No,34,Credit Card,Bi-Weekly
+CUST-0376,20,Female,Sandals,Footwear,187.52,Texas,L,Red,Winter,3.0,No,Standard,Yes,Yes,18,Debit Card,Annually
+CUST-0377,36,male,Headphones,Electronics,165.37,Illinois,N/A,Gray,Winter,3.8,No,Standard,No,No,12,PayPal,Weekly
+CUST-0378,30,Female,Headphones,Electronics,138.86,Florida,N/A,Gray,Fall,4.0,No,Next Day Air,Yes,Yes,21,PayPal,Monthly
+CUST-0379,18,Male,Sunglasses,Accessories,78.68,Washington,N/A,Blue,Spring,2.0,No,Free Shipping,Yes,Yes,5,Venmo,Annually
+CUST-0380,31,MALE,Headphones,Electronics,65.69,Colorado,N/A,Gray,Summer,5.0,Yes,Express,Yes,No,12,Credit Card,Bi-Weekly
+CUST-0381,34,Other,Moisturizer,Beauty & Grooming,26.09,Georgia,N/A,Black,Summer,4.8,No,Standard,No,No,47,PayPal,Quarterly
+CUST-0382,50,Male,Sandals,Footwear,100.70,Texas,N/A,Gray,Spring,5.0,No,Free Shipping,No,No,16,Venmo,Weekly
+CUST-0383,33,male,Dress,Clothing,42.04,Florida,M,White,Spring,4.8,No,Express,Yes,No,4,Venmo,Monthly
+CUST-0384,70,Male,Sunglasses,Accessories,41.88,North Carolina,N/A,White,Winter,5.0,No,Next Day Air,No,No,16,PayPal,Annually
+CUST-0385,43,Female,Smartwatch,Electronics,157.15,Texas,N/A,Gray,Winter,5.0,No,Standard,Yes,Yes,1,PayPal,Weekly
+CUST-0386,59,female,Dress,Clothing, $85.58 ,California,S,Navy,Summer,5.0,Yes,Next Day Air,Yes,No,18,Cash,Weekly
+CUST-0387,54,female,Boots,Footwear,67.40,California,S,Blue,Spring,4.5,Yes,2-Day Shipping,Yes,Yes,45,Apple Pay,Bi-Weekly
+CUST-0388,61,FEMALE,Jacket,Clothing,44.50,New York,L,White,Spring,4.2,No,Standard,Yes,Yes,5,Apple Pay,Monthly
+CUST-0389,49,FEMALE,Belt,Accessories,23.02,Colorado,N/A,Navy,Fall,3.5,No,Free Shipping,No,No,43,Debit Card,Monthly
+CUST-0390,26,Female,Wireless Charger,Electronics,140.56,Colorado,N/A,Gray,Winter,4.5,No,Express,No,No,21,Venmo,Annually
+CUST-0391,32,FEMALE,Jeans,Clothing,66.60,New York,S,Olive,Fall,5.0,No,Standard,No,No,2,PayPal,Bi-Weekly
+CUST-0392,62,FEMALE,Sandals,Footwear,145.94,Ohio,N/A,Navy,Spring,3.2,Yes,Standard,No,No,13,Debit Card,Bi-Weekly
+CUST-0393,37,female,Wireless Charger,Electronics,63.37,North Carolina,N/A,Navy,Summer,1.5,No,Free Shipping,No,No,5,Apple Pay,Bi-Weekly
+CUST-0394,23,MALE,Smartwatch,Electronics,135.03,North Carolina,N/A,White,Winter,4.8,No,Free Shipping,Yes,No,11,Credit Card,Weekly
+CUST-0395,39,Male,Boots,Footwear,60.44,Florida,S,Gray,Fall,2.7,No,Express,No,No,35,Credit Card,Monthly
+CUST-0396,,male,Watch,Accessories,56.02,Washington,N/A,Red,Spring,4.2,Yes,Free Shipping,No,No,13,PayPal,Quarterly
+CUST-0397,63,Female,Running Shoes,Footwear,68.35,Washington,XL,Navy,Fall,4.7,No,Express,No,No,14,Venmo,Annually
+CUST-0398,58,female,Shorts,Clothing,26.72,Ohio,S,Brown,Fall,3.4,Yes,Standard,Yes,Yes,49,Debit Card,Monthly
+CUST-0399,66,female,Sneakers,Footwear,115.80,Colorado,M,Brown,Fall,4.7,No,Express,No,No,9,Venmo,Weekly
+CUST-0400,70,MALE,Jeans,Clothing,123.10,Ohio,S,Olive,Winter,4.7,No,Express,Yes,No,7,Debit Card,Bi-Weekly
+CUST-0401,39,MALE,Smartwatch,Electronics,44.76,Colorado,N/A,Gray,Fall,4.7,No,Standard,No,No,2,Credit Card,Bi-Weekly
+CUST-0402,61,female,Belt,Accessories,22.27,Pennsylvania,N/A,Gray,Fall,3.0,Yes,2-Day Shipping,Yes,No,36,Debit Card,Quarterly
+CUST-0403,28,FEMALE,Wireless Charger,Electronics,178.03,Arizona,N/A,Navy,Fall,4.8,No,Free Shipping,Yes,Yes,18,Credit Card,Quarterly
+CUST-0404,46,Other,Sandals,Footwear,128.86,Texas,N/A,Red,Summer,4.2,No,Next Day Air,Yes,No,34,Venmo,Weekly
+CUST-0405,47,female,Wireless Charger,Electronics,230.10,Pennsylvania,N/A,Olive,Summer,4.2,No,Express,No,No,17,Cash,Annually
+CUST-0406,24,Male,T-Shirt,Clothing,99.71,New York,XL,Black,Fall,5.0,Yes,Express,Yes,Yes,22,Debit Card,Quarterly
+CUST-0407,,male,Loafers,Footwear,172.54,Florida,S,Red,Spring,1.2,No,Free Shipping,No,No,13,Venmo,Quarterly
+CUST-0408,30,MALE,Headphones,Electronics,197.25,Washington,N/A,Navy,Winter,3.8,No,Express,No,No,6,Apple Pay,Annually
+CUST-0409,23,Male,Jacket,Clothing,26.33,North Carolina,XL,Black,Summer,5.0,No,Express,Yes,No,2,Cash,Quarterly
+CUST-0410,35,Male,Sneakers,Footwear,129.01,Illinois,L,Navy,Spring,2.4,No,Standard,Yes,No,6,Credit Card,Bi-Weekly
+CUST-0411,38,FEMALE,Smartwatch,Electronics, $179.66 ,Washington,N/A,Olive,Winter,5.0,No,Standard,No,No,8,Venmo,Weekly
+CUST-0412,31,Other,Backpack,Accessories,29.55,Illinois,N/A,Brown,Summer,5.0,No,Next Day Air,No,No,20,PayPal,Monthly
+CUST-0413,63,male,Headphones,Electronics,237.50,Ohio,N/A,Red,Fall,5.0,Yes,Express,Yes,Yes,4,PayPal,Weekly
+CUST-0414,44,male,Face Serum,Beauty & Grooming,91.18,New York,N/A,Gray,Fall,4.4,Yes,Standard,Yes,Yes,2,Venmo,Weekly
+CUST-0415,51,Female,Sweater,Clothing,56.98,Pennsylvania,XL,Olive,Fall,3.0,No,Express,No,No,13,Venmo,Monthly
+CUST-0416,19,male,Dress,Clothing,115.08,California,N/A,Black,Fall,4.0,No,Free Shipping,Yes,Yes,10,Venmo,Monthly
+CUST-0417,37,FEMALE,Bluetooth Speaker,Electronics, $130.35 ,California,N/A,Black,Summer,2.4,No,Free Shipping,Yes,Yes,7,Venmo,Weekly
+CUST-0418,34,Other,T-Shirt,Clothing,30.52,Arizona,M,Navy,Winter,2.4,No,Free Shipping,No,No,22,Cash,Weekly
+CUST-0419,48,FEMALE,Wireless Charger,Electronics,102.27,Georgia,N/A,Gray,Summer,4.0,No,Standard,Yes,Yes,11,Apple Pay,Bi-Weekly
+CUST-0420,50,Other,Belt,Accessories,104.02,Pennsylvania,N/A,Brown,Summer,5.0,Yes,Express,No,No,1,PayPal,Quarterly
+CUST-0421,33,Male,Smartwatch,Electronics,124.75,Washington,N/A,Red,Summer,3.7,No,Standard,No,No,20,Cash,Quarterly
+CUST-0422,29,MALE,Scarf,Accessories,26.46,New York,N/A,Black,Spring,4.2,Yes,Standard,Yes,Yes,11,PayPal,Monthly
+CUST-0423,31,male,Hat,Accessories,24.90,Illinois,N/A,Gray,Summer,4.0,Yes,Standard,No,No,4,Apple Pay,Weekly
+CUST-0424,22,Female,Sweater,Clothing,65.50,California,N/A,Blue,Summer,4.2,No,Free Shipping,Yes,No,3,Venmo,Monthly
+CUST-0425,47,Male,Belt,Accessories,96.33,New York,N/A,Blue,Spring,3.5,No,Next Day Air,Yes,Yes,4,Apple Pay,Bi-Weekly
+CUST-0426,42,FEMALE,Hoodie,Clothing,125.87,Illinois,L,Olive,Winter,4.4,No,Standard,No,No,4,Debit Card,Annually
+CUST-0427,36,Male,Jacket,Clothing,131.63,Texas,L,Brown,Fall,2.4,Yes,Standard,Yes,Yes,34,Credit Card,Quarterly
+CUST-0428,21,male,Boots,Footwear,158.86,Arizona,L,Navy,Summer,4.0,No,Standard,No,No,4,Debit Card,Quarterly
+CUST-0429,34,male,Moisturizer,Beauty & Grooming,32.53,Illinois,N/A,Navy,Winter,4.4,No,Standard,No,No,21,Credit Card,Bi-Weekly
+CUST-0430,50,FEMALE,Watch,Accessories, $115.95 ,Pennsylvania,N/A,White,Summer,4.4,No,Next Day Air,Yes,Yes,1,Debit Card,Bi-Weekly
+CUST-0431, -5 ,Other,Hair Dryer,Beauty & Grooming,29.63,Illinois,N/A,Brown,Fall,5.0,No,Next Day Air,No,No,31,Venmo,Bi-Weekly
+CUST-0432,26,Female,Boots,Footwear,149.28,New York,S,Navy,Spring,4.2,Yes,Express,No,No,11,Apple Pay,Quarterly
+CUST-0433,33,Other,Moisturizer,Beauty & Grooming,58.91,Texas,N/A,Navy,Summer,3.8,No,Standard,No,No,23,Apple Pay,Monthly
+CUST-0434,24,female,Bluetooth Speaker,Electronics, $134.30 ,Colorado,N/A,Brown,Spring,5.0,No,Express,No,No,3,Venmo,Annually
+CUST-0435,51,female,Perfume,Beauty & Grooming,61.35,Texas,N/A,Blue,Fall,5.0,No,Next Day Air,Yes,Yes,5,Cash,Annually
+CUST-0436,55,MALE,Scarf,Accessories,19.72,New York,N/A,Brown,Winter,4.2,No,Free Shipping,No,No,2,Cash,Quarterly
+CUST-0437,22,Male,Moisturizer,Beauty & Grooming,74.59,Texas,N/A,Olive,Spring,4.5,Yes,Next Day Air,No,No,40,Debit Card,Monthly
+CUST-0438,45,Other,Skincare Set,Beauty & Grooming,22.99,California,N/A,Olive,Winter,4.0,No,Next Day Air,No,No,2,PayPal,Annually
+CUST-0439,40,MALE,Skincare Set,Beauty & Grooming,71.22,Georgia,N/A,Blue,Spring,2.2,Yes,Express,Yes,No,4,Cash,Monthly
+CUST-0440,36,Male,Face Serum,Beauty & Grooming,75.68,New York,N/A,Brown,Fall,4.0,No,Standard,Yes,No,42,Cash,Monthly
+CUST-0441,21,Female,Headphones,Electronics,247.93,New York,N/A,Red,Spring,5.0,No,Standard,Yes,Yes,4,Debit Card,Monthly
+CUST-0442,32,Male,T-Shirt,Clothing,113.97,Georgia,XL,Black,Winter,5.0,Yes,Free Shipping,No,No,28,Venmo,Monthly
+CUST-0443,21,Female,Sneakers,Footwear,77.93,California,M,Black,Spring,2.5,Yes,Standard,Yes,Yes,20,Debit Card,Weekly
+CUST-0444,52,Female,Wireless Charger,Electronics,112.19,Colorado,N/A,Gray,Fall,4.7,No,Standard,No,No,3,Credit Card,Bi-Weekly
+CUST-0445,51,Female,Hat,Accessories,91.12,Ohio,N/A,Brown,Spring,1.0,No,Next Day Air,Yes,No,44,Debit Card,Quarterly
+CUST-0446,,female,Bluetooth Speaker,Electronics,144.93,Georgia,N/A,Olive,Spring,5.0,No,2-Day Shipping,No,No,3,Cash,Annually
+CUST-0447,64,FEMALE,Shorts,Clothing,37.56,Ohio,XL,Blue,Summer,5.0,No,2-Day Shipping,Yes,Yes,1,PayPal,Annually
+CUST-0448,20,MALE,Belt,Accessories,83.57,Colorado,N/A,Olive,Fall,5.0,No,Express,No,No,7,Venmo,Bi-Weekly
+CUST-0449,23,male,Face Serum,Beauty & Grooming,44.85,Texas,N/A,Gray,Summer,3.7,No,Standard,No,No,41,Debit Card,Annually
+CUST-0450,32,Male,Belt,Accessories,104.19,New York,N/A,White,Winter,2.0,Yes,Standard,Yes,No,3,PayPal,Weekly
+CUST-0451,39,female,Watch,Accessories,18.27,North Carolina,N/A,Black,Spring,4.4,No,Free Shipping,No,No,14,Debit Card,Annually
+CUST-0452,42,Other,T-Shirt,Clothing,135.24,Georgia,S,Black,Winter,4.7,No,Standard,No,No,15,Apple Pay,Bi-Weekly
+CUST-0453,25,FEMALE,Sandals,Footwear,172.63,Colorado,XL,Gray,Winter,5.0,No,Free Shipping,Yes,Yes,12,Venmo,Monthly
+CUST-0454,25,Male,Bluetooth Speaker,Electronics,259.77,Ohio,N/A,Black,Summer,2.4,No,Free Shipping,No,No,26,Debit Card,Weekly
+CUST-0455,26,MALE,Hair Dryer,Beauty & Grooming,84.08,Washington,N/A,White,Spring,2.4,No,2-Day Shipping,No,No,23,Cash,Bi-Weekly
+CUST-0456,55,Other,Perfume,Beauty & Grooming,60.82,Texas,N/A,Blue,Spring,3.5,No,Express,No,No,4,Apple Pay,Monthly
+CUST-0457,27,Male,Sandals,Footwear,128.39,Illinois,XL,Brown,Summer,5.0,No,Standard,No,No,32,Cash,Monthly
+CUST-0458,50,Other,Sneakers,Footwear,50.76,California,L,Gray,Fall,5.0,No,Express,Yes,Yes,7,Credit Card,Quarterly
+CUST-0459,23,Other,Boots,Footwear,61.89,Washington,M,Olive,Fall,4.8,No,Free Shipping,No,No,4,Credit Card,Annually
+CUST-0460,60,Other,Dress,Clothing,97.14,Ohio,M,Brown,Summer,5.0,Yes,Next Day Air,Yes,Yes,21,Credit Card,Quarterly
+CUST-0461,29,Male,Wireless Charger,Electronics,123.92,Illinois,N/A,Gray,Fall,4.5,No,Express,Yes,Yes,28,Apple Pay,Quarterly
+CUST-0462,60,female,Jeans,Clothing,78.44,Ohio,XL,Red,Summer,1.4,No,2-Day Shipping,No,No,49,Apple Pay,Monthly
+CUST-0463,69,female,Bluetooth Speaker,Electronics,90.83,Ohio,N/A,Red,Summer,4.2,No,Free Shipping,Yes,No,8,Cash,Weekly
+CUST-0464,63,male,Scarf,Accessories,37.10,Pennsylvania,N/A,Gray,Fall,5.0,No,Standard,No,No,8,Venmo,Weekly
+CUST-0465,20,Female,Belt,Accessories,87.25,Pennsylvania,N/A,Red,Summer,5.0,No,Standard,No,No,1,Credit Card,Annually
+CUST-0466,65,MALE,Smartwatch,Electronics,143.41,Ohio,N/A,Gray,Spring,3.8,No,Express,No,No,16,Debit Card,Monthly
+CUST-0467,33,female,Jacket,Clothing,108.67,California,XL,Gray,Winter,4.7,Yes,Standard,Yes,Yes,42,PayPal,Bi-Weekly
+CUST-0468,33,Male,Sandals,Footwear,113.66,Illinois,XL,Blue,Fall,5.0,No,Express,Yes,Yes,7,Debit Card,Annually
+CUST-0469,33,male,Bluetooth Speaker,Electronics,55.77,Pennsylvania,N/A,Navy,Spring,3.8,Yes,Standard,No,No,38,Debit Card,Bi-Weekly
+CUST-0470,26,FEMALE,Hair Dryer,Beauty & Grooming,102.98,Georgia,N/A,Olive,Fall,4.2,Yes,Express,Yes,Yes,3,Debit Card,Quarterly
+CUST-0471,65,FEMALE,Running Shoes,Footwear,165.26,California,L,Gray,Summer,4.7,No,Standard,No,No,15,Apple Pay,Weekly
+CUST-0472,70,Other,Tablet Case,Electronics,273.25,Florida,N/A,White,Summer,2.2,No,Standard,Yes,No,3,Venmo,Annually
+CUST-0473,65,Other,Hair Dryer,Beauty & Grooming,103.66,Texas,N/A,Navy,Winter,5.0,Yes,2-Day Shipping,Yes,No,3,Venmo,Weekly
+CUST-0474,67,female,Wireless Charger,Electronics,260.24,Colorado,N/A,Blue,Summer,5.0,No,Next Day Air,Yes,Yes,2,Credit Card,Monthly
+CUST-0475,40,FEMALE,Smartwatch,Electronics,83.70,California,N/A,Gray,Winter,4.2,Yes,Standard,Yes,Yes,5,Apple Pay,Weekly
+CUST-0476,43,Male,Belt,Accessories,101.45,Colorado,N/A,Brown,Winter,3.8,No,Free Shipping,No,No,25,Venmo,Bi-Weekly
+CUST-0477,26,Male,Headphones,Electronics,59.86,Florida,N/A,Black,Fall,5.0,No,Standard,No,No,8,Cash,Quarterly
+CUST-0478,21,Male,Loafers,Footwear,83.66,Pennsylvania,M,Black,Fall,3.4,Yes,Express,No,No,39,Credit Card,Weekly
+CUST-0479,23,Female,Scarf,Accessories,32.78,Arizona,N/A,Gray,Fall,5.0,No,Free Shipping,No,No,20,Cash,Monthly
+CUST-0480,38,female,Running Shoes,Footwear,73.89,Washington,N/A,Olive,Fall,5.0,No,Next Day Air,No,No,43,Debit Card,Bi-Weekly
+CUST-0481,62,female,Hat,Accessories,36.78,Illinois,N/A,White,Summer,3.5,Yes,2-Day Shipping,No,No,4,Venmo,Monthly
+CUST-0482,55,Male,Hat,Accessories,109.61,New York,N/A,Navy,Fall,4.5,No,Free Shipping,No,No,6,Debit Card,Quarterly
+CUST-0483,64,male,Moisturizer,Beauty & Grooming,41.09,Georgia,N/A,White,Winter,4.4,No,Express,Yes,Yes,6,Venmo,Bi-Weekly
+CUST-0484,26,Female,Backpack,Accessories,95.41,California,N/A,Navy,Summer,5.0,No,Standard,No,No,2,Cash,Annually
+CUST-0485,48,Female,Backpack,Accessories,88.37,Arizona,N/A,Gray,Spring,4.4,No,Standard,No,No,6,Debit Card,Annually
+CUST-0486,49,FEMALE,Perfume,Beauty & Grooming,50.59,North Carolina,N/A,Red,Spring,4.2,No,Standard,Yes,Yes,12,Apple Pay,Monthly
+CUST-0487,20,male,Smartwatch,Electronics,153.56,New York,N/A,Red,Spring,3.2,No,Express,No,No,4,Debit Card,Weekly
+CUST-0488,58,Male,Hair Dryer,Beauty & Grooming,107.46,Texas,N/A,Red,Winter,5.0,Yes,Standard,No,No,22,Debit Card,Weekly
+CUST-0489,49,female,Backpack,Accessories,41.49,Georgia,N/A,Blue,Summer,4.5,Yes,Standard,No,No,9,Venmo,Quarterly
+CUST-0490,24,Female,Sandals,Footwear,84.83,Arizona,N/A,Brown,Spring,2.4,Yes,Next Day Air,No,No,24,Cash,Weekly
+CUST-0491,37,female,Headphones,Electronics,224.38,New York,N/A,Gray,Fall,5.0,No,Free Shipping,Yes,No,7,Debit Card,Monthly
+CUST-0492,35,MALE,Sweater,Clothing,70.85,Colorado,M,Blue,Fall,4.8,No,Standard,Yes,Yes,34,Cash,Annually
+CUST-0493,58,MALE,Scarf,Accessories,16.32,Ohio,N/A,Brown,Summer,4.2,No,Standard,Yes,No,5,Apple Pay,Weekly
+CUST-0494,41,male,Belt,Accessories,31.37,Pennsylvania,N/A,Black,Fall,4.5,No,Express,No,No,1,Credit Card,Quarterly
+CUST-0495,54,male,Running Shoes,Footwear,187.74,North Carolina,L,Olive,Fall,4.8,No,2-Day Shipping,No,No,4,PayPal,Quarterly
+CUST-0496,70,female,Running Shoes,Footwear,45.48,New York,XL,Red,Winter,4.8,Yes,Standard,No,No,21,Credit Card,Monthly
+CUST-0497,58,female,Hoodie,Clothing,27.61,Texas,XL,Olive,Summer,3.8,No,Standard,Yes,No,2,Cash,Annually
+CUST-0498,29,female,Perfume,Beauty & Grooming,42.04,New York,N/A,Black,Spring,4.5,No,2-Day Shipping,No,No,38,Apple Pay,Annually
+CUST-0499,59,MALE,Jacket,Clothing,80.29,Washington,XL,Brown,Winter,5.0,Yes,Standard,No,No,13,Apple Pay,Quarterly
+CUST-0500,33,Other,Smartwatch,Electronics,151.85,Illinois,N/A,Olive,Fall,4.4,No,Next Day Air,No,No,2,Venmo,Monthly
+CUST-0501,,male,Moisturizer,Beauty & Grooming,47.43,Colorado,N/A,Blue,Summer,5.0,Yes,Next Day Air,No,No,14,Venmo,Monthly
+CUST-0502,41,FEMALE,Face Serum,Beauty & Grooming,34.03,Washington,N/A,Olive,Winter,5.0,No,Free Shipping,No,No,10,Apple Pay,Bi-Weekly
+CUST-0503,35,MALE,Dress,Clothing,47.65,Georgia,M,Gray,Fall,4.5,No,2-Day Shipping,No,No,7,Cash,Annually
+CUST-0504,21,female,Face Serum,Beauty & Grooming,78.57,Arizona,N/A,Brown,Summer,1.7,Yes,Standard,No,No,2,Venmo,Monthly
+CUST-0505,55,Other,Hair Dryer,Beauty & Grooming,77.05,New York,N/A,Brown,Spring,4.0,No,Standard,No,No,7,Credit Card,Quarterly
+CUST-0506,69,FEMALE,Hair Dryer,Beauty & Grooming,76.80,Ohio,N/A,Blue,Fall,3.7,Yes,Standard,No,No,13,Debit Card,Weekly
+CUST-0507,48,female,Running Shoes,Footwear,107.64,Georgia,M,Gray,Spring,5.0,No,Standard,No,No,5,PayPal,Annually
+CUST-0508,30,Other,Smartwatch,Electronics,278.96,Pennsylvania,N/A,Blue,Summer,5.0,No,Free Shipping,Yes,Yes,3,Debit Card,Monthly
+CUST-0509,44,Male,Headphones,Electronics, $283.62 ,Arizona,N/A,Gray,Summer,4.4,No,Express,Yes,No,2,PayPal,Annually
+CUST-0510,24,Male,Running Shoes,Footwear,114.55,Colorado,XL,Brown,Summer,4.7,No,Standard,Yes,Yes,17,Credit Card,Quarterly
+CUST-0511,38,Other,Smartwatch,Electronics,178.27,Georgia,N/A,Blue,Fall,4.2,No,Standard,No,No,19,Debit Card,Bi-Weekly
+CUST-0512,47,male,Sunglasses,Accessories,41.81,Pennsylvania,N/A,Red,Winter,5.0,No,Standard,No,No,1,Venmo,Monthly
+CUST-0513,54,male,Dress,Clothing,33.69,New York,N/A,Brown,Summer,5.0,No,Standard,No,No,6,Apple Pay,Weekly
+CUST-0514,47,MALE,Headphones,Electronics,134.44,Texas,N/A,Blue,Summer,4.4,No,Next Day Air,Yes,No,6,Venmo,Bi-Weekly
+CUST-0515,37,Female,T-Shirt,Clothing,86.34,Washington,M,Gray,Summer,4.5,No,Standard,No,No,22,Credit Card,Quarterly
+CUST-0516,,Other,Sandals,Footwear,108.59,Texas,N/A,White,Summer,5.0,No,Free Shipping,Yes,No,10,Venmo,Monthly
+CUST-0517,47,Male,Jacket,Clothing,117.39,Pennsylvania,L,Gray,Spring,4.5,No,Standard,No,No,1,PayPal,Bi-Weekly
+CUST-0518, -5 ,MALE,Running Shoes,Footwear,155.53,Washington,N/A,Red,Summer,4.2,No,2-Day Shipping,No,No,11,PayPal,Weekly
+CUST-0519,58,male,Scarf,Accessories,49.82,Pennsylvania,N/A,Black,Winter,5.0,No,Standard,Yes,No,27,Credit Card,Quarterly
+CUST-0520,52,female,Loafers,Footwear,45.10,Georgia,L,White,Winter,4.7,Yes,Standard,Yes,No,11,Cash,Quarterly
+CUST-0521,33,Female,Sunglasses,Accessories,89.60,Illinois,N/A,Navy,Fall,4.8,Yes,Free Shipping,No,No,6,Credit Card,Bi-Weekly
+CUST-0522,58,Male,Running Shoes,Footwear,46.70,North Carolina,XL,Brown,Summer,4.4,No,Standard,Yes,No,13,Apple Pay,Monthly
+CUST-0523,53,female,Dress,Clothing, $123.46 ,Georgia,M,White,Summer,5.0,Yes,Free Shipping,Yes,Yes,1,Venmo,Bi-Weekly
+CUST-0524,50,Female,Running Shoes,Footwear,73.81,Georgia,N/A,Black,Fall,4.8,No,Express,Yes,Yes,45,Venmo,Bi-Weekly
+CUST-0525,27,MALE,Hair Dryer,Beauty & Grooming,46.68,Pennsylvania,N/A,Brown,Winter,4.8,No,Standard,Yes,Yes,5,Venmo,Weekly
+CUST-0526,27,female,Running Shoes,Footwear,68.12,Florida,L,Navy,Winter,2.8,No,Next Day Air,Yes,Yes,11,Venmo,Monthly
+CUST-0527,56,female,Sandals,Footwear,63.11,Arizona,L,Blue,Spring,4.4,Yes,Express,No,No,7,Debit Card,Monthly
+CUST-0528,64,MALE,Moisturizer,Beauty & Grooming,58.92,New York,N/A,Blue,Fall,5.0,No,Express,No,No,11,Cash,Quarterly
+CUST-0529,55,female,Backpack,Accessories,66.23,Colorado,N/A,Red,Spring,4.7,No,Next Day Air,Yes,Yes,21,Debit Card,Weekly
+CUST-0530,47,MALE,Perfume,Beauty & Grooming, $80.22 ,North Carolina,N/A,Navy,Spring,4.4,Yes,2-Day Shipping,No,No,3,Apple Pay,Monthly
+CUST-0531,35,female,Hoodie,Clothing,77.69,Georgia,L,Red,Fall,5.0,No,Free Shipping,Yes,Yes,2,Apple Pay,Monthly
+CUST-0532,58,female,Scarf,Accessories,55.18,Ohio,N/A,Olive,Summer,5.0,Yes,Standard,Yes,Yes,13,Debit Card,Annually
+CUST-0533,23,FEMALE,Hair Dryer,Beauty & Grooming,31.97,Arizona,N/A,Blue,Spring,4.2,No,Standard,No,No,23,PayPal,Bi-Weekly
+CUST-0534,59,Other,Running Shoes,Footwear,80.33,Georgia,N/A,Gray,Winter,3.7,No,Next Day Air,No,No,6,Apple Pay,Monthly
+CUST-0535,33,male,Moisturizer,Beauty & Grooming,83.22,North Carolina,N/A,Navy,Spring,5.0,No,Express,Yes,No,15,Debit Card,Monthly
+CUST-0536,57,female,Tablet Case,Electronics,177.79,Washington,N/A,Brown,Summer,2.4,Yes,Free Shipping,No,No,6,Venmo,Quarterly
+CUST-0537,26,female,Sandals,Footwear,146.09,Pennsylvania,M,Olive,Spring,5.0,No,Express,Yes,No,6,PayPal,Bi-Weekly
+CUST-0538,66,Female,Sneakers,Footwear,116.77,Colorado,XL,Red,Winter,4.2,No,Standard,Yes,Yes,10,PayPal,Monthly
+CUST-0539,59,FEMALE,Hoodie,Clothing,76.95,Colorado,L,White,Summer,1.7,Yes,Standard,Yes,No,10,PayPal,Bi-Weekly
+CUST-0540,52,Female,Backpack,Accessories,77.97,Texas,N/A,Navy,Winter,1.0,No,2-Day Shipping,No,No,34,Apple Pay,Weekly
+CUST-0541,51,Female,Jacket,Clothing,47.21,Pennsylvania,XL,White,Spring,4.4,Yes,2-Day Shipping,No,No,9,Debit Card,Annually
+CUST-0542,60,FEMALE,Scarf,Accessories,69.78,Texas,N/A,Brown,Summer,4.8,No,Express,Yes,Yes,42,Debit Card,Annually
+CUST-0543,68,Other,Hat,Accessories,19.37,North Carolina,N/A,Navy,Fall,5.0,Yes,2-Day Shipping,Yes,Yes,6,Debit Card,Annually
+CUST-0544,41,FEMALE,Jeans,Clothing,36.34,Florida,N/A,Black,Spring,5.0,No,Standard,Yes,No,3,PayPal,Quarterly
+CUST-0545,43,Male,Running Shoes,Footwear,135.16,Colorado,L,Gray,Fall,4.0,No,Express,Yes,No,5,Credit Card,Quarterly
+CUST-0546,26,FEMALE,Sneakers,Footwear,61.72,Arizona,L,Red,Fall,4.4,No,Standard,No,No,2,Credit Card,Annually
+CUST-0547,51,Male,Bluetooth Speaker,Electronics,82.04,Florida,N/A,Red,Fall,4.2,No,Free Shipping,No,No,7,PayPal,Monthly
+CUST-0548,27,male,Sunglasses,Accessories,82.63,New York,N/A,Gray,Summer,4.4,No,Express,No,No,32,Venmo,Annually
+CUST-0549,53,male,T-Shirt,Clothing,103.75,Washington,S,Navy,Spring,4.0,No,Express,No,No,15,Cash,Weekly
+CUST-0550,59,Other,Tablet Case,Electronics,149.67,North Carolina,N/A,Blue,Fall,5.0,No,2-Day Shipping,Yes,Yes,13,Debit Card,Monthly
+CUST-0551,19,female,Sunglasses,Accessories,107.38,Colorado,N/A,Olive,Summer,5.0,No,Express,No,No,3,Apple Pay,Quarterly
+CUST-0552,33,Female,Loafers,Footwear,171.67,Pennsylvania,L,Blue,Summer,4.5,Yes,Next Day Air,Yes,No,1,PayPal,Bi-Weekly
+CUST-0553,60,female,Hair Dryer,Beauty & Grooming,80.03,Arizona,N/A,Navy,Winter,4.2,Yes,Standard,Yes,No,5,Venmo,Annually
+CUST-0554,61,Male,T-Shirt,Clothing,27.47,Washington,M,Navy,Summer,4.0,No,2-Day Shipping,No,No,6,PayPal,Monthly
+CUST-0555,28,Female,Sandals,Footwear,176.98,Illinois,M,White,Summer,5.0,No,Standard,Yes,Yes,25,Venmo,Monthly
+CUST-0556,29,female,Jacket,Clothing,133.86,Texas,N/A,Blue,Winter,5.0,No,Free Shipping,No,No,10,Apple Pay,Annually
+CUST-0557,57,MALE,Smartwatch,Electronics, $285.42 ,Washington,N/A,Navy,Spring,4.8,No,Express,No,No,48,Cash,Quarterly
+CUST-0558,20,Female,Perfume,Beauty & Grooming, $54.20 ,Colorado,N/A,Blue,Winter,4.7,No,Free Shipping,Yes,Yes,5,PayPal,Quarterly
+CUST-0559,46,FEMALE,Shorts,Clothing,101.62,New York,M,White,Summer,4.2,No,Standard,Yes,Yes,3,Venmo,Weekly
+CUST-0560,47,FEMALE,Hat,Accessories,88.94,New York,N/A,White,Spring,4.8,Yes,Standard,Yes,Yes,2,Cash,Quarterly
+CUST-0561,36,FEMALE,Perfume,Beauty & Grooming,43.69,North Carolina,N/A,Gray,Spring,5.0,Yes,Free Shipping,No,No,17,Venmo,Quarterly
+CUST-0562,45,male,Hat,Accessories,108.51,California,N/A,White,Winter,4.8,Yes,Free Shipping,No,No,4,Credit Card,Weekly
+CUST-0563,41,FEMALE,Perfume,Beauty & Grooming,92.99,Illinois,N/A,Brown,Fall,4.8,Yes,Next Day Air,Yes,Yes,7,Debit Card,Quarterly
+CUST-0564,27,Female,Bluetooth Speaker,Electronics,132.27,Washington,N/A,Black,Winter,5.0,No,Standard,No,No,23,PayPal,Monthly
+CUST-0565,43,Female,Scarf,Accessories,78.72,Ohio,N/A,Black,Fall,5.0,No,Free Shipping,No,No,41,Debit Card,Bi-Weekly
+CUST-0566,37,FEMALE,Boots,Footwear,144.19,Arizona,L,Navy,Fall,4.5,Yes,Express,Yes,Yes,18,Cash,Quarterly
+CUST-0567,54,Other,Hat,Accessories,48.79,North Carolina,N/A,Gray,Summer,4.5,No,Standard,No,No,18,Credit Card,Annually
+CUST-0568,64,male,Jacket,Clothing,69.80,Ohio,M,Gray,Spring,4.7,No,Standard,Yes,Yes,5,PayPal,Bi-Weekly
+CUST-0569,25,male,Dress,Clothing,126.75,California,L,Blue,Summer,3.0,Yes,Next Day Air,No,No,2,Debit Card,Quarterly
+CUST-0570,66,male,Hoodie,Clothing,77.43,California,S,Black,Fall,4.4,Yes,Free Shipping,Yes,Yes,13,Apple Pay,Annually
+CUST-0571,36,male,Face Serum,Beauty & Grooming,64.70,Texas,N/A,Navy,Spring,4.8,Yes,Free Shipping,No,No,10,Debit Card,Quarterly
+CUST-0572,59,Other,Smartwatch,Electronics,75.56,Florida,N/A,Gray,Spring,4.7,Yes,Next Day Air,No,No,15,PayPal,Bi-Weekly
+CUST-0573,66,FEMALE,Headphones,Electronics,217.26,Florida,N/A,Black,Summer,3.5,Yes,Free Shipping,No,No,2,Debit Card,Bi-Weekly
+CUST-0574, -5 ,FEMALE,Moisturizer,Beauty & Grooming,87.88,Florida,N/A,Olive,Fall,4.8,No,Standard,No,No,4,PayPal,Bi-Weekly
+CUST-0575,24,FEMALE,Running Shoes,Footwear,151.68,Illinois,L,Brown,Spring,4.2,No,2-Day Shipping,Yes,Yes,13,Apple Pay,Bi-Weekly
+CUST-0576,64,male,Bluetooth Speaker,Electronics,178.01,Florida,N/A,White,Spring,5.0,No,Free Shipping,No,No,20,Cash,Annually
+CUST-0577,41,Female,Sandals,Footwear, $99.06 ,New York,L,Navy,Fall,4.2,Yes,Next Day Air,No,No,4,PayPal,Weekly
+CUST-0578,47,Other,Face Serum,Beauty & Grooming,82.26,Pennsylvania,N/A,Red,Spring,1.5,No,Express,No,No,10,Apple Pay,Monthly
+CUST-0579,35,Male,Sunglasses,Accessories,15.20,Pennsylvania,N/A,Brown,Summer,5.0,Yes,Express,No,No,2,Apple Pay,Monthly
+CUST-0580,38,FEMALE,Watch,Accessories,64.09,Ohio,N/A,Red,Fall,5.0,No,2-Day Shipping,Yes,Yes,7,Cash,Bi-Weekly
+CUST-0581,58,Female,Moisturizer,Beauty & Grooming,32.56,Florida,N/A,Red,Spring,5.0,No,Express,No,No,13,Cash,Bi-Weekly
+CUST-0582,49,Male,Hat,Accessories,113.38,Washington,N/A,Red,Spring,3.8,No,Free Shipping,No,No,25,Venmo,Weekly
+CUST-0583,62,male,Sandals,Footwear, $75.34 ,Illinois,S,Gray,Summer,5.0,Yes,Standard,No,No,20,Credit Card,Annually
+CUST-0584,31,male,Tablet Case,Electronics, $45.68 ,Washington,N/A,Olive,Spring,3.5,No,Express,No,No,47,Venmo,Annually
+CUST-0585,61,female,Jacket,Clothing,29.45,Arizona,S,Brown,Winter,5.0,No,Express,Yes,Yes,5,Debit Card,Weekly
+CUST-0586,,Female,Perfume,Beauty & Grooming,82.74,Georgia,N/A,Black,Fall,4.8,No,Standard,No,No,18,Debit Card,Weekly
+CUST-0587,22,Female,Bluetooth Speaker,Electronics,201.74,Illinois,N/A,Navy,Summer,4.8,No,Express,No,No,1,Credit Card,Bi-Weekly
+CUST-0588,56,MALE,Jacket,Clothing,82.06,Georgia,S,Red,Winter,1.5,No,Express,Yes,Yes,20,Venmo,Bi-Weekly
+CUST-0589,25,Male,Sneakers,Footwear,141.37,New York,M,Red,Spring,4.2,Yes,Standard,No,No,24,Credit Card,Weekly
+CUST-0590,51,Male,Sunglasses,Accessories,65.44,Florida,N/A,White,Summer,4.8,No,Free Shipping,Yes,Yes,10,Debit Card,Annually
+CUST-0591,28,Female,Wireless Charger,Electronics,226.85,Pennsylvania,N/A,Black,Summer,4.4,No,Next Day Air,No,No,24,Debit Card,Bi-Weekly
+CUST-0592,49,Other,Jacket,Clothing,93.98,California,L,Blue,Winter,4.8,No,2-Day Shipping,Yes,Yes,23,Venmo,Quarterly
+CUST-0593,62,MALE,Face Serum,Beauty & Grooming,82.23,Georgia,N/A,White,Fall,4.4,No,Next Day Air,Yes,No,14,Apple Pay,Monthly
+CUST-0594,61,female,Belt,Accessories,34.78,Arizona,N/A,Blue,Summer,4.4,No,Express,Yes,Yes,17,Cash,Bi-Weekly
+CUST-0595,39,Female,Wireless Charger,Electronics,179.89,North Carolina,N/A,White,Fall,2.5,No,2-Day Shipping,Yes,Yes,4,Venmo,Annually
+CUST-0596,44,Female,Backpack,Accessories,66.40,Texas,N/A,Navy,Spring,4.0,Yes,Standard,Yes,Yes,28,Cash,Quarterly
+CUST-0597,54,Male,T-Shirt,Clothing,63.82,North Carolina,L,Olive,Summer,3.7,No,Free Shipping,Yes,No,1,PayPal,Weekly
+CUST-0598,35,Other,Headphones,Electronics,152.17,Florida,N/A,Blue,Spring,1.8,No,Next Day Air,No,No,11,Credit Card,Quarterly
+CUST-0599,65,female,Hair Dryer,Beauty & Grooming,59.30,Washington,N/A,Olive,Spring,4.7,No,Express,Yes,Yes,47,Cash,Quarterly
+CUST-0600,31,male,Watch,Accessories,109.34,Colorado,N/A,Gray,Spring,4.0,No,Standard,Yes,Yes,1,Debit Card,Monthly
+CUST-0601,34,female,Running Shoes,Footwear, $129.90 ,Pennsylvania,L,Black,Summer,2.2,Yes,Next Day Air,Yes,Yes,3,PayPal,Quarterly
+CUST-0602,32,female,Sunglasses,Accessories,24.69,Arizona,N/A,Navy,Fall,4.5,No,Standard,No,No,47,Credit Card,Weekly
+CUST-0603,68,Female,Perfume,Beauty & Grooming,68.03,California,N/A,Olive,Summer,5.0,No,Express,No,No,23,PayPal,Bi-Weekly
+CUST-0604,41,MALE,Watch,Accessories,26.54,New York,N/A,Red,Summer,1.5,No,Express,No,No,5,Debit Card,Annually
+CUST-0605,63,Other,Wireless Charger,Electronics,162.43,North Carolina,N/A,Olive,Fall,2.5,No,Standard,Yes,Yes,12,Debit Card,Annually
+CUST-0606,59,Other,Watch,Accessories,38.84,Ohio,N/A,Olive,Summer,4.5,No,Standard,Yes,Yes,36,Credit Card,Monthly
+CUST-0607,59,Other,Headphones,Electronics,156.66,Ohio,N/A,White,Fall,4.4,No,Standard,No,No,47,Venmo,Monthly
+CUST-0608,58,MALE,Backpack,Accessories,79.36,Georgia,N/A,White,Winter,5.0,No,Standard,No,No,1,PayPal,Quarterly
+CUST-0609,64,FEMALE,Sunglasses,Accessories,24.78,Illinois,N/A,Black,Summer,3.7,Yes,Free Shipping,No,No,2,Credit Card,Weekly
+CUST-0610,64,female,Jeans,Clothing,78.86,Washington,N/A,Olive,Winter,5.0,No,Express,No,No,3,Venmo,Bi-Weekly
+CUST-0611,55,MALE,Scarf,Accessories,100.57,Illinois,N/A,Brown,Winter,2.7,No,Free Shipping,Yes,Yes,2,Debit Card,Bi-Weekly
+CUST-0612,50,male,Bluetooth Speaker,Electronics,76.42,New York,N/A,Olive,Spring,4.5,Yes,Express,Yes,No,32,Debit Card,Quarterly
+CUST-0613,31,female,Smartwatch,Electronics,75.59,New York,N/A,White,Spring,2.8,Yes,Express,No,No,50,Cash,Bi-Weekly
+CUST-0614, -5 ,Female,Jeans,Clothing,58.51,New York,S,Navy,Fall,4.0,No,Standard,Yes,Yes,4,Debit Card,Weekly
+CUST-0615,51,Male,Moisturizer,Beauty & Grooming,89.85,Ohio,N/A,Gray,Fall,1.4,No,Next Day Air,No,No,3,Cash,Quarterly
+CUST-0616,68,Other,Hat,Accessories,30.62,New York,N/A,Navy,Spring,5.0,Yes,Standard,No,No,6,Debit Card,Quarterly
+CUST-0617,60,FEMALE,Face Serum,Beauty & Grooming,52.78,Washington,N/A,White,Spring,1.4,No,Free Shipping,No,No,7,Apple Pay,Quarterly
+CUST-0618,63,female,Scarf,Accessories,106.26,Washington,N/A,Navy,Spring,5.0,No,Express,Yes,Yes,26,Credit Card,Monthly
+CUST-0619,41,male,T-Shirt,Clothing,80.52,Arizona,N/A,Blue,Winter,5.0,No,Next Day Air,No,No,4,Cash,Annually
+CUST-0620,66,female,Hoodie,Clothing,63.25,Ohio,N/A,Gray,Fall,5.0,No,Standard,No,No,32,Cash,Annually
+CUST-0621,51,Female,Jeans,Clothing,134.48,Illinois,N/A,Red,Spring,4.8,No,Next Day Air,Yes,Yes,43,PayPal,Annually
+CUST-0622,25,Other,Sandals,Footwear,92.65,Colorado,M,Brown,Spring,2.8,No,Standard,Yes,Yes,38,PayPal,Bi-Weekly
+CUST-0623,36,male,Face Serum,Beauty & Grooming,104.34,New York,N/A,Blue,Summer,2.5,No,Express,No,No,4,Cash,Annually
+CUST-0624,68,Male,Sunglasses,Accessories,114.22,New York,N/A,White,Summer,3.2,No,Next Day Air,Yes,No,18,Debit Card,Quarterly
+CUST-0625,69,female,Running Shoes,Footwear,137.44,Florida,XL,Brown,Winter,4.4,Yes,Standard,No,No,36,Credit Card,Monthly
+CUST-0626,18,male,Headphones,Electronics,230.36,Georgia,N/A,Olive,Spring,4.0,No,Next Day Air,Yes,Yes,11,Credit Card,Monthly
+CUST-0627,62,male,Smartwatch,Electronics,283.66,Arizona,N/A,Blue,Winter,1.4,No,Free Shipping,No,No,7,Credit Card,Monthly
+CUST-0628,67,male,Backpack,Accessories,99.04,Georgia,N/A,White,Fall,5.0,No,2-Day Shipping,No,No,38,Credit Card,Monthly
+CUST-0629,22,Male,Perfume,Beauty & Grooming,68.78,North Carolina,N/A,Gray,Spring,4.2,No,Express,No,No,14,Cash,Bi-Weekly
+CUST-0630,61,MALE,Sandals,Footwear,120.83,Georgia,M,Black,Winter,3.8,No,Free Shipping,Yes,Yes,17,Apple Pay,Bi-Weekly
+CUST-0631,63,female,Hat,Accessories,27.03,North Carolina,N/A,Navy,Spring,5.0,Yes,Standard,No,No,6,Debit Card,Bi-Weekly
+CUST-0632,25,MALE,Dress,Clothing,49.17,Texas,S,Olive,Fall,5.0,No,Next Day Air,No,No,2,Debit Card,Monthly
+CUST-0633,60,Female,Bluetooth Speaker,Electronics,145.49,California,N/A,Brown,Fall,3.0,No,Standard,Yes,Yes,50,Venmo,Weekly
+CUST-0634,59,Female,Smartwatch,Electronics,134.60,Texas,N/A,Black,Summer,4.5,Yes,2-Day Shipping,No,No,19,Venmo,Monthly
+CUST-0635,60,MALE,Hat,Accessories,115.50,Florida,N/A,Navy,Winter,5.0,Yes,Standard,No,No,18,Credit Card,Quarterly
+CUST-0636,37,FEMALE,Wireless Charger,Electronics,137.50,North Carolina,N/A,Olive,Spring,4.7,Yes,Standard,Yes,Yes,18,Debit Card,Bi-Weekly
+CUST-0637,62,Male,Sweater,Clothing,128.03,New York,S,Brown,Summer,3.2,Yes,Standard,Yes,No,6,Venmo,Quarterly
+CUST-0638,33,MALE,T-Shirt,Clothing,117.62,Arizona,L,Navy,Spring,5.0,No,Standard,Yes,Yes,43,PayPal,Annually
+CUST-0639,40,male,Tablet Case,Electronics,194.94,Texas,N/A,Navy,Summer,5.0,Yes,Free Shipping,Yes,Yes,39,PayPal,Annually
+CUST-0640,64,Female,Hat,Accessories,102.65,Texas,N/A,Brown,Winter,1.4,Yes,Standard,No,No,13,PayPal,Weekly
+CUST-0641,32,FEMALE,Boots,Footwear,148.49,North Carolina,L,Brown,Summer,5.0,No,Express,No,No,7,Debit Card,Monthly
+CUST-0642,64,Other,Jeans,Clothing,71.67,Arizona,M,Black,Summer,5.0,No,Standard,No,No,6,PayPal,Weekly
+CUST-0643,32,Other,Running Shoes,Footwear,118.72,Washington,N/A,White,Fall,3.7,Yes,Standard,No,No,15,Cash,Weekly
+CUST-0644,22,female,Perfume,Beauty & Grooming, $96.25 ,California,N/A,Black,Spring,5.0,Yes,Standard,No,No,1,Cash,Bi-Weekly
+CUST-0645,46,Other,Moisturizer,Beauty & Grooming,33.48,Pennsylvania,N/A,White,Fall,5.0,Yes,Express,Yes,Yes,24,Credit Card,Bi-Weekly
+CUST-0646,50,MALE,Hoodie,Clothing, $68.64 ,Illinois,M,Red,Fall,4.0,No,Express,No,No,2,Debit Card,Bi-Weekly
+CUST-0647,38,male,Hoodie,Clothing, $60.66 ,Ohio,S,Red,Summer,3.7,No,Express,No,No,24,PayPal,Bi-Weekly
+CUST-0648,21,Male,Wireless Charger,Electronics,169.97,Illinois,N/A,Navy,Winter,4.2,No,Express,No,No,16,PayPal,Bi-Weekly
+CUST-0649,43,MALE,Hat,Accessories,85.30,Florida,N/A,Red,Summer,4.8,No,Express,Yes,No,1,Debit Card,Monthly
+CUST-0650,28,male,Belt,Accessories,57.34,Colorado,N/A,Navy,Fall,3.8,Yes,Standard,Yes,Yes,24,Venmo,Weekly
+CUST-0651,41,Female,Face Serum,Beauty & Grooming,32.08,Arizona,N/A,Black,Fall,1.8,No,2-Day Shipping,Yes,Yes,7,Apple Pay,Bi-Weekly
+CUST-0652,38,FEMALE,Jacket,Clothing,108.77,Ohio,S,Black,Summer,3.0,No,Standard,Yes,Yes,21,Credit Card,Weekly
+CUST-0653,57,Other,Hair Dryer,Beauty & Grooming,65.06,Georgia,N/A,Black,Spring,5.0,No,2-Day Shipping,Yes,Yes,12,Venmo,Annually
+CUST-0654,42,male,Bluetooth Speaker,Electronics,65.52,California,N/A,Gray,Winter,4.4,Yes,Standard,Yes,Yes,41,Cash,Annually
+CUST-0655,32,Female,Tablet Case,Electronics,227.91,Arizona,N/A,Navy,Summer,4.7,Yes,Standard,Yes,Yes,33,Credit Card,Monthly
+CUST-0656,65,Male,Hat,Accessories,39.95,Arizona,N/A,Black,Spring,2.2,No,Free Shipping,No,No,1,Venmo,Bi-Weekly
+CUST-0657,56,Male,Jacket,Clothing,42.71,Florida,L,Olive,Fall,2.5,No,Standard,No,No,4,Venmo,Bi-Weekly
+CUST-0658,34,male,T-Shirt,Clothing,52.84,Illinois,M,Brown,Summer,4.2,Yes,Express,No,No,46,Apple Pay,Quarterly
+CUST-0659,70,Male,Moisturizer,Beauty & Grooming,71.67,Arizona,N/A,Brown,Fall,4.2,No,Next Day Air,No,No,20,Cash,Monthly
+CUST-0660,66,MALE,Headphones,Electronics,128.38,Florida,N/A,Navy,Fall,4.4,Yes,Express,Yes,Yes,13,PayPal,Weekly
+CUST-0661,70,Female,Sunglasses,Accessories,74.21,California,N/A,Brown,Summer,4.0,No,Express,No,No,14,Apple Pay,Annually
+CUST-0662,51,MALE,Boots,Footwear,132.35,Georgia,S,Blue,Spring,5.0,No,Standard,Yes,Yes,12,Debit Card,Annually
+CUST-0663,27,female,Backpack,Accessories,54.72,California,N/A,Brown,Winter,2.8,No,Free Shipping,No,No,11,Apple Pay,Bi-Weekly
+CUST-0664,27,Female,Moisturizer,Beauty & Grooming,94.93,Florida,N/A,Black,Spring,4.7,No,Express,No,No,26,Credit Card,Quarterly
+CUST-0665,60,Female,Moisturizer,Beauty & Grooming,53.77,Colorado,N/A,Blue,Spring,4.7,Yes,Free Shipping,Yes,Yes,45,Venmo,Bi-Weekly
+CUST-0666,59,female,Sneakers,Footwear,76.97,Illinois,XL,Navy,Spring,5.0,No,Free Shipping,No,No,12,Apple Pay,Weekly
+CUST-0667,49,FEMALE,Bluetooth Speaker,Electronics,272.78,California,N/A,Red,Fall,2.2,Yes,Express,Yes,Yes,13,PayPal,Monthly
+CUST-0668,47,MALE,Jacket,Clothing,26.22,California,XL,White,Summer,5.0,No,2-Day Shipping,Yes,Yes,4,Credit Card,Bi-Weekly
+CUST-0669,60,MALE,Belt,Accessories,115.93,Pennsylvania,N/A,Blue,Spring,5.0,No,Standard,Yes,Yes,4,Debit Card,Annually
+CUST-0670,47,FEMALE,Tablet Case,Electronics,76.18,North Carolina,N/A,Navy,Spring,4.4,No,2-Day Shipping,Yes,Yes,6,Cash,Annually
+CUST-0671,70,Female,Skincare Set,Beauty & Grooming, $48.66 ,Florida,N/A,Brown,Spring,4.8,No,Free Shipping,No,No,4,Debit Card,Weekly
+CUST-0672,33,female,Skincare Set,Beauty & Grooming,32.93,Texas,N/A,Navy,Summer,4.4,No,Standard,Yes,No,5,Debit Card,Weekly
+CUST-0673,27,FEMALE,Sweater,Clothing,99.90,Ohio,N/A,Black,Fall,3.7,No,Standard,No,No,30,PayPal,Weekly
+CUST-0674,56,FEMALE,Loafers,Footwear,149.28,Illinois,N/A,Olive,Spring,4.4,No,Next Day Air,No,No,1,Cash,Quarterly
+CUST-0675,33,MALE,Bluetooth Speaker,Electronics,202.47,Illinois,N/A,Red,Spring,5.0,No,Next Day Air,No,No,5,PayPal,Annually
+CUST-0676,49,FEMALE,Running Shoes,Footwear,128.64,Colorado,N/A,Black,Winter,4.8,No,Standard,Yes,Yes,36,Debit Card,Quarterly
+CUST-0677,47,MALE,T-Shirt,Clothing,102.40,Illinois,L,Navy,Winter,4.5,Yes,Express,No,No,6,PayPal,Annually
+CUST-0678,68,female,Running Shoes,Footwear,175.72,Colorado,L,Navy,Fall,5.0,Yes,2-Day Shipping,Yes,No,43,PayPal,Bi-Weekly
+CUST-0679,61,male,Jeans,Clothing, $123.95 ,Colorado,XL,Blue,Winter,5.0,No,Next Day Air,No,No,16,PayPal,Weekly
+CUST-0680,25,FEMALE,Face Serum,Beauty & Grooming,34.83,Arizona,N/A,Olive,Summer,3.0,Yes,Express,Yes,Yes,18,PayPal,Weekly
+CUST-0681,57,Female,Bluetooth Speaker,Electronics,238.69,California,N/A,Blue,Summer,4.8,No,Standard,No,No,49,Apple Pay,Bi-Weekly
+CUST-0682,25,FEMALE,Face Serum,Beauty & Grooming,63.02,Texas,N/A,Gray,Fall,4.2,No,Express,No,No,18,Venmo,Annually
+CUST-0683,52,female,Belt,Accessories,89.14,Illinois,N/A,Olive,Winter,5.0,No,Free Shipping,Yes,Yes,1,Credit Card,Quarterly
+CUST-0684,18,Male,Jeans,Clothing,117.19,Texas,S,Olive,Fall,2.0,No,Express,No,No,13,Cash,Weekly
+CUST-0685,51,MALE,Hair Dryer,Beauty & Grooming,106.68,Florida,N/A,Red,Winter,5.0,No,Standard,Yes,No,41,Cash,Bi-Weekly
+CUST-0686,22,MALE,Running Shoes,Footwear,162.12,North Carolina,M,Black,Fall,4.0,No,Standard,Yes,Yes,22,Apple Pay,Weekly
+CUST-0687,43,MALE,Dress,Clothing,77.44,Washington,N/A,Blue,Winter,3.2,No,2-Day Shipping,Yes,Yes,6,Cash,Quarterly
+CUST-0688,33,FEMALE,Jacket,Clothing,31.11,Ohio,M,Gray,Winter,5.0,Yes,Express,No,No,25,Apple Pay,Bi-Weekly
+CUST-0689,54,MALE,Sandals,Footwear,183.52,Colorado,L,Gray,Summer,3.2,No,Express,No,No,5,PayPal,Monthly
+CUST-0690,44,Male,Bluetooth Speaker,Electronics,241.10,North Carolina,N/A,Olive,Fall,5.0,No,Free Shipping,No,No,22,Venmo,Annually
+CUST-0691,29,female,Jeans,Clothing,31.38,New York,M,Brown,Fall,3.7,No,Express,Yes,Yes,2,Apple Pay,Quarterly
+CUST-0692,21,MALE,Running Shoes,Footwear,51.45,Ohio,N/A,Brown,Fall,4.8,No,Free Shipping,Yes,Yes,45,Venmo,Quarterly
+CUST-0693,66,Other,Jeans,Clothing,26.99,North Carolina,L,White,Winter,2.2,No,Free Shipping,No,No,12,Cash,Annually
+CUST-0694,55,FEMALE,Hat,Accessories,65.19,North Carolina,N/A,Gray,Spring,4.5,Yes,Next Day Air,No,No,20,Credit Card,Bi-Weekly
+CUST-0695,28,Male,Bluetooth Speaker,Electronics,189.49,New York,N/A,Red,Winter,2.2,Yes,Next Day Air,Yes,Yes,5,Debit Card,Bi-Weekly
+CUST-0696,64,Female,Hoodie,Clothing,90.77,Colorado,L,White,Summer,5.0,Yes,Standard,Yes,Yes,3,Credit Card,Annually
+CUST-0697,27,MALE,Watch,Accessories,77.10,Arizona,N/A,Red,Spring,5.0,No,Free Shipping,Yes,Yes,23,Credit Card,Weekly
+CUST-0698,27,male,Sandals,Footwear,124.71,California,L,White,Summer,1.5,No,Express,Yes,Yes,1,PayPal,Annually
+CUST-0699,64,Male,Bluetooth Speaker,Electronics,67.25,New York,N/A,Olive,Fall,3.2,No,Next Day Air,No,No,3,Credit Card,Bi-Weekly
+CUST-0700,41,female,Tablet Case,Electronics,262.73,Ohio,N/A,Olive,Fall,4.2,No,Standard,No,No,50,Apple Pay,Quarterly
+CUST-0701,53,Male,Shorts,Clothing,115.11,Florida,S,Brown,Winter,3.0,No,Express,Yes,Yes,48,Cash,Monthly
+CUST-0702,19,Other,Hoodie,Clothing,105.99,Ohio,M,Olive,Spring,5.0,No,Express,Yes,Yes,14,Credit Card,Weekly
+CUST-0703,52,Other,Moisturizer,Beauty & Grooming,38.41,Washington,N/A,Gray,Summer,4.2,No,2-Day Shipping,No,No,20,Debit Card,Bi-Weekly
+CUST-0704,51,Female,Sandals,Footwear,53.35,Colorado,N/A,Black,Spring,5.0,No,Express,No,No,16,Venmo,Bi-Weekly
+CUST-0705,22,Other,Moisturizer,Beauty & Grooming,48.50,Illinois,N/A,Black,Fall,4.7,No,2-Day Shipping,Yes,Yes,6,Credit Card,Bi-Weekly
+CUST-0706,25,Other,Bluetooth Speaker,Electronics,266.56,Ohio,N/A,Blue,Spring,4.7,Yes,Standard,Yes,Yes,48,Cash,Annually
+CUST-0707,55,MALE,Sweater,Clothing,76.30,Colorado,M,Black,Summer,4.7,No,2-Day Shipping,No,No,38,Credit Card,Bi-Weekly
+CUST-0708,58,Other,Backpack,Accessories,72.30,Arizona,N/A,Brown,Summer,5.0,No,2-Day Shipping,No,No,3,Cash,Annually
+CUST-0709,22,MALE,Wireless Charger,Electronics,150.08,Georgia,N/A,Gray,Winter,5.0,No,Standard,Yes,No,23,Apple Pay,Quarterly
+CUST-0710,29,Other,Sandals,Footwear,88.44,Georgia,XL,Blue,Summer,4.5,No,Express,No,No,6,Debit Card,Weekly
+CUST-0711,32,FEMALE,Hoodie,Clothing,129.04,Georgia,M,Navy,Winter,4.8,No,Standard,No,No,4,Venmo,Quarterly
+CUST-0712,56,female,Scarf,Accessories,90.64,Georgia,N/A,Blue,Summer,2.0,Yes,Standard,Yes,Yes,2,Cash,Quarterly
+CUST-0713,18,MALE,Skincare Set,Beauty & Grooming,23.70,Illinois,N/A,Red,Winter,3.7,No,Next Day Air,No,No,17,Credit Card,Bi-Weekly
+CUST-0714,66,FEMALE,Boots,Footwear,188.13,Pennsylvania,S,Gray,Summer,4.5,No,Standard,No,No,33,Apple Pay,Annually
+CUST-0715,67,Other,Jeans,Clothing,66.44,Pennsylvania,L,Black,Summer,4.4,Yes,Express,Yes,Yes,6,Credit Card,Annually
+CUST-0716,52,MALE,Perfume,Beauty & Grooming,61.56,New York,N/A,Blue,Spring,4.5,No,2-Day Shipping,No,No,4,Cash,Quarterly
+CUST-0717,57,FEMALE,Face Serum,Beauty & Grooming,75.67,Georgia,N/A,Red,Fall,4.0,No,Next Day Air,No,No,11,Venmo,Bi-Weekly
+CUST-0718,21,Other,Wireless Charger,Electronics,46.34,Pennsylvania,N/A,Black,Summer,5.0,No,Express,Yes,Yes,6,PayPal,Weekly
+CUST-0719,41,MALE,Jacket,Clothing,80.83,Georgia,N/A,Blue,Summer,1.5,No,Next Day Air,Yes,No,4,Debit Card,Quarterly
+CUST-0720,34,Female,Shorts,Clothing,115.91,California,N/A,Brown,Fall,5.0,Yes,Express,No,No,19,Apple Pay,Quarterly
+CUST-0721,58,Female,Wireless Charger,Electronics,120.17,California,N/A,Black,Winter,3.2,Yes,Standard,Yes,No,4,Cash,Quarterly
+CUST-0722,38,MALE,Jacket,Clothing,28.19,Georgia,L,Red,Spring,1.7,Yes,Express,No,No,5,PayPal,Bi-Weekly
+CUST-0723,56,male,Headphones,Electronics,218.16,Colorado,N/A,Red,Spring,3.0,No,Standard,No,No,4,Apple Pay,Bi-Weekly
+CUST-0724,64,female,Perfume,Beauty & Grooming,108.51,Texas,N/A,Blue,Summer,2.7,No,Standard,Yes,Yes,3,Credit Card,Weekly
+CUST-0725,37,FEMALE,Belt,Accessories,30.29,Florida,N/A,Navy,Winter,4.7,No,Free Shipping,No,No,7,Credit Card,Quarterly
+CUST-0726,66,Female,Boots,Footwear,143.39,Georgia,XL,Navy,Spring,5.0,No,Next Day Air,Yes,No,15,Credit Card,Monthly
+CUST-0727,20,female,Skincare Set,Beauty & Grooming,100.44,Florida,N/A,Blue,Spring,1.8,No,Free Shipping,No,No,23,Venmo,Monthly
+CUST-0728,45,male,Boots,Footwear,177.93,Florida,N/A,Olive,Spring,4.7,Yes,Free Shipping,No,No,46,Cash,Monthly
+CUST-0729,27,MALE,Tablet Case,Electronics,133.43,North Carolina,N/A,Navy,Spring,4.4,No,Free Shipping,No,No,39,Cash,Bi-Weekly
+CUST-0730,69,Male,Face Serum,Beauty & Grooming,101.41,Colorado,N/A,Gray,Winter,3.2,Yes,Free Shipping,Yes,Yes,1,Debit Card,Bi-Weekly
+CUST-0731,29,MALE,Perfume,Beauty & Grooming,24.03,Texas,N/A,Gray,Summer,5.0,Yes,Express,No,No,8,Venmo,Annually
+CUST-0732,69,FEMALE,Bluetooth Speaker,Electronics,83.28,California,N/A,Gray,Fall,5.0,Yes,2-Day Shipping,No,No,3,Debit Card,Annually
+CUST-0733,37,female,Moisturizer,Beauty & Grooming, $89.58 ,Pennsylvania,N/A,Navy,Spring,4.4,No,2-Day Shipping,No,No,8,Cash,Weekly
+CUST-0734,60,female,Wireless Charger,Electronics,268.62,New York,N/A,Gray,Fall,1.5,No,Standard,No,No,7,Venmo,Quarterly
+CUST-0735,41,Other,Skincare Set,Beauty & Grooming,68.09,North Carolina,N/A,Red,Summer,4.5,No,Express,No,No,6,Venmo,Weekly
+CUST-0736,60,FEMALE,Tablet Case,Electronics,144.33,North Carolina,N/A,Brown,Winter,1.7,Yes,Standard,Yes,Yes,4,Cash,Annually
+CUST-0737,29,female,Hoodie,Clothing,137.44,Texas,S,Brown,Fall,4.4,No,Standard,No,No,12,Debit Card,Monthly
+CUST-0738,22,Male,Face Serum,Beauty & Grooming,32.40,Texas,N/A,Navy,Winter,4.7,Yes,Standard,No,No,6,Cash,Monthly
+CUST-0739,70,MALE,Hat,Accessories,102.68,North Carolina,N/A,Navy,Summer,5.0,No,Standard,No,No,20,PayPal,Monthly
+CUST-0740,47,Female,Running Shoes,Footwear,170.35,Arizona,L,Black,Spring,2.7,No,2-Day Shipping,No,No,33,Cash,Quarterly
+CUST-0741,44,Male,Tablet Case,Electronics,157.77,Georgia,N/A,Black,Spring,2.4,No,Next Day Air,No,No,10,Apple Pay,Bi-Weekly
+CUST-0742,20,FEMALE,Sunglasses,Accessories,61.26,Ohio,N/A,White,Winter,4.8,Yes,2-Day Shipping,Yes,No,24,Venmo,Monthly
+CUST-0743,36,Female,Loafers,Footwear,104.91,North Carolina,L,Blue,Winter,5.0,No,Standard,No,No,4,PayPal,Monthly
+CUST-0744,67,FEMALE,T-Shirt,Clothing,54.65,Texas,S,Brown,Fall,3.8,No,Standard,No,No,12,Debit Card,Annually
+CUST-0745,52,female,Dress,Clothing,74.37,Georgia,N/A,Gray,Fall,5.0,No,Express,No,No,3,Debit Card,Bi-Weekly
+CUST-0746,21,female,Wireless Charger,Electronics,120.57,Texas,N/A,Gray,Summer,5.0,No,Express,Yes,No,40,Cash,Monthly
+CUST-0747,56,Male,Sneakers,Footwear,189.53,Colorado,S,Navy,Fall,5.0,No,Next Day Air,Yes,No,25,Debit Card,Annually
+CUST-0748,70,male,Dress,Clothing,45.37,North Carolina,L,Black,Spring,3.5,No,Next Day Air,Yes,Yes,2,Apple Pay,Annually
+CUST-0749,57,male,Jacket,Clothing,57.49,Ohio,N/A,Black,Fall,5.0,No,Next Day Air,No,No,1,Credit Card,Quarterly
+CUST-0750,31,male,Jeans,Clothing,104.35,Pennsylvania,S,Blue,Spring,2.4,No,2-Day Shipping,No,No,13,Venmo,Monthly
+CUST-0751,41,FEMALE,Moisturizer,Beauty & Grooming,106.74,North Carolina,N/A,Black,Spring,4.5,No,2-Day Shipping,No,No,37,Cash,Quarterly
+CUST-0752,62,Female,Tablet Case,Electronics,278.89,Illinois,N/A,Blue,Fall,5.0,Yes,Express,Yes,No,35,Credit Card,Bi-Weekly
+CUST-0753,18,Male,Smartwatch,Electronics,134.75,Illinois,N/A,Navy,Spring,4.8,No,Free Shipping,Yes,No,1,Credit Card,Weekly
+CUST-0754,44,Other,Hoodie,Clothing,53.09,California,M,White,Spring,4.5,Yes,Standard,No,No,4,Apple Pay,Annually
+CUST-0755,46,male,Skincare Set,Beauty & Grooming,35.07,Florida,N/A,Red,Summer,5.0,Yes,Express,No,No,39,Debit Card,Weekly
+CUST-0756,46,Male,Shorts,Clothing,64.59,Texas,S,Navy,Spring,4.7,No,Express,No,No,5,Credit Card,Quarterly
+CUST-0757,45,Female,Moisturizer,Beauty & Grooming,71.21,Ohio,N/A,Navy,Spring,4.7,Yes,Standard,No,No,14,Credit Card,Annually
+CUST-0758,27,MALE,Hair Dryer,Beauty & Grooming,47.99,New York,N/A,Navy,Summer,5.0,Yes,Standard,No,No,6,PayPal,Bi-Weekly
+CUST-0759,34,Male,Belt,Accessories,37.20,New York,N/A,White,Winter,5.0,No,Free Shipping,No,No,6,Credit Card,Bi-Weekly
+CUST-0760,21,male,Running Shoes,Footwear,63.93,New York,M,Olive,Summer,1.2,No,Express,No,No,8,Cash,Weekly
+CUST-0761,32,Other,Bluetooth Speaker,Electronics,190.83,Colorado,N/A,Black,Summer,5.0,No,2-Day Shipping,No,No,4,Venmo,Weekly
+CUST-0762,65,MALE,Sneakers,Footwear,49.23,North Carolina,XL,Red,Summer,3.0,No,Standard,Yes,Yes,19,Debit Card,Quarterly
+CUST-0763,20,female,Sandals,Footwear,57.20,Illinois,L,Blue,Spring,4.5,No,Standard,Yes,No,3,Credit Card,Monthly
+CUST-0764,47,Female,Running Shoes,Footwear,107.91,Pennsylvania,M,Olive,Fall,3.2,Yes,Express,No,No,23,Venmo,Annually
+CUST-0765,44,Female,Boots,Footwear,148.13,Georgia,L,Gray,Summer,5.0,No,2-Day Shipping,Yes,Yes,42,PayPal,Bi-Weekly
+CUST-0766,70,Male,Sneakers,Footwear,166.00,Arizona,L,Olive,Winter,5.0,No,Express,Yes,Yes,6,Apple Pay,Monthly
+CUST-0767,33,female,Scarf,Accessories,56.27,New York,N/A,Red,Summer,5.0,Yes,Standard,Yes,Yes,7,Venmo,Monthly
+CUST-0768,29,Other,Tablet Case,Electronics,132.23,New York,N/A,Gray,Spring,4.4,Yes,Express,No,No,20,Credit Card,Monthly
+CUST-0769,34,FEMALE,Face Serum,Beauty & Grooming,30.47,Illinois,N/A,Gray,Spring,4.5,Yes,Free Shipping,Yes,No,11,Debit Card,Annually
+CUST-0770,27,Male,Hoodie,Clothing,108.94,Colorado,L,Navy,Winter,5.0,No,Standard,No,No,1,Credit Card,Quarterly
+CUST-0771,59,Other,Dress,Clothing,85.84,Ohio,M,Red,Winter,4.5,Yes,Express,Yes,No,19,PayPal,Quarterly
+CUST-0772,41,male,Perfume,Beauty & Grooming,85.65,Texas,N/A,Olive,Winter,4.2,Yes,Standard,Yes,No,14,Debit Card,Annually
+CUST-0773,49,Female,Jeans,Clothing,38.99,Arizona,S,Navy,Winter,5.0,Yes,Express,No,No,6,PayPal,Bi-Weekly
+CUST-0774,62,Other,Smartwatch,Electronics,190.02,Ohio,N/A,Gray,Fall,3.2,No,Standard,Yes,Yes,5,Debit Card,Weekly
+CUST-0775,49,Other,Shorts,Clothing,83.15,Texas,XL,White,Fall,4.7,Yes,2-Day Shipping,No,No,10,Debit Card,Quarterly
+CUST-0776,52,Other,Watch,Accessories,94.14,Florida,N/A,Navy,Summer,5.0,No,Next Day Air,No,No,3,Venmo,Annually
+CUST-0777,61,FEMALE,Running Shoes,Footwear,96.29,Washington,M,Olive,Spring,5.0,No,Next Day Air,No,No,11,Venmo,Weekly
+CUST-0778,49,male,Shorts,Clothing,52.18,Colorado,N/A,Olive,Summer,1.8,Yes,Free Shipping,Yes,Yes,20,PayPal,Annually
+CUST-0779,41,female,Hoodie,Clothing,109.01,Colorado,S,Olive,Spring,4.8,Yes,Standard,No,No,16,Credit Card,Annually
+CUST-0780,64,female,Skincare Set,Beauty & Grooming,25.42,Texas,N/A,Black,Fall,3.2,No,Standard,No,No,10,PayPal,Monthly
+CUST-0781,33,Other,Tablet Case,Electronics,138.53,Florida,N/A,White,Summer,4.5,Yes,Free Shipping,No,No,39,Cash,Quarterly
+CUST-0782,39,FEMALE,Face Serum,Beauty & Grooming,95.66,Colorado,N/A,Blue,Summer,2.0,No,Express,Yes,Yes,5,Cash,Monthly
+CUST-0783,20,Female,Sweater,Clothing,32.96,North Carolina,XL,Blue,Winter,1.0,Yes,Express,No,No,21,Debit Card,Quarterly
+CUST-0784,46,male,Jacket,Clothing,118.86,California,S,Red,Summer,4.8,Yes,Standard,No,No,21,Venmo,Bi-Weekly
+CUST-0785,25,FEMALE,Moisturizer,Beauty & Grooming,82.52,Arizona,N/A,Black,Summer,4.0,Yes,Standard,Yes,Yes,7,Apple Pay,Annually
+CUST-0786,53,Other,Moisturizer,Beauty & Grooming,42.32,Illinois,N/A,Blue,Summer,4.4,No,Free Shipping,Yes,Yes,2,Venmo,Bi-Weekly
+CUST-0787,34,male,Hair Dryer,Beauty & Grooming,21.55,Colorado,N/A,Navy,Summer,3.7,No,Express,No,No,5,Cash,Annually
+CUST-0788,55,Other,Backpack,Accessories,15.84,Arizona,N/A,Navy,Spring,5.0,No,Standard,No,No,21,Apple Pay,Monthly
+CUST-0789,67,Female,Jeans,Clothing,26.17,Arizona,N/A,Gray,Spring,5.0,No,Free Shipping,Yes,No,3,Debit Card,Monthly
+CUST-0790,30,male,Moisturizer,Beauty & Grooming,58.72,North Carolina,N/A,Gray,Spring,3.4,No,Standard,No,No,10,PayPal,Annually
+CUST-0791,31,male,Running Shoes,Footwear,67.85,Ohio,L,Navy,Fall,4.8,Yes,Standard,No,No,20,Venmo,Weekly
+CUST-0792,59,male,Loafers,Footwear,100.31,Colorado,XL,Brown,Fall,2.4,Yes,Standard,Yes,Yes,42,Apple Pay,Weekly
+CUST-0793,57,male,Bluetooth Speaker,Electronics,257.40,Florida,N/A,Navy,Summer,4.2,Yes,Standard,Yes,Yes,31,Credit Card,Bi-Weekly
+CUST-0794,,Female,Watch,Accessories,87.69,California,N/A,Brown,Winter,3.5,No,Standard,No,No,2,Apple Pay,Monthly
+CUST-0795,29,Female,Face Serum,Beauty & Grooming,44.38,Texas,N/A,Black,Summer,4.5,Yes,2-Day Shipping,No,No,7,Credit Card,Weekly
+CUST-0796,28,FEMALE,Boots,Footwear,99.13,Colorado,N/A,Brown,Spring,5.0,No,Next Day Air,Yes,Yes,50,Venmo,Bi-Weekly
+CUST-0797,41,FEMALE,Skincare Set,Beauty & Grooming,76.60,New York,N/A,Navy,Summer,4.0,No,Next Day Air,No,No,3,Cash,Monthly
+CUST-0798,27,Female,Smartwatch,Electronics,54.46,New York,N/A,Black,Spring,4.7,Yes,Next Day Air,No,No,6,Venmo,Weekly
+CUST-0799,22,female,Shorts,Clothing,119.80,New York,N/A,Blue,Fall,3.4,No,2-Day Shipping,Yes,Yes,40,Debit Card,Monthly
+CUST-0800,29,Female,Hoodie,Clothing,123.57,Illinois,N/A,Red,Summer,5.0,No,Next Day Air,No,No,17,Debit Card,Weekly
+CUST-0801,49,MALE,Face Serum,Beauty & Grooming,20.93,Colorado,N/A,Red,Fall,2.4,Yes,Next Day Air,No,No,4,Debit Card,Bi-Weekly
+CUST-0802,65,male,Smartwatch,Electronics,116.32,North Carolina,N/A,Navy,Spring,4.5,No,Standard,No,No,45,Apple Pay,Annually
+CUST-0803,55,male,T-Shirt,Clothing,62.10,Washington,N/A,Red,Summer,4.5,No,Free Shipping,No,No,44,Cash,Monthly
+CUST-0804,20,female,Headphones,Electronics,199.81,Florida,N/A,White,Summer,4.0,Yes,Next Day Air,No,No,1,Cash,Weekly
+CUST-0805,29,Other,Hoodie,Clothing,111.16,Pennsylvania,N/A,Red,Winter,5.0,No,Standard,No,No,9,Debit Card,Monthly
+CUST-0806,61,Male,Shorts,Clothing,69.65,Florida,L,Olive,Winter,4.4,No,Express,Yes,No,2,Apple Pay,Bi-Weekly
+CUST-0807,45,Other,Running Shoes,Footwear,71.54,Georgia,M,White,Fall,5.0,No,Express,No,No,22,PayPal,Quarterly
+CUST-0808,57,male,Face Serum,Beauty & Grooming,69.46,Pennsylvania,N/A,Red,Winter,1.8,No,Free Shipping,Yes,Yes,30,Venmo,Monthly
+CUST-0809,24,Male,Hat,Accessories,43.37,California,N/A,Olive,Summer,5.0,Yes,Free Shipping,No,No,39,Debit Card,Annually
+CUST-0810,47,Other,Smartwatch,Electronics,261.83,Pennsylvania,N/A,Gray,Summer,5.0,No,Standard,Yes,Yes,7,Debit Card,Bi-Weekly
+CUST-0811,45,MALE,Backpack,Accessories,31.28,Arizona,N/A,Navy,Spring,4.7,No,Standard,No,No,7,Credit Card,Annually
+CUST-0812,66,FEMALE,Jacket,Clothing,134.56,Washington,N/A,Navy,Spring,4.7,No,Free Shipping,No,No,12,Debit Card,Annually
+CUST-0813,47,MALE,Hoodie,Clothing,136.54,Colorado,XL,Navy,Spring,5.0,Yes,Express,Yes,No,13,Venmo,Monthly
+CUST-0814,38,female,Boots,Footwear,131.01,Colorado,XL,Black,Winter,5.0,No,Next Day Air,No,No,21,Debit Card,Annually
+CUST-0815,66,female,Face Serum,Beauty & Grooming,61.16,Ohio,N/A,Blue,Fall,4.7,No,Standard,No,No,44,Venmo,Monthly
+CUST-0816,36,Other,Tablet Case,Electronics,183.29,Pennsylvania,N/A,Blue,Spring,3.4,Yes,Next Day Air,No,No,8,Apple Pay,Bi-Weekly
+CUST-0817,20,Female,Smartwatch,Electronics, $175.98 ,Georgia,N/A,Navy,Fall,4.4,No,Standard,Yes,Yes,7,Cash,Weekly
+CUST-0818,70,MALE,Skincare Set,Beauty & Grooming,109.54,Pennsylvania,N/A,Gray,Spring,3.5,No,2-Day Shipping,Yes,Yes,7,Cash,Quarterly
+CUST-0819,67,MALE,Hat,Accessories,114.78,North Carolina,N/A,Gray,Winter,5.0,No,2-Day Shipping,No,No,4,Cash,Weekly
+CUST-0820,28,female,T-Shirt,Clothing,37.99,Illinois,L,Blue,Summer,4.0,No,Standard,Yes,Yes,19,PayPal,Monthly
+CUST-0821,68,Other,Sneakers,Footwear,94.91,Texas,M,Navy,Spring,4.4,Yes,2-Day Shipping,No,No,3,Debit Card,Monthly
+CUST-0822,52,male,Belt,Accessories,49.26,Florida,N/A,Olive,Spring,4.0,No,Standard,No,No,9,Credit Card,Bi-Weekly
+CUST-0823,23,Other,Dress,Clothing,114.60,Pennsylvania,L,Gray,Fall,4.8,No,Express,Yes,Yes,3,PayPal,Monthly
+CUST-0824,50,male,Wireless Charger,Electronics,268.64,Washington,N/A,Blue,Spring,3.5,No,Express,No,No,12,Apple Pay,Quarterly
+CUST-0825,64,male,Shorts,Clothing,115.79,Florida,L,Blue,Summer,1.2,No,Express,Yes,Yes,10,Cash,Bi-Weekly
+CUST-0826,56,Female,Headphones,Electronics,242.08,Texas,N/A,Brown,Winter,3.4,No,Express,Yes,Yes,39,Cash,Monthly
+CUST-0827,31,male,Sandals,Footwear,158.72,Colorado,XL,Gray,Fall,3.5,No,Free Shipping,No,No,20,Venmo,Weekly
+CUST-0828,70,female,Loafers,Footwear,82.26,California,N/A,Black,Spring,2.7,No,Standard,Yes,Yes,6,Cash,Monthly
+CUST-0829,52,MALE,Tablet Case,Electronics,134.41,Georgia,N/A,Blue,Winter,4.5,Yes,2-Day Shipping,Yes,No,5,Apple Pay,Annually
+CUST-0830,25,Other,Perfume,Beauty & Grooming,68.49,Colorado,N/A,White,Summer,4.7,Yes,Next Day Air,No,No,3,Venmo,Annually
+CUST-0831,39,Other,Shorts,Clothing,55.58,Georgia,S,White,Summer,5.0,Yes,Express,Yes,Yes,5,PayPal,Annually
+CUST-0832,52,Male,Belt,Accessories,17.38,Arizona,N/A,Navy,Spring,4.7,Yes,Standard,No,No,14,PayPal,Monthly
+CUST-0833,38,FEMALE,Face Serum,Beauty & Grooming,89.19,Florida,N/A,Navy,Winter,1.8,Yes,Next Day Air,No,No,32,Venmo,Bi-Weekly
+CUST-0834,37,Female,Belt,Accessories,19.44,New York,N/A,White,Spring,4.0,No,Standard,No,No,18,Cash,Annually
+CUST-0835,43,Female,Headphones,Electronics,137.24,North Carolina,N/A,Black,Spring,4.7,No,Free Shipping,No,No,17,Debit Card,Bi-Weekly
+CUST-0836,42,Other,Smartwatch,Electronics,236.41,Florida,N/A,Red,Spring,4.7,No,Express,Yes,Yes,44,Debit Card,Quarterly
+CUST-0837,33,male,Loafers,Footwear,162.05,New York,N/A,Brown,Fall,4.2,No,Free Shipping,No,No,1,Apple Pay,Weekly
+CUST-0838,52,Male,Sandals,Footwear,46.20,Georgia,S,Blue,Fall,4.5,Yes,Free Shipping,Yes,Yes,21,Venmo,Weekly
+CUST-0839,62,Other,Perfume,Beauty & Grooming,104.46,Illinois,N/A,Olive,Fall,2.8,Yes,Free Shipping,Yes,No,1,Debit Card,Monthly
+CUST-0840,45,Other,Face Serum,Beauty & Grooming,93.87,California,N/A,Gray,Fall,5.0,No,Express,Yes,Yes,19,Venmo,Bi-Weekly
+CUST-0841,36,Other,Bluetooth Speaker,Electronics,37.15,Washington,N/A,Gray,Winter,5.0,No,Express,Yes,No,1,Cash,Bi-Weekly
+CUST-0842,23,MALE,Dress,Clothing, $100.02 ,Arizona,XL,Blue,Spring,4.2,No,2-Day Shipping,Yes,Yes,44,Debit Card,Annually
+CUST-0843,27,Female,Scarf,Accessories,91.67,Illinois,N/A,Red,Summer,3.4,Yes,Express,Yes,Yes,14,PayPal,Quarterly
+CUST-0844,57,Male,Jeans,Clothing, $60.13 ,Georgia,XL,Brown,Summer,2.2,No,Standard,Yes,No,6,PayPal,Weekly
+CUST-0845,52,MALE,T-Shirt,Clothing,63.98,North Carolina,S,Black,Winter,3.5,Yes,Free Shipping,Yes,Yes,28,PayPal,Annually
+CUST-0846,65,MALE,Headphones,Electronics,41.36,Arizona,N/A,Blue,Winter,5.0,Yes,Standard,No,No,1,Debit Card,Monthly
+CUST-0847,27,Other,Boots,Footwear,159.05,California,M,Olive,Summer,3.7,Yes,Standard,No,No,1,Venmo,Monthly
+CUST-0848,69,Other,Smartwatch,Electronics,142.27,Florida,N/A,Navy,Winter,4.8,No,Free Shipping,No,No,46,PayPal,Monthly
+CUST-0849,40,MALE,Moisturizer,Beauty & Grooming,29.94,Georgia,N/A,White,Summer,5.0,No,2-Day Shipping,No,No,4,Apple Pay,Quarterly
+CUST-0850,50,FEMALE,Smartwatch,Electronics,37.47,Illinois,N/A,Black,Summer,4.8,No,Standard,No,No,5,Venmo,Bi-Weekly
+CUST-0851,21,female,Face Serum,Beauty & Grooming,74.71,Texas,N/A,Gray,Fall,5.0,No,Express,Yes,No,30,Credit Card,Bi-Weekly
+CUST-0852,38,male,Smartwatch,Electronics,289.46,Colorado,N/A,Navy,Spring,4.4,Yes,Standard,Yes,Yes,41,Debit Card,Bi-Weekly
+CUST-0853,43,female,Loafers,Footwear,45.70,New York,L,White,Winter,5.0,No,Free Shipping,Yes,Yes,15,PayPal,Quarterly
+CUST-0854,55,FEMALE,Face Serum,Beauty & Grooming,68.76,Illinois,N/A,White,Winter,4.4,No,Standard,Yes,Yes,3,Cash,Bi-Weekly
+CUST-0855,24,FEMALE,Sandals,Footwear,58.94,Washington,L,Olive,Summer,5.0,Yes,Standard,No,No,1,Apple Pay,Bi-Weekly
+CUST-0856,44,female,Jacket,Clothing,61.99,Pennsylvania,XL,Brown,Summer,5.0,Yes,Standard,No,No,6,Venmo,Weekly
+CUST-0857,26,FEMALE,Loafers,Footwear,178.75,California,N/A,Olive,Spring,4.8,No,Standard,Yes,No,17,PayPal,Bi-Weekly
+CUST-0858,18,male,Jeans,Clothing,96.27,New York,XL,White,Summer,5.0,No,Standard,No,No,9,Credit Card,Quarterly
+CUST-0859,34,female,Headphones,Electronics,71.55,Arizona,N/A,Navy,Summer,5.0,No,2-Day Shipping,No,No,27,PayPal,Weekly
+CUST-0860,52,FEMALE,Backpack,Accessories,93.90,Illinois,N/A,Blue,Winter,5.0,No,2-Day Shipping,No,No,17,Debit Card,Weekly
+CUST-0861,33,Male,Watch,Accessories,118.22,Illinois,N/A,Gray,Fall,4.5,Yes,2-Day Shipping,No,No,35,Credit Card,Bi-Weekly
+CUST-0862,29,female,Headphones,Electronics,133.79,Pennsylvania,N/A,Navy,Summer,3.0,No,Next Day Air,No,No,4,Venmo,Monthly
+CUST-0863,47,Other,Dress,Clothing,43.36,Georgia,L,Brown,Fall,5.0,Yes,Free Shipping,No,No,21,Cash,Quarterly
+CUST-0864,27,Male,Hat,Accessories,92.52,Texas,N/A,Black,Winter,4.4,No,Next Day Air,Yes,Yes,7,PayPal,Annually
+CUST-0865,47,Female,Shorts,Clothing,101.90,Georgia,M,White,Fall,4.5,No,2-Day Shipping,Yes,No,28,Credit Card,Weekly
+CUST-0866,41,male,Boots,Footwear,150.30,North Carolina,N/A,Red,Spring,5.0,No,Standard,No,No,9,PayPal,Bi-Weekly
+CUST-0867,24,MALE,Tablet Case,Electronics,47.62,California,N/A,Gray,Fall,5.0,No,Standard,No,No,22,Cash,Annually
+CUST-0868,24,FEMALE,Smartwatch,Electronics,192.29,Georgia,N/A,Blue,Spring,4.4,No,Next Day Air,No,No,8,Cash,Weekly
+CUST-0869,39,Female,Scarf,Accessories,64.62,Ohio,N/A,Black,Winter,3.5,No,Standard,Yes,Yes,24,Credit Card,Annually
+CUST-0870,26,Female,Face Serum,Beauty & Grooming,68.19,Florida,N/A,Black,Winter,5.0,No,2-Day Shipping,Yes,No,6,Venmo,Monthly
+CUST-0871,50,Male,Jeans,Clothing,99.90,Texas,M,White,Winter,4.5,No,Free Shipping,No,No,23,Credit Card,Quarterly
+CUST-0872,40,Male,Tablet Case,Electronics,268.17,Texas,N/A,White,Fall,2.0,No,2-Day Shipping,No,No,8,PayPal,Bi-Weekly
+CUST-0873,70,FEMALE,Moisturizer,Beauty & Grooming,82.54,Florida,N/A,Navy,Fall,4.4,No,Standard,Yes,No,7,Credit Card,Weekly
+CUST-0874,27,Male,Backpack,Accessories,95.18,Pennsylvania,N/A,Gray,Summer,4.7,No,Standard,No,No,35,Credit Card,Weekly
+CUST-0875,49,female,Sunglasses,Accessories,76.45,Florida,N/A,Olive,Fall,5.0,Yes,Free Shipping,No,No,11,PayPal,Bi-Weekly
+CUST-0876,49,MALE,Hoodie,Clothing,66.66,Ohio,M,Gray,Winter,1.4,No,Express,No,No,4,Debit Card,Quarterly
+CUST-0877,46,Male,Jacket,Clothing,48.41,Ohio,N/A,Gray,Winter,4.0,Yes,Express,Yes,Yes,30,Debit Card,Monthly
+CUST-0878,50,Other,Hat,Accessories,20.23,Pennsylvania,N/A,Red,Summer,5.0,No,Free Shipping,No,No,12,Credit Card,Quarterly
+CUST-0879,31,Female,Headphones,Electronics,88.10,Ohio,N/A,Red,Summer,4.2,Yes,Express,No,No,4,Cash,Weekly
+CUST-0880,51,female,Skincare Set,Beauty & Grooming,43.37,California,N/A,Navy,Winter,3.5,No,2-Day Shipping,Yes,No,8,Apple Pay,Bi-Weekly
+CUST-0881,44,female,Dress,Clothing,79.47,New York,N/A,Black,Summer,5.0,Yes,Free Shipping,No,No,2,Debit Card,Bi-Weekly
+CUST-0882,29,FEMALE,Sandals,Footwear,155.43,North Carolina,S,Brown,Spring,4.0,No,Standard,No,No,20,Venmo,Annually
+CUST-0883,24,Other,Tablet Case,Electronics,82.73,North Carolina,N/A,Black,Spring,5.0,Yes,Express,No,No,38,Venmo,Weekly
+CUST-0884,66,Male,Sneakers,Footwear, $73.13 ,California,L,Gray,Summer,3.5,Yes,2-Day Shipping,Yes,Yes,50,Debit Card,Bi-Weekly
+CUST-0885,45,Female,Perfume,Beauty & Grooming,103.67,Texas,N/A,Olive,Fall,2.7,Yes,Next Day Air,Yes,No,5,Credit Card,Bi-Weekly
+CUST-0886,42,Female,Hat,Accessories,74.14,Pennsylvania,N/A,Brown,Winter,4.2,No,Standard,No,No,23,Apple Pay,Annually
+CUST-0887,19,female,Sweater,Clothing,123.80,Pennsylvania,S,Navy,Spring,4.8,No,Standard,No,No,2,PayPal,Weekly
+CUST-0888,37,Other,Loafers,Footwear,82.56,Washington,M,Gray,Summer,3.2,Yes,Standard,Yes,Yes,9,Credit Card,Annually
+CUST-0889,39,male,Hat,Accessories,104.81,Illinois,N/A,Gray,Summer,5.0,Yes,Standard,No,No,21,PayPal,Weekly
+CUST-0890,54,FEMALE,Skincare Set,Beauty & Grooming,28.14,California,N/A,Brown,Fall,5.0,No,Free Shipping,No,No,26,Credit Card,Bi-Weekly
+CUST-0891,30,Male,Bluetooth Speaker,Electronics,266.14,Illinois,N/A,White,Summer,5.0,No,Free Shipping,No,No,39,Credit Card,Bi-Weekly
+CUST-0892,64,female,Sandals,Footwear,84.74,Illinois,XL,White,Summer,5.0,No,Express,No,No,43,Venmo,Bi-Weekly
+CUST-0893,35,male,Boots,Footwear,69.10,California,L,White,Fall,3.2,Yes,Next Day Air,Yes,Yes,39,Debit Card,Annually
+CUST-0894,47,MALE,Boots,Footwear,81.44,Illinois,L,White,Summer,5.0,No,Express,No,No,7,Venmo,Bi-Weekly
+CUST-0895,66,Female,Face Serum,Beauty & Grooming,104.85,Ohio,N/A,Blue,Winter,3.7,No,Express,No,No,7,Cash,Annually
+CUST-0896,62,female,Smartwatch,Electronics,102.86,Texas,N/A,Olive,Fall,5.0,No,Free Shipping,Yes,Yes,30,PayPal,Bi-Weekly
+CUST-0897, -5 ,Male,Skincare Set,Beauty & Grooming,88.12,Ohio,N/A,Navy,Winter,3.4,No,Next Day Air,Yes,No,16,Credit Card,Monthly
+CUST-0898,18,Other,Sweater,Clothing,105.75,California,L,Olive,Spring,5.0,No,Standard,No,No,15,Venmo,Weekly
+CUST-0899,54,Female,Boots,Footwear,123.12,North Carolina,M,Red,Spring,4.5,No,2-Day Shipping,Yes,Yes,37,Apple Pay,Quarterly
+CUST-0900,44,Other,Jacket,Clothing,137.20,California,S,Olive,Summer,4.2,No,Standard,No,No,6,Credit Card,Bi-Weekly
+CUST-0901,68,female,T-Shirt,Clothing,98.94,Florida,S,Red,Fall,3.4,Yes,Free Shipping,No,No,4,Venmo,Monthly
+CUST-0902,66,Male,Smartwatch,Electronics,283.54,New York,N/A,Brown,Fall,5.0,No,Express,No,No,5,Venmo,Bi-Weekly
+CUST-0903,20,Female,Scarf,Accessories,96.01,Washington,N/A,Red,Fall,5.0,No,Next Day Air,No,No,19,Apple Pay,Annually
+CUST-0904,66,Female,Tablet Case,Electronics,85.45,New York,N/A,Black,Spring,4.2,No,Standard,No,No,2,Credit Card,Quarterly
+CUST-0905,67,MALE,Perfume,Beauty & Grooming,26.99,California,N/A,Blue,Winter,5.0,No,Standard,Yes,Yes,14,Debit Card,Weekly
+CUST-0906,52,Other,Wireless Charger,Electronics,154.18,Florida,N/A,Red,Spring,4.4,No,Standard,Yes,Yes,9,PayPal,Quarterly
+CUST-0907,54,Other,T-Shirt,Clothing,114.36,California,L,Gray,Fall,4.5,Yes,2-Day Shipping,Yes,Yes,24,PayPal,Bi-Weekly
+CUST-0908,,female,Smartwatch,Electronics,261.35,Texas,N/A,Navy,Winter,4.5,No,Next Day Air,No,No,4,Venmo,Annually
+CUST-0909,66,male,Perfume,Beauty & Grooming,81.18,Georgia,N/A,Brown,Winter,1.4,No,Next Day Air,No,No,5,PayPal,Bi-Weekly
+CUST-0910,21,male,Hair Dryer,Beauty & Grooming, $85.10 ,Pennsylvania,N/A,Gray,Summer,5.0,No,Standard,No,No,4,PayPal,Annually
+CUST-0911,50,Other,Perfume,Beauty & Grooming,30.80,Arizona,N/A,Olive,Summer,5.0,No,Express,No,No,38,Apple Pay,Annually
+CUST-0912,36,Female,Jeans,Clothing,107.57,Florida,L,Blue,Spring,2.4,No,Next Day Air,Yes,Yes,18,Venmo,Quarterly
+CUST-0913,56,MALE,Boots,Footwear,177.31,Arizona,M,White,Winter,5.0,No,Express,No,No,16,Cash,Bi-Weekly
+CUST-0914,59,MALE,Perfume,Beauty & Grooming,102.89,Colorado,N/A,White,Fall,1.5,No,Standard,Yes,Yes,45,Apple Pay,Weekly
+CUST-0915,19,MALE,Perfume,Beauty & Grooming,34.34,Texas,N/A,Red,Summer,4.4,No,Free Shipping,Yes,No,12,Venmo,Annually
+CUST-0916,54,Female,Wireless Charger,Electronics,273.95,Pennsylvania,N/A,White,Summer,5.0,No,Standard,Yes,Yes,44,Credit Card,Quarterly
+CUST-0917,29,female,Boots,Footwear,76.66,Washington,N/A,Brown,Spring,2.0,No,Standard,No,No,19,PayPal,Quarterly
+CUST-0918,27,Female,Wireless Charger,Electronics,180.32,Arizona,N/A,Black,Summer,4.8,No,Standard,No,No,12,Cash,Monthly
+CUST-0919,62,Other,Wireless Charger,Electronics,147.10,Colorado,N/A,Black,Summer,5.0,No,Free Shipping,No,No,36,Cash,Annually
+CUST-0920,51,male,Hat,Accessories,35.75,Ohio,N/A,Red,Fall,4.2,No,Standard,No,No,6,PayPal,Bi-Weekly
+CUST-0921,29,MALE,Hair Dryer,Beauty & Grooming,54.54,Ohio,N/A,Red,Summer,3.4,No,2-Day Shipping,No,No,2,Venmo,Annually
+CUST-0922,33,Female,Scarf,Accessories,56.98,Texas,N/A,Olive,Winter,1.0,Yes,Express,Yes,No,7,PayPal,Weekly
+CUST-0923,65,Female,Perfume,Beauty & Grooming,25.98,Colorado,N/A,Brown,Winter,3.7,No,2-Day Shipping,No,No,2,Credit Card,Monthly
+CUST-0924,31,male,T-Shirt,Clothing,48.47,Texas,S,Red,Fall,5.0,No,Free Shipping,No,No,8,Apple Pay,Annually
+CUST-0925,21,MALE,Running Shoes,Footwear,78.66,New York,N/A,Blue,Winter,2.7,No,Free Shipping,No,No,6,Apple Pay,Quarterly
+CUST-0926,23,female,Sunglasses,Accessories,79.65,Washington,N/A,Brown,Summer,5.0,No,Next Day Air,No,No,15,Apple Pay,Quarterly
+CUST-0927,38,Female,Dress,Clothing,47.33,Ohio,M,Navy,Spring,4.4,Yes,Express,No,No,9,PayPal,Monthly
+CUST-0928,55,MALE,Sweater,Clothing,47.80,Illinois,L,Blue,Winter,4.7,Yes,Standard,No,No,4,PayPal,Bi-Weekly
+CUST-0929,18,FEMALE,Bluetooth Speaker,Electronics,235.54,Arizona,N/A,Olive,Spring,4.2,No,Standard,No,No,20,PayPal,Monthly
+CUST-0930,53,Other,Scarf,Accessories,92.91,Ohio,N/A,Blue,Fall,5.0,No,Express,No,No,37,Credit Card,Quarterly
+CUST-0931, -5 ,male,Sweater,Clothing,53.27,Illinois,S,Gray,Summer,3.7,Yes,Standard,Yes,No,1,PayPal,Annually
+CUST-0932,53,female,Hat,Accessories,84.31,Texas,N/A,Olive,Spring,5.0,No,Express,No,No,3,Cash,Quarterly
+CUST-0933,30,MALE,Wireless Charger,Electronics,264.50,Ohio,N/A,Black,Winter,5.0,No,Standard,No,No,47,Venmo,Weekly
+CUST-0934,62,FEMALE,Sunglasses,Accessories,104.90,Washington,N/A,Blue,Fall,4.4,Yes,Express,Yes,Yes,17,Debit Card,Bi-Weekly
+CUST-0935,56,female,Jacket,Clothing,79.90,California,N/A,Navy,Summer,2.0,No,Free Shipping,No,No,5,Apple Pay,Quarterly
+CUST-0936,42,female,Sandals,Footwear,92.37,California,M,Red,Spring,5.0,Yes,Express,No,No,20,Venmo,Quarterly
+CUST-0937,21,female,Sneakers,Footwear,79.61,Colorado,S,Red,Fall,5.0,No,Standard,No,No,2,Credit Card,Bi-Weekly
+CUST-0938,26,Male,Moisturizer,Beauty & Grooming,53.39,North Carolina,N/A,Olive,Summer,5.0,No,Standard,Yes,Yes,12,Debit Card,Monthly
+CUST-0939,36,FEMALE,Belt,Accessories,77.01,North Carolina,N/A,Blue,Fall,5.0,No,Standard,Yes,Yes,3,Cash,Monthly
+CUST-0940,36,Other,Watch,Accessories,32.63,North Carolina,N/A,Brown,Spring,4.5,No,Standard,No,No,38,PayPal,Monthly
+CUST-0941,18,male,Smartwatch,Electronics,68.43,Washington,N/A,Olive,Spring,2.2,No,Standard,Yes,No,11,Apple Pay,Quarterly
+CUST-0942,54,Male,Sunglasses,Accessories,36.96,California,N/A,Red,Fall,5.0,Yes,Next Day Air,Yes,No,3,Cash,Quarterly
+CUST-0943,23,Other,Face Serum,Beauty & Grooming,84.67,Pennsylvania,N/A,Olive,Winter,5.0,Yes,2-Day Shipping,No,No,5,Debit Card,Quarterly
+CUST-0944, -5 ,FEMALE,Headphones,Electronics,211.99,New York,N/A,Blue,Summer,5.0,Yes,Standard,Yes,Yes,12,Cash,Annually
+CUST-0945,61,Female,Loafers,Footwear,103.71,Florida,M,Red,Winter,4.7,No,Standard,No,No,6,PayPal,Bi-Weekly
+CUST-0946,59,Female,Jeans,Clothing,52.40,North Carolina,M,Gray,Summer,4.4,Yes,2-Day Shipping,No,No,43,Venmo,Bi-Weekly
+CUST-0947, -5 ,FEMALE,Wireless Charger,Electronics,103.53,California,N/A,Brown,Fall,4.8,No,Standard,No,No,20,Apple Pay,Bi-Weekly
+CUST-0948,67,Other,Smartwatch,Electronics,90.68,Arizona,N/A,Black,Winter,4.4,No,Standard,No,No,42,Apple Pay,Weekly
+CUST-0949,39,MALE,Sunglasses,Accessories, $29.20 ,Ohio,N/A,Blue,Spring,3.5,No,Next Day Air,No,No,5,PayPal,Quarterly
+CUST-0950,54,Male,Smartwatch,Electronics,83.68,Colorado,N/A,Red,Fall,5.0,Yes,Next Day Air,Yes,Yes,24,PayPal,Annually
+CUST-0951,49,FEMALE,Face Serum,Beauty & Grooming,73.89,Pennsylvania,N/A,Black,Fall,5.0,No,Next Day Air,No,No,7,Debit Card,Monthly
+CUST-0952,32,MALE,Watch,Accessories,90.45,Colorado,N/A,White,Spring,4.4,No,Standard,Yes,Yes,46,Debit Card,Quarterly
+CUST-0953,28,Female,Loafers,Footwear,146.96,Colorado,M,Olive,Winter,5.0,No,Express,No,No,2,PayPal,Quarterly
+CUST-0954,48,Male,Hat,Accessories,22.08,Arizona,N/A,Gray,Fall,4.4,No,Express,No,No,3,Debit Card,Weekly
+CUST-0955,45,FEMALE,Tablet Case,Electronics,260.32,North Carolina,N/A,Brown,Summer,3.0,Yes,Express,No,No,27,Debit Card,Quarterly
+CUST-0956,38,male,Hat,Accessories,114.86,Pennsylvania,N/A,Olive,Fall,5.0,No,Express,No,No,40,Debit Card,Monthly
+CUST-0957,,Male,Tablet Case,Electronics,241.13,California,N/A,Olive,Spring,4.4,Yes,Standard,Yes,Yes,24,Venmo,Annually
+CUST-0958,27,Other,Running Shoes,Footwear,177.26,Ohio,S,White,Winter,1.2,No,Standard,No,No,14,Venmo,Quarterly
+CUST-0959,62,male,Sweater,Clothing,95.32,Florida,L,Black,Winter,4.7,No,Express,No,No,4,PayPal,Monthly
+CUST-0960,35,Male,Boots,Footwear,84.19,Pennsylvania,XL,Blue,Spring,4.5,No,2-Day Shipping,No,No,5,Cash,Annually
+CUST-0961,45,Male,Loafers,Footwear,66.34,Washington,N/A,Navy,Fall,4.7,No,Standard,Yes,Yes,28,Venmo,Quarterly
+CUST-0962,52,female,Wireless Charger,Electronics,113.73,Illinois,N/A,Navy,Summer,1.7,No,Standard,No,No,4,Cash,Annually
+CUST-0963,54,female,Running Shoes,Footwear,76.87,Georgia,XL,Blue,Summer,4.5,No,Express,Yes,No,25,Debit Card,Quarterly
+CUST-0964,60,FEMALE,Hoodie,Clothing,35.61,Texas,L,Navy,Winter,5.0,No,Express,No,No,2,PayPal,Bi-Weekly
+CUST-0965,59,female,Jacket,Clothing,96.84,North Carolina,S,Black,Winter,4.4,No,Free Shipping,No,No,5,Apple Pay,Quarterly
+CUST-0966,63,male,Dress,Clothing,115.97,Georgia,N/A,Black,Winter,5.0,No,Express,Yes,Yes,43,Apple Pay,Monthly
+CUST-0967,63,FEMALE,Smartwatch,Electronics,175.38,California,N/A,Navy,Spring,4.5,Yes,Standard,Yes,Yes,45,Cash,Annually
+CUST-0968,,Other,Hat,Accessories,72.42,Georgia,N/A,Red,Spring,4.2,No,Standard,No,No,37,Debit Card,Annually
+CUST-0969,47,MALE,Running Shoes,Footwear,66.28,Illinois,N/A,Red,Fall,4.5,No,Standard,Yes,Yes,4,Venmo,Bi-Weekly
+CUST-0970,40,FEMALE,Headphones,Electronics,230.32,Florida,N/A,White,Fall,4.8,Yes,Free Shipping,Yes,Yes,29,Cash,Weekly
+CUST-0971,61,FEMALE,Loafers,Footwear,164.21,New York,S,Blue,Spring,4.5,No,Next Day Air,No,No,6,Apple Pay,Weekly
+CUST-0972,46,Male,Hat,Accessories,96.53,Ohio,N/A,Brown,Winter,4.2,Yes,2-Day Shipping,No,No,24,Apple Pay,Monthly
+CUST-0973,69,male,Shorts,Clothing,138.81,New York,XL,Gray,Summer,4.5,Yes,Express,No,No,23,Apple Pay,Quarterly
+CUST-0974,63,FEMALE,Sandals,Footwear, $118.81 ,North Carolina,S,Olive,Fall,5.0,No,Standard,No,No,20,Cash,Monthly
+CUST-0975,65,male,Skincare Set,Beauty & Grooming,38.66,Pennsylvania,N/A,Brown,Fall,4.8,Yes,Free Shipping,No,No,6,Debit Card,Monthly
+CUST-0976,57,Male,Headphones,Electronics,263.88,Pennsylvania,N/A,White,Fall,5.0,Yes,Free Shipping,No,No,9,Cash,Annually
+CUST-0977,62,female,Wireless Charger,Electronics,218.34,Colorado,N/A,Gray,Summer,5.0,No,Express,No,No,1,Venmo,Annually
+CUST-0978,25,MALE,Sandals,Footwear,111.65,New York,S,Navy,Fall,5.0,No,Free Shipping,No,No,29,PayPal,Bi-Weekly
+CUST-0979,20,Male,Sandals,Footwear, $125.29 ,Ohio,XL,White,Fall,3.4,No,Express,Yes,Yes,32,Apple Pay,Weekly
+CUST-0980,41,female,Sunglasses,Accessories,20.52,Pennsylvania,N/A,Gray,Spring,4.4,No,Next Day Air,No,No,13,Cash,Bi-Weekly
+CUST-0981,34,Other,Hoodie,Clothing,94.90,California,M,Olive,Fall,2.8,No,Free Shipping,No,No,16,Venmo,Quarterly
+CUST-0982,52,Female,Perfume,Beauty & Grooming,103.26,Arizona,N/A,White,Fall,4.4,No,Standard,Yes,Yes,5,Venmo,Quarterly
+CUST-0983,22,Female,Hoodie,Clothing,26.61,Florida,S,Olive,Spring,2.8,No,Express,Yes,Yes,10,Apple Pay,Bi-Weekly
+CUST-0984,28,FEMALE,Shorts,Clothing,26.70,Colorado,N/A,Olive,Winter,4.4,No,Free Shipping,Yes,Yes,21,Venmo,Bi-Weekly
+CUST-0985,22,male,Sunglasses,Accessories,57.45,Georgia,N/A,Red,Fall,5.0,No,2-Day Shipping,Yes,Yes,11,Credit Card,Monthly
+CUST-0986,44,female,T-Shirt,Clothing,61.23,Pennsylvania,XL,Gray,Summer,5.0,Yes,Standard,Yes,Yes,12,PayPal,Bi-Weekly
+CUST-0987,59,Male,Dress,Clothing,110.00,Florida,M,White,Summer,3.2,No,Express,No,No,31,PayPal,Bi-Weekly
+CUST-0988,44,FEMALE,Belt,Accessories,67.56,Pennsylvania,N/A,Black,Summer,3.7,No,Standard,Yes,Yes,2,Debit Card,Quarterly
+CUST-0989,70,Female,Hat,Accessories,52.85,New York,N/A,Olive,Summer,5.0,No,Standard,No,No,4,PayPal,Monthly
+CUST-0990,50,Male,Hair Dryer,Beauty & Grooming,39.73,North Carolina,N/A,Olive,Summer,4.5,No,2-Day Shipping,No,No,6,PayPal,Monthly
+CUST-0991,62,FEMALE,Smartwatch,Electronics,261.50,Florida,N/A,Red,Winter,5.0,No,Standard,Yes,Yes,4,PayPal,Annually
+CUST-0992,31,FEMALE,Watch,Accessories,60.06,Pennsylvania,N/A,Navy,Fall,4.7,No,Next Day Air,No,No,1,Debit Card,Weekly
+CUST-0993,50,Male,Jacket,Clothing, $128.15 ,Florida,XL,Navy,Winter,2.8,Yes,Free Shipping,Yes,Yes,23,Venmo,Weekly
+CUST-0994,64,male,Skincare Set,Beauty & Grooming,37.68,Ohio,N/A,Red,Summer,4.4,No,Free Shipping,No,No,17,Apple Pay,Quarterly
+CUST-0995,56,Male,Smartwatch,Electronics,195.81,North Carolina,N/A,Blue,Spring,5.0,Yes,Express,No,No,1,Venmo,Quarterly
+CUST-0996,44,FEMALE,Skincare Set,Beauty & Grooming,55.07,North Carolina,N/A,Black,Spring,4.8,Yes,Next Day Air,No,No,49,Credit Card,Bi-Weekly
+CUST-0997,35,Female,Bluetooth Speaker,Electronics,209.84,California,N/A,Blue,Spring,5.0,No,Express,Yes,Yes,1,Debit Card,Weekly
+CUST-0998,63,MALE,Shorts,Clothing, $27.87 ,Georgia,N/A,Red,Winter,5.0,No,2-Day Shipping,No,No,44,Venmo,Weekly
+CUST-0999,67,Female,Scarf,Accessories,46.75,Washington,N/A,Gray,Spring,4.8,No,2-Day Shipping,Yes,No,20,Credit Card,Weekly
+CUST-1000,62,Male,Headphones,Electronics,183.66,California,N/A,Navy,Fall,5.0,No,Standard,No,No,3,Credit Card,Weekly
+CUST-1001,58,male,Sunglasses,Accessories,22.88,Georgia,N/A,Olive,Winter,4.5,Yes,Standard,No,No,23,Apple Pay,Annually
+CUST-1002,42,Male,Moisturizer,Beauty & Grooming,24.31,New York,N/A,Olive,Summer,4.5,No,Express,No,No,16,Apple Pay,Monthly
+CUST-1003,66,FEMALE,Wireless Charger,Electronics,107.16,Arizona,N/A,Brown,Fall,4.4,No,Next Day Air,No,No,1,Credit Card,Monthly
+CUST-1004,62,FEMALE,Watch,Accessories,111.29,Texas,N/A,Navy,Winter,4.0,No,Express,Yes,Yes,20,Credit Card,Quarterly
+CUST-1005,,Male,Hoodie,Clothing,123.79,Georgia,XL,Navy,Fall,1.8,No,Free Shipping,Yes,Yes,4,Debit Card,Annually
+CUST-1006,69,Other,Jacket,Clothing,40.59,Washington,M,Navy,Summer,3.2,Yes,Express,Yes,Yes,5,PayPal,Monthly
+CUST-1007,37,Male,Hoodie,Clothing,35.61,New York,S,Gray,Fall,4.4,Yes,2-Day Shipping,No,No,24,Venmo,Bi-Weekly
+CUST-1008, -5 ,female,Backpack,Accessories,52.74,Ohio,N/A,Gray,Spring,2.7,Yes,Standard,No,No,34,Cash,Monthly
+CUST-1009,39,Other,Loafers,Footwear,58.86,Illinois,M,Black,Summer,2.7,No,2-Day Shipping,Yes,Yes,5,Cash,Weekly
+CUST-1010,53,MALE,Dress,Clothing,41.78,Florida,XL,Black,Fall,5.0,No,Standard,No,No,6,Credit Card,Annually
+CUST-1011,65,Male,Tablet Case,Electronics,111.00,Georgia,N/A,Red,Spring,4.8,Yes,Standard,No,No,3,Debit Card,Weekly
+CUST-1012,46,female,Jeans,Clothing,73.10,Colorado,S,Blue,Summer,4.5,No,Standard,No,No,22,Debit Card,Bi-Weekly
+CUST-1013,18,MALE,Hat,Accessories, $109.60 ,California,N/A,Blue,Spring,4.2,No,Free Shipping,Yes,No,18,Apple Pay,Quarterly
+CUST-1014,19,female,Sandals,Footwear,99.93,Florida,M,Navy,Fall,4.4,No,2-Day Shipping,No,No,7,PayPal,Annually
+CUST-1015,19,Other,Loafers,Footwear,71.65,Ohio,L,Navy,Summer,5.0,No,Express,No,No,3,Cash,Bi-Weekly
+CUST-1016,42,MALE,Sandals,Footwear,165.96,Florida,S,Gray,Summer,4.4,No,2-Day Shipping,Yes,Yes,28,Cash,Annually
+CUST-1017,59,Female,Boots,Footwear,115.96,Texas,N/A,Olive,Winter,2.2,Yes,Standard,No,No,1,Venmo,Monthly
+CUST-1018,18,FEMALE,Tablet Case,Electronics,35.12,Florida,N/A,Navy,Summer,2.5,No,Express,No,No,18,Debit Card,Monthly
+CUST-1019,33,female,Shorts,Clothing,110.11,New York,S,Brown,Winter,4.5,No,Standard,Yes,Yes,1,PayPal,Weekly
+CUST-1020,23,Other,Watch,Accessories,22.79,New York,N/A,White,Winter,4.7,No,Express,Yes,No,15,PayPal,Bi-Weekly
+CUST-1021,52,male,Skincare Set,Beauty & Grooming,45.60,Pennsylvania,N/A,Gray,Winter,2.4,No,Next Day Air,Yes,Yes,18,PayPal,Annually
+CUST-1022,62,Female,Sneakers,Footwear,82.65,North Carolina,M,Navy,Winter,5.0,No,Standard,No,No,4,Apple Pay,Annually
+CUST-1023,31,MALE,Sneakers,Footwear,157.95,Arizona,XL,Red,Fall,3.5,No,Free Shipping,No,No,4,PayPal,Monthly
+CUST-1024,69,Female,Wireless Charger,Electronics,191.47,Ohio,N/A,Blue,Winter,3.4,No,Next Day Air,No,No,21,Cash,Bi-Weekly
+CUST-1025,55,Female,Hair Dryer,Beauty & Grooming,93.66,Pennsylvania,N/A,Navy,Winter,5.0,No,Next Day Air,Yes,Yes,39,Venmo,Bi-Weekly
+CUST-1026,26,Male,Loafers,Footwear,108.38,Florida,L,Brown,Winter,4.8,No,Next Day Air,No,No,36,Debit Card,Annually
+CUST-1027,41,Male,Moisturizer,Beauty & Grooming,74.99,Illinois,N/A,Brown,Summer,5.0,No,Free Shipping,Yes,Yes,3,Credit Card,Quarterly
+CUST-1028,46,Male,Smartwatch,Electronics,255.04,Florida,N/A,Black,Spring,2.2,No,Free Shipping,Yes,No,48,Cash,Annually
+CUST-1029,26,female,Scarf,Accessories,37.31,Georgia,N/A,Navy,Winter,4.8,No,Next Day Air,Yes,No,17,Debit Card,Annually
+CUST-1030,41,female,Scarf,Accessories,106.04,New York,N/A,Gray,Fall,1.8,No,Free Shipping,Yes,No,19,Venmo,Weekly
+CUST-1031,51,FEMALE,Face Serum,Beauty & Grooming,26.13,Illinois,N/A,Gray,Spring,4.5,No,Standard,No,No,11,Apple Pay,Annually
+CUST-1032,47,male,Scarf,Accessories,82.11,Pennsylvania,N/A,Blue,Winter,2.5,No,Standard,No,No,22,Cash,Weekly
+CUST-1033,62,MALE,Sandals,Footwear,108.21,Georgia,XL,White,Spring,4.5,No,Express,Yes,No,2,Debit Card,Weekly
+CUST-1034,38,Other,Hoodie,Clothing,136.51,Washington,XL,Olive,Winter,5.0,No,Express,Yes,Yes,5,PayPal,Monthly
+CUST-1035,27,Male,Bluetooth Speaker,Electronics,172.55,Georgia,N/A,Brown,Summer,1.2,Yes,Free Shipping,Yes,Yes,20,Debit Card,Annually
+CUST-1036,34,male,Dress,Clothing,67.66,Illinois,XL,White,Summer,1.7,No,Standard,No,No,4,PayPal,Weekly
+CUST-1037,32,MALE,Sandals,Footwear,113.03,Georgia,L,Navy,Fall,2.8,No,Express,Yes,Yes,10,PayPal,Weekly
+CUST-1038,35,Female,Boots,Footwear,115.88,Arizona,XL,Brown,Spring,5.0,No,2-Day Shipping,No,No,4,Apple Pay,Annually
+CUST-1039,43,Other,Bluetooth Speaker,Electronics,131.30,Illinois,N/A,Black,Spring,4.4,Yes,2-Day Shipping,No,No,4,Cash,Monthly
+CUST-1040,30,FEMALE,Running Shoes,Footwear, $129.02 ,California,L,Blue,Winter,4.5,Yes,Standard,No,No,18,Credit Card,Weekly
+CUST-1041,27,female,T-Shirt,Clothing,82.95,Ohio,L,Brown,Summer,3.4,No,Free Shipping,Yes,No,20,Debit Card,Annually
+CUST-1042,33,FEMALE,Hair Dryer,Beauty & Grooming, $93.11 ,Florida,N/A,White,Winter,4.8,No,Express,No,No,37,Venmo,Monthly
+CUST-1043,28,FEMALE,Smartwatch,Electronics,259.55,Georgia,N/A,Red,Spring,2.8,No,Free Shipping,Yes,Yes,14,PayPal,Quarterly
+CUST-1044,59,Female,Dress,Clothing,105.05,Pennsylvania,N/A,Gray,Spring,2.0,Yes,Standard,Yes,No,22,Venmo,Weekly
+CUST-1045,37,Other,Perfume,Beauty & Grooming,105.67,Georgia,N/A,Navy,Spring,4.2,Yes,Standard,Yes,Yes,21,Debit Card,Bi-Weekly
+CUST-1046,50,Other,Jeans,Clothing,138.28,North Carolina,L,Brown,Fall,5.0,No,2-Day Shipping,Yes,No,19,Cash,Annually
+CUST-1047,65,Female,Shorts,Clothing,95.48,New York,N/A,White,Fall,3.5,No,Express,Yes,No,1,Debit Card,Quarterly
+CUST-1048,24,MALE,Bluetooth Speaker,Electronics,173.39,Florida,N/A,Red,Fall,1.8,No,Free Shipping,No,No,37,PayPal,Annually
+CUST-1049,45,female,Face Serum,Beauty & Grooming,27.71,Washington,N/A,Navy,Summer,4.8,No,2-Day Shipping,No,No,5,Venmo,Bi-Weekly
+CUST-1050,24,Female,Belt,Accessories,30.99,Illinois,N/A,Black,Summer,5.0,No,Express,Yes,No,3,Credit Card,Quarterly
+CUST-1051,42,male,Tablet Case,Electronics,70.46,Pennsylvania,N/A,Olive,Spring,4.5,Yes,Standard,No,No,19,Credit Card,Weekly
+CUST-1052,35,MALE,Loafers,Footwear,126.37,Florida,S,Navy,Summer,1.0,No,Standard,No,No,41,Debit Card,Weekly
+CUST-1053,66,Male,Tablet Case,Electronics,252.00,New York,N/A,Black,Winter,3.0,Yes,2-Day Shipping,No,No,29,Apple Pay,Bi-Weekly
+CUST-1054,45,Female,Hat,Accessories,40.12,California,N/A,Olive,Winter,5.0,Yes,Next Day Air,Yes,Yes,4,Cash,Quarterly
+CUST-1055,52,female,Boots,Footwear,81.71,Colorado,XL,Red,Fall,5.0,Yes,Free Shipping,Yes,Yes,2,Cash,Monthly
+CUST-1056,58,Female,Bluetooth Speaker,Electronics, $166.98 ,Colorado,N/A,Brown,Winter,4.5,Yes,Express,No,No,6,Debit Card,Annually
+CUST-1057,59,male,Sunglasses,Accessories, $119.67 ,California,N/A,Blue,Fall,5.0,No,Standard,Yes,Yes,1,Credit Card,Quarterly
+CUST-1058,66,MALE,Loafers,Footwear,112.78,North Carolina,L,Blue,Fall,4.8,Yes,Express,Yes,Yes,1,Apple Pay,Weekly
+CUST-1059,58,Male,Belt,Accessories,74.04,Texas,N/A,Brown,Fall,5.0,No,Standard,Yes,Yes,2,Credit Card,Weekly
+CUST-1060,40,MALE,Hoodie,Clothing,139.28,Pennsylvania,XL,Navy,Fall,2.0,No,Express,No,No,3,Apple Pay,Monthly
+CUST-1061,66,female,Shorts,Clothing,94.42,Illinois,L,Olive,Fall,5.0,No,Next Day Air,No,No,5,Credit Card,Quarterly
+CUST-1062,34,female,Shorts,Clothing,41.15,Arizona,M,Red,Fall,5.0,No,Standard,Yes,Yes,4,PayPal,Weekly
+CUST-1063,45,MALE,Sneakers,Footwear,107.57,New York,XL,Brown,Spring,4.0,No,Free Shipping,No,No,2,Cash,Quarterly
+CUST-1064,24,Female,Boots,Footwear,165.03,Washington,S,Blue,Summer,2.4,No,Standard,Yes,Yes,7,Cash,Bi-Weekly
+CUST-1065,48,male,Watch,Accessories,79.01,Arizona,N/A,Blue,Fall,3.0,No,Free Shipping,No,No,3,PayPal,Weekly
+CUST-1066,28,FEMALE,Hair Dryer,Beauty & Grooming,33.24,Colorado,N/A,Brown,Summer,4.4,No,2-Day Shipping,Yes,Yes,38,PayPal,Annually
+CUST-1067,50,female,Loafers,Footwear,59.20,Ohio,M,Brown,Winter,5.0,No,Express,No,No,4,Cash,Monthly
+CUST-1068,57,Other,Hoodie,Clothing,124.29,Texas,XL,Gray,Winter,4.0,No,Free Shipping,Yes,Yes,44,Apple Pay,Annually
+CUST-1069,21,Female,Hoodie,Clothing,25.98,Washington,L,White,Summer,3.5,No,Standard,Yes,Yes,13,Credit Card,Weekly
+CUST-1070,33,Female,Watch,Accessories,31.77,Texas,N/A,Olive,Summer,3.7,No,Next Day Air,Yes,No,21,PayPal,Quarterly
+CUST-1071,54,FEMALE,Dress,Clothing,132.92,North Carolina,L,Brown,Winter,4.0,Yes,Express,Yes,Yes,26,Debit Card,Weekly
+CUST-1072,35,MALE,Backpack,Accessories,102.98,Georgia,N/A,Olive,Spring,5.0,No,Next Day Air,No,No,19,Debit Card,Annually
+CUST-1073,40,male,Headphones,Electronics,95.26,New York,N/A,Red,Summer,5.0,No,Express,Yes,Yes,4,Venmo,Bi-Weekly
+CUST-1074,49,Female,Headphones,Electronics,225.60,Arizona,N/A,Navy,Summer,4.8,No,Standard,Yes,Yes,20,PayPal,Quarterly
+CUST-1075,18,male,T-Shirt,Clothing,117.64,Texas,L,Gray,Spring,4.7,No,Standard,No,No,16,Debit Card,Monthly
+CUST-1076,42,MALE,Hair Dryer,Beauty & Grooming, $40.82 ,Georgia,N/A,Gray,Winter,4.8,Yes,Free Shipping,No,No,36,Venmo,Bi-Weekly
+CUST-1077,63,MALE,Dress,Clothing,99.04,Illinois,S,Red,Summer,4.0,No,Standard,No,No,14,Credit Card,Weekly
+CUST-1078,55,Other,Headphones,Electronics,169.08,Georgia,N/A,Blue,Winter,5.0,No,Next Day Air,Yes,Yes,11,Credit Card,Monthly
+CUST-1079,39,female,Scarf,Accessories,71.13,Pennsylvania,N/A,White,Winter,3.8,No,Free Shipping,Yes,No,38,PayPal,Weekly
+CUST-1080,41,Other,Watch,Accessories,94.10,Florida,N/A,Brown,Spring,2.2,No,Next Day Air,No,No,4,Venmo,Bi-Weekly
+CUST-1081,31,FEMALE,Jacket,Clothing,33.84,Florida,M,Red,Spring,5.0,Yes,Next Day Air,No,No,9,Apple Pay,Annually
+CUST-1082,61,Female,Moisturizer,Beauty & Grooming,50.76,Florida,N/A,White,Summer,4.4,No,Standard,No,No,35,Apple Pay,Weekly
+CUST-1083,56,FEMALE,Boots,Footwear,172.33,Ohio,XL,Navy,Spring,5.0,No,Express,Yes,Yes,3,Apple Pay,Monthly
+CUST-1084,67,MALE,Belt,Accessories,37.85,Ohio,N/A,Red,Fall,5.0,Yes,Next Day Air,No,No,5,Venmo,Quarterly
+CUST-1085,64,Male,Face Serum,Beauty & Grooming,89.88,Colorado,N/A,White,Winter,4.0,Yes,Standard,No,No,4,Credit Card,Quarterly
+CUST-1086,60,Female,Backpack,Accessories,28.92,Illinois,N/A,White,Summer,5.0,No,2-Day Shipping,Yes,Yes,1,Venmo,Weekly
+CUST-1087,35,Female,Scarf,Accessories,85.29,Washington,N/A,Black,Fall,4.4,No,2-Day Shipping,Yes,No,18,Debit Card,Monthly
+CUST-1088,,Other,Moisturizer,Beauty & Grooming,83.60,Ohio,N/A,Black,Fall,4.8,Yes,Free Shipping,No,No,5,PayPal,Quarterly
+CUST-1089,70,Other,T-Shirt,Clothing,98.95,Texas,S,Navy,Summer,4.8,No,Next Day Air,No,No,13,Venmo,Monthly
+CUST-1090,23,MALE,Backpack,Accessories, $71.89 ,North Carolina,N/A,Gray,Fall,2.8,No,Standard,Yes,Yes,48,PayPal,Monthly
+CUST-1091,37,FEMALE,Face Serum,Beauty & Grooming,29.23,Georgia,N/A,Red,Winter,5.0,No,Express,No,No,17,PayPal,Annually
+CUST-1092,26,MALE,Belt,Accessories,50.70,Georgia,N/A,Olive,Fall,5.0,No,Free Shipping,Yes,Yes,4,Apple Pay,Monthly
+CUST-1093,48,female,Backpack,Accessories,72.69,North Carolina,N/A,Olive,Fall,3.7,No,Standard,Yes,Yes,6,Debit Card,Annually
+CUST-1094,55,MALE,Face Serum,Beauty & Grooming,96.80,Pennsylvania,N/A,Black,Spring,5.0,No,Standard,Yes,No,22,Credit Card,Monthly
+CUST-1095,44,female,Backpack,Accessories,91.44,Ohio,N/A,Blue,Fall,4.8,No,Standard,No,No,21,Venmo,Annually
+CUST-1096,35,male,Dress,Clothing,63.54,Illinois,S,Navy,Fall,5.0,No,Express,No,No,7,Debit Card,Weekly
+CUST-1097,26,male,Shorts,Clothing,103.49,Pennsylvania,L,White,Winter,5.0,No,Standard,Yes,No,6,Debit Card,Bi-Weekly
+CUST-1098,19,FEMALE,T-Shirt,Clothing,113.52,North Carolina,M,Black,Fall,4.7,No,Standard,No,No,5,Debit Card,Quarterly
+CUST-1099,38,female,Sneakers,Footwear,153.37,Illinois,XL,Red,Summer,3.7,Yes,2-Day Shipping,Yes,Yes,9,Debit Card,Bi-Weekly
+CUST-1100,37,male,Watch,Accessories,85.90,Ohio,N/A,Olive,Spring,4.7,No,Next Day Air,No,No,7,Apple Pay,Annually
+CUST-1101,33,male,Moisturizer,Beauty & Grooming,90.85,California,N/A,Gray,Winter,4.5,No,Standard,Yes,Yes,4,Apple Pay,Weekly
+CUST-1102,30,male,T-Shirt,Clothing,61.47,California,S,Blue,Spring,5.0,No,Free Shipping,Yes,No,24,Apple Pay,Quarterly
+CUST-1103,29,Female,Sandals,Footwear,49.62,California,L,Brown,Spring,5.0,No,Standard,No,No,7,Cash,Monthly
+CUST-1104,56,FEMALE,Face Serum,Beauty & Grooming,27.81,Washington,N/A,Gray,Winter,5.0,No,Standard,No,No,10,Venmo,Quarterly
+CUST-1105,35,FEMALE,Tablet Case,Electronics,247.64,North Carolina,N/A,Black,Fall,5.0,No,2-Day Shipping,No,No,45,Venmo,Weekly
+CUST-1106,32,FEMALE,Sneakers,Footwear, $128.27 ,Illinois,XL,Gray,Winter,3.2,Yes,Standard,Yes,No,17,Debit Card,Monthly
+CUST-1107,53,MALE,Hoodie,Clothing,77.19,Texas,S,Gray,Fall,4.4,Yes,2-Day Shipping,No,No,2,Venmo,Quarterly
+CUST-1108,23,MALE,Bluetooth Speaker,Electronics,112.12,Washington,N/A,White,Summer,1.4,No,Standard,No,No,5,Credit Card,Monthly
+CUST-1109,51,Other,Moisturizer,Beauty & Grooming,50.94,North Carolina,N/A,Black,Fall,5.0,No,Standard,Yes,No,24,Credit Card,Quarterly
+CUST-1110,29,Female,Skincare Set,Beauty & Grooming,105.91,Arizona,N/A,Black,Spring,5.0,Yes,Standard,Yes,Yes,2,Apple Pay,Bi-Weekly
+CUST-1111,41,MALE,Smartwatch,Electronics,222.55,Washington,N/A,Navy,Winter,5.0,Yes,Standard,No,No,32,Credit Card,Monthly
+CUST-1112,30,Other,T-Shirt,Clothing,61.88,New York,S,Black,Winter,4.7,No,Free Shipping,Yes,Yes,17,Apple Pay,Monthly
+CUST-1113,29,MALE,Perfume,Beauty & Grooming,50.71,Illinois,N/A,White,Spring,1.0,No,Free Shipping,No,No,1,Credit Card,Annually
+CUST-1114,34,Female,Jacket,Clothing,86.59,Ohio,L,Red,Summer,4.5,No,Express,Yes,Yes,4,Venmo,Weekly
+CUST-1115,54,Female,Boots,Footwear,155.21,California,S,Brown,Fall,4.7,No,Standard,No,No,2,Venmo,Monthly
+CUST-1116,63,Other,Hoodie,Clothing,102.84,Colorado,N/A,Red,Spring,5.0,No,Standard,No,No,21,Apple Pay,Monthly
+CUST-1117,69,female,Moisturizer,Beauty & Grooming,65.24,Georgia,N/A,Olive,Winter,4.8,Yes,Standard,No,No,4,PayPal,Bi-Weekly
+CUST-1118,50,MALE,Bluetooth Speaker,Electronics,191.40,Pennsylvania,N/A,Black,Winter,4.2,No,Standard,Yes,Yes,20,Credit Card,Monthly
+CUST-1119,60,Other,Headphones,Electronics,39.25,Arizona,N/A,Blue,Fall,5.0,Yes,Free Shipping,Yes,Yes,22,Venmo,Weekly
+CUST-1120,46,Female,Skincare Set,Beauty & Grooming,39.35,North Carolina,N/A,Olive,Summer,2.8,No,Standard,No,No,4,Cash,Annually
+CUST-1121,69,male,Smartwatch,Electronics,274.51,Texas,N/A,Navy,Spring,5.0,No,Standard,Yes,Yes,4,Venmo,Monthly
+CUST-1122,49,female,Tablet Case,Electronics,239.44,Arizona,N/A,Blue,Fall,5.0,No,Standard,Yes,Yes,19,Cash,Monthly
+CUST-1123,50,FEMALE,Hair Dryer,Beauty & Grooming,81.72,Illinois,N/A,Red,Summer,4.4,No,Free Shipping,No,No,4,Apple Pay,Monthly
+CUST-1124,40,Other,Backpack,Accessories,60.76,North Carolina,N/A,Red,Summer,5.0,No,Standard,No,No,2,Credit Card,Weekly
+CUST-1125,20,Male,Scarf,Accessories,33.12,Georgia,N/A,Gray,Fall,5.0,Yes,Express,No,No,3,Debit Card,Weekly
+CUST-1126,50,Male,Backpack,Accessories,46.50,Florida,N/A,Brown,Summer,4.7,No,2-Day Shipping,No,No,16,Debit Card,Weekly
+CUST-1127,43,Male,Hair Dryer,Beauty & Grooming,76.97,Texas,N/A,Black,Fall,5.0,No,Free Shipping,Yes,Yes,47,PayPal,Annually
+CUST-1128,46,FEMALE,Loafers,Footwear,51.17,Arizona,M,Gray,Spring,4.5,No,Standard,Yes,No,14,Venmo,Monthly
+CUST-1129,35,male,Headphones,Electronics,246.95,North Carolina,N/A,White,Spring,4.4,No,Standard,No,No,17,Venmo,Bi-Weekly
+CUST-1130,45,male,Face Serum,Beauty & Grooming,77.97,Ohio,N/A,Blue,Winter,4.4,No,Standard,No,No,17,Cash,Annually
+CUST-1131,31,FEMALE,Sunglasses,Accessories,64.43,North Carolina,N/A,Navy,Summer,5.0,Yes,Next Day Air,No,No,6,PayPal,Monthly
+CUST-1132,41,MALE,Bluetooth Speaker,Electronics,66.38,Ohio,N/A,Gray,Fall,4.4,Yes,Standard,No,No,2,PayPal,Monthly
+CUST-1133,50,male,Wireless Charger,Electronics,221.46,Georgia,N/A,Olive,Fall,4.7,No,Standard,No,No,3,Venmo,Weekly
+CUST-1134,55,Other,Watch,Accessories,66.22,California,N/A,Navy,Fall,4.0,No,Express,Yes,No,3,Debit Card,Weekly
+CUST-1135,34,female,Hair Dryer,Beauty & Grooming,73.09,Arizona,N/A,Gray,Fall,2.4,No,Next Day Air,No,No,17,Apple Pay,Quarterly
+CUST-1136,30,MALE,Headphones,Electronics,42.97,Ohio,N/A,Black,Winter,4.8,Yes,Standard,No,No,24,Apple Pay,Monthly
+CUST-1137,63,Female,Dress,Clothing,116.78,Pennsylvania,XL,Red,Summer,4.2,No,Express,Yes,No,5,Debit Card,Weekly
+CUST-1138,26,MALE,Skincare Set,Beauty & Grooming,93.82,North Carolina,N/A,Black,Spring,3.0,No,2-Day Shipping,Yes,Yes,4,Debit Card,Bi-Weekly
+CUST-1139,64,MALE,Bluetooth Speaker,Electronics,103.35,Colorado,N/A,Black,Spring,5.0,No,Free Shipping,No,No,12,Debit Card,Weekly
+CUST-1140,39,Female,Smartwatch,Electronics,102.43,Georgia,N/A,Red,Winter,5.0,Yes,Standard,Yes,Yes,13,Apple Pay,Bi-Weekly
+CUST-1141,24,MALE,Tablet Case,Electronics,241.55,Washington,N/A,Brown,Fall,4.4,No,Express,Yes,Yes,10,Credit Card,Annually
+CUST-1142,52,FEMALE,Backpack,Accessories,34.70,Florida,N/A,White,Summer,4.8,No,Standard,Yes,No,1,Apple Pay,Quarterly
+CUST-1143,22,male,Skincare Set,Beauty & Grooming,30.02,Georgia,N/A,Gray,Winter,1.0,No,Free Shipping,Yes,Yes,8,Debit Card,Quarterly
+CUST-1144,33,Other,Bluetooth Speaker,Electronics,142.37,Colorado,N/A,Red,Summer,5.0,Yes,Standard,No,No,6,Apple Pay,Weekly
+CUST-1145,32,Male,Running Shoes,Footwear,88.12,New York,N/A,White,Winter,1.8,No,Free Shipping,No,No,50,Apple Pay,Annually
+CUST-1146,63,Other,Headphones,Electronics,289.50,Colorado,N/A,Black,Spring,4.8,No,Express,Yes,Yes,4,Credit Card,Quarterly
+CUST-1147,39,Female,Sweater,Clothing,53.63,California,M,Navy,Spring,4.8,No,Standard,No,No,5,Credit Card,Bi-Weekly
+CUST-1148,32,Female,Scarf,Accessories,46.29,Pennsylvania,N/A,Olive,Winter,3.4,No,Express,Yes,Yes,6,Apple Pay,Weekly
+CUST-1149,,Female,Hoodie,Clothing,30.41,Washington,L,Brown,Spring,5.0,No,Free Shipping,No,No,7,Debit Card,Weekly
+CUST-1150,50,female,Sweater,Clothing,59.90,Pennsylvania,L,Gray,Fall,3.5,No,Standard,No,No,4,Debit Card,Quarterly
+CUST-1151, -5 ,male,Boots,Footwear,183.35,Colorado,M,White,Winter,5.0,Yes,Standard,No,No,6,Debit Card,Monthly
+CUST-1152,34,Other,Backpack,Accessories,44.50,Ohio,N/A,Gray,Spring,4.4,No,Free Shipping,No,No,26,Debit Card,Annually
+CUST-1153,41,Other,Moisturizer,Beauty & Grooming,63.57,Ohio,N/A,Red,Fall,5.0,No,Free Shipping,Yes,Yes,2,PayPal,Quarterly
+CUST-1154,50,male,Hat,Accessories,16.09,Washington,N/A,Red,Spring,5.0,No,Free Shipping,Yes,No,1,PayPal,Annually
+CUST-1155,53,female,Sweater,Clothing,113.27,Colorado,M,Red,Summer,4.5,No,Standard,No,No,10,Credit Card,Quarterly
+CUST-1156,25,Female,Face Serum,Beauty & Grooming,107.02,Texas,N/A,Blue,Summer,3.2,No,Free Shipping,Yes,Yes,3,Apple Pay,Quarterly
+CUST-1157,,female,Shorts,Clothing,122.54,California,XL,Olive,Summer,3.5,No,Express,No,No,24,Apple Pay,Bi-Weekly
+CUST-1158,20,Other,Wireless Charger,Electronics,108.25,Florida,N/A,White,Spring,5.0,No,Free Shipping,No,No,17,PayPal,Annually
+CUST-1159,46,female,Sunglasses,Accessories,65.37,Colorado,N/A,Brown,Winter,1.2,Yes,Free Shipping,No,No,32,Credit Card,Quarterly
+CUST-1160,57,FEMALE,Scarf,Accessories,36.93,Ohio,N/A,Brown,Summer,5.0,No,Free Shipping,No,No,17,Venmo,Monthly
+CUST-1161,70,Male,Tablet Case,Electronics,94.79,Georgia,N/A,Black,Winter,1.4,Yes,Standard,No,No,2,Credit Card,Bi-Weekly
+CUST-1162,59,Other,T-Shirt,Clothing,108.16,Ohio,N/A,Navy,Spring,2.4,No,Standard,No,No,11,Apple Pay,Bi-Weekly
+CUST-1163,46,male,Sunglasses,Accessories,90.74,Illinois,N/A,Gray,Summer,1.4,No,Express,No,No,8,Debit Card,Weekly
+CUST-1164,39,female,Skincare Set,Beauty & Grooming,67.84,New York,N/A,Brown,Spring,2.0,No,Express,No,No,6,PayPal,Weekly
+CUST-1165,54,Female,T-Shirt,Clothing,122.56,North Carolina,XL,Black,Fall,4.2,No,Next Day Air,No,No,19,Apple Pay,Weekly
+CUST-1166,69,MALE,Headphones,Electronics,235.83,Illinois,N/A,White,Fall,5.0,No,Express,Yes,Yes,10,Venmo,Annually
+CUST-1167,37,FEMALE,Hair Dryer,Beauty & Grooming,91.05,Illinois,N/A,Blue,Summer,4.2,No,Standard,Yes,No,20,Apple Pay,Quarterly
+CUST-1168,66,FEMALE,Sunglasses,Accessories,83.00,Florida,N/A,Blue,Spring,4.2,No,Next Day Air,Yes,Yes,26,Venmo,Monthly
+CUST-1169,,Male,Wireless Charger,Electronics,259.14,Arizona,N/A,Navy,Summer,4.7,Yes,Standard,Yes,Yes,49,Credit Card,Monthly
+CUST-1170,21,Male,Sunglasses,Accessories,89.63,Illinois,N/A,White,Fall,4.4,No,2-Day Shipping,Yes,Yes,33,PayPal,Annually
+CUST-1171,39,MALE,Moisturizer,Beauty & Grooming,41.81,Colorado,N/A,Olive,Winter,4.8,No,Express,No,No,8,PayPal,Bi-Weekly
+CUST-1172,65,male,Smartwatch,Electronics,71.53,Arizona,N/A,Black,Winter,4.5,No,Free Shipping,No,No,4,PayPal,Monthly
+CUST-1173,21,FEMALE,Sunglasses,Accessories,80.02,Arizona,N/A,Red,Winter,5.0,No,Standard,Yes,No,8,Apple Pay,Monthly
+CUST-1174,60,MALE,Boots,Footwear,112.98,Georgia,S,Gray,Summer,1.5,Yes,Standard,No,No,13,PayPal,Quarterly
+CUST-1175,27,male,Wireless Charger,Electronics,217.22,Florida,N/A,Olive,Spring,4.0,No,Standard,No,No,4,Cash,Weekly
+CUST-1176,52,Other,Headphones,Electronics,289.41,Colorado,N/A,Blue,Fall,4.0,Yes,Next Day Air,Yes,Yes,35,PayPal,Annually
+CUST-1177,49,Other,Perfume,Beauty & Grooming,99.73,Washington,N/A,Gray,Fall,4.4,No,2-Day Shipping,No,No,23,Apple Pay,Monthly
+CUST-1178,43,female,Running Shoes,Footwear,136.61,Pennsylvania,S,Red,Summer,5.0,No,Free Shipping,No,No,2,Apple Pay,Bi-Weekly
+CUST-1179,,Other,Jacket,Clothing,75.12,Pennsylvania,N/A,Olive,Winter,4.5,No,Standard,No,No,24,Credit Card,Annually
+CUST-1180,36,Other,Headphones,Electronics,158.83,New York,N/A,Gray,Spring,4.5,No,Express,Yes,Yes,6,Venmo,Monthly
+CUST-1181,40,female,Perfume,Beauty & Grooming,109.39,Georgia,N/A,Navy,Winter,4.7,Yes,Express,Yes,Yes,5,Credit Card,Monthly
+CUST-1182,47,Female,Watch,Accessories,38.44,Florida,N/A,Black,Winter,4.7,No,Next Day Air,No,No,3,Apple Pay,Annually
+CUST-1183,23,male,Bluetooth Speaker,Electronics,169.35,New York,N/A,Olive,Winter,5.0,No,Express,Yes,Yes,2,Apple Pay,Bi-Weekly
+CUST-1184,21,FEMALE,Smartwatch,Electronics,69.35,Pennsylvania,N/A,Olive,Summer,3.5,No,Express,Yes,Yes,40,Cash,Annually
+CUST-1185,28,Other,Headphones,Electronics,38.22,California,N/A,Navy,Fall,5.0,No,Standard,Yes,Yes,9,Cash,Annually
+CUST-1186,31,MALE,Bluetooth Speaker,Electronics,69.45,California,N/A,Gray,Fall,3.2,No,Standard,Yes,Yes,17,Venmo,Bi-Weekly
+CUST-1187,63,male,Jacket,Clothing,139.03,Texas,N/A,Brown,Summer,4.7,No,Express,Yes,Yes,1,Credit Card,Bi-Weekly
+CUST-1188,32,male,Hoodie,Clothing,68.96,Colorado,L,Black,Fall,2.7,No,Standard,No,No,10,Debit Card,Quarterly
+CUST-1189,69,Male,Running Shoes,Footwear,115.73,North Carolina,N/A,Red,Summer,4.4,Yes,Express,Yes,Yes,3,Apple Pay,Bi-Weekly
+CUST-1190,,Female,Hat,Accessories,72.14,Ohio,N/A,Gray,Winter,2.4,Yes,2-Day Shipping,No,No,1,Cash,Bi-Weekly
+CUST-1191,55,Other,Hoodie,Clothing,115.62,Illinois,XL,White,Spring,5.0,No,Next Day Air,No,No,12,Apple Pay,Quarterly
+CUST-1192,67,Female,Backpack,Accessories,23.24,New York,N/A,White,Fall,1.4,No,Next Day Air,Yes,Yes,43,Cash,Weekly
+CUST-1193,50,male,Headphones,Electronics,289.83,Colorado,N/A,Brown,Summer,2.2,Yes,Free Shipping,Yes,No,7,PayPal,Quarterly
+CUST-1194,56,male,Jacket,Clothing,108.45,Colorado,N/A,Brown,Spring,4.2,Yes,Standard,Yes,No,13,Cash,Quarterly
+CUST-1195,42,Male,Running Shoes,Footwear,162.31,Washington,XL,Red,Summer,2.0,Yes,2-Day Shipping,No,No,11,PayPal,Monthly
+CUST-1196,36,Male,Hoodie,Clothing,75.69,Colorado,N/A,Blue,Fall,4.5,Yes,Next Day Air,Yes,Yes,4,Debit Card,Weekly
+CUST-1197,66,Other,Sandals,Footwear,176.58,Ohio,N/A,White,Spring,5.0,No,Next Day Air,No,No,3,Venmo,Weekly
+CUST-1198,36,male,Shorts,Clothing,66.02,Georgia,L,Red,Fall,4.2,Yes,2-Day Shipping,No,No,6,PayPal,Monthly
+CUST-1199, -5 ,Other,Hoodie,Clothing,95.98,Arizona,XL,White,Winter,4.5,Yes,2-Day Shipping,Yes,Yes,12,Apple Pay,Annually
+CUST-1200,30,Other,Moisturizer,Beauty & Grooming,95.20,Ohio,N/A,Red,Winter,4.4,No,2-Day Shipping,No,No,11,Debit Card,Annually
+CUST-1201,45,Male,Belt,Accessories,106.63,Arizona,N/A,White,Winter,3.0,No,Free Shipping,No,No,36,Apple Pay,Quarterly
+CUST-1202,55,MALE,Hair Dryer,Beauty & Grooming,49.49,Florida,N/A,Gray,Fall,4.5,No,2-Day Shipping,No,No,12,Apple Pay,Monthly
+CUST-1203,59,Male,Backpack,Accessories,118.42,New York,N/A,Black,Spring,5.0,Yes,Standard,No,No,33,Apple Pay,Annually
+CUST-1204,23,Other,Sneakers,Footwear,152.28,Colorado,XL,Black,Winter,4.2,No,Standard,Yes,Yes,4,Cash,Bi-Weekly
+CUST-1205,41,male,Headphones,Electronics,287.79,California,N/A,Red,Summer,5.0,No,Express,Yes,Yes,45,Cash,Bi-Weekly
+CUST-1206,44,male,Dress,Clothing,97.20,New York,XL,Brown,Winter,3.2,Yes,Free Shipping,No,No,6,PayPal,Monthly
+CUST-1207,27,FEMALE,Bluetooth Speaker,Electronics,96.30,North Carolina,N/A,Olive,Summer,5.0,Yes,Next Day Air,No,No,3,PayPal,Quarterly
+CUST-1208,45,MALE,Shorts,Clothing,136.78,California,N/A,Black,Fall,4.5,Yes,Standard,No,No,6,Credit Card,Quarterly
+CUST-1209,48,MALE,Tablet Case,Electronics,210.46,Pennsylvania,N/A,Gray,Winter,3.5,Yes,Free Shipping,Yes,No,24,Apple Pay,Weekly
+CUST-1210, -5 ,MALE,Belt,Accessories,114.90,North Carolina,N/A,Gray,Fall,5.0,No,Standard,No,No,22,Apple Pay,Weekly
+CUST-1211,31,female,Headphones,Electronics,125.56,Pennsylvania,N/A,White,Spring,3.7,No,Free Shipping,Yes,Yes,26,Apple Pay,Quarterly
+CUST-1212,50,FEMALE,Loafers,Footwear,136.10,Texas,S,Black,Winter,4.7,No,Standard,No,No,19,Apple Pay,Annually
+CUST-1213,48,Female,T-Shirt,Clothing,95.98,New York,XL,Navy,Winter,4.5,No,Standard,Yes,Yes,3,Apple Pay,Weekly
+CUST-1214,41,Male,Sweater,Clothing,38.20,Texas,M,Black,Spring,3.0,No,Standard,Yes,Yes,1,Cash,Bi-Weekly
+CUST-1215,70,FEMALE,Sunglasses,Accessories,36.49,Georgia,N/A,Black,Spring,5.0,No,Standard,No,No,7,Venmo,Quarterly
+CUST-1216,33,Female,Hoodie,Clothing,67.99,North Carolina,XL,Black,Spring,4.4,No,Free Shipping,No,No,48,Cash,Weekly
+CUST-1217,55,female,Loafers,Footwear, $63.79 ,North Carolina,XL,Red,Spring,5.0,Yes,Free Shipping,No,No,6,PayPal,Bi-Weekly
+CUST-1218,21,male,Face Serum,Beauty & Grooming,51.49,California,N/A,Blue,Winter,5.0,No,Free Shipping,No,No,11,Credit Card,Weekly
+CUST-1219,70,male,Scarf,Accessories,63.62,California,N/A,Gray,Spring,5.0,No,Standard,Yes,Yes,5,Venmo,Weekly
+CUST-1220,25,Other,Hair Dryer,Beauty & Grooming,31.81,Florida,N/A,Olive,Fall,5.0,No,Express,No,No,48,Apple Pay,Annually
+CUST-1221,49,MALE,Perfume,Beauty & Grooming, $69.34 ,Illinois,N/A,Olive,Winter,4.2,No,Standard,No,No,20,Credit Card,Annually
+CUST-1222,40,MALE,Hair Dryer,Beauty & Grooming,79.34,Texas,N/A,White,Summer,3.8,No,Free Shipping,Yes,No,39,Debit Card,Weekly
+CUST-1223,54,MALE,Face Serum,Beauty & Grooming,55.14,New York,N/A,Gray,Winter,4.7,Yes,Standard,No,No,9,PayPal,Bi-Weekly
+CUST-1224,52,MALE,Sunglasses,Accessories,116.14,Colorado,N/A,White,Fall,5.0,No,Next Day Air,Yes,No,4,PayPal,Quarterly
+CUST-1225,57,Other,Belt,Accessories,82.47,California,N/A,Brown,Winter,4.2,No,Standard,No,No,15,Apple Pay,Quarterly
+CUST-1226,24,FEMALE,Headphones,Electronics,182.83,North Carolina,N/A,Olive,Spring,4.7,No,Next Day Air,No,No,24,PayPal,Quarterly
+CUST-1227,69,MALE,Jacket,Clothing,79.85,Arizona,M,Black,Winter,4.0,No,Free Shipping,No,No,6,Cash,Bi-Weekly
+CUST-1228,58,Male,Tablet Case,Electronics,83.64,Illinois,N/A,Black,Summer,5.0,No,Next Day Air,Yes,Yes,13,PayPal,Weekly
+CUST-1229,70,FEMALE,Wireless Charger,Electronics,206.10,North Carolina,N/A,Brown,Summer,3.8,Yes,Standard,Yes,Yes,18,Credit Card,Annually
+CUST-1230,41,male,Headphones,Electronics,63.95,Illinois,N/A,Blue,Fall,4.5,No,Standard,Yes,Yes,1,Cash,Bi-Weekly
+CUST-1231,68,Male,Wireless Charger,Electronics,74.22,Georgia,N/A,Gray,Spring,4.4,No,Express,Yes,Yes,18,Apple Pay,Annually
+CUST-1232,44,Female,Watch,Accessories,95.66,Florida,N/A,Gray,Summer,4.2,No,Next Day Air,Yes,No,41,PayPal,Bi-Weekly
+CUST-1233,60,Other,Sandals,Footwear,126.61,Washington,L,Black,Winter,2.7,Yes,Next Day Air,No,No,48,Credit Card,Monthly
+CUST-1234,21,Female,Skincare Set,Beauty & Grooming,100.46,Pennsylvania,N/A,Navy,Spring,4.2,No,Free Shipping,No,No,7,Credit Card,Annually
+CUST-1235,68,FEMALE,Skincare Set,Beauty & Grooming,34.37,California,N/A,Black,Summer,5.0,Yes,Express,No,No,49,Credit Card,Monthly
+CUST-1236,49,FEMALE,Face Serum,Beauty & Grooming,25.59,Texas,N/A,Black,Spring,5.0,No,Next Day Air,Yes,Yes,24,Venmo,Monthly
+CUST-1237,49,female,Shorts,Clothing,90.30,Ohio,M,Blue,Fall,3.5,Yes,Express,No,No,5,Apple Pay,Weekly
+CUST-1238,62,MALE,Watch,Accessories,96.42,North Carolina,N/A,Brown,Summer,4.2,No,Standard,No,No,4,Cash,Weekly
+CUST-1239,34,Male,Headphones,Electronics, $199.60 ,Pennsylvania,N/A,Red,Spring,5.0,No,2-Day Shipping,Yes,Yes,7,Apple Pay,Weekly
+CUST-1240,30,Male,Boots,Footwear,144.28,Pennsylvania,S,White,Spring,5.0,No,Express,No,No,47,Credit Card,Quarterly
+CUST-1241,,MALE,Bluetooth Speaker,Electronics,157.28,California,N/A,Brown,Fall,2.2,Yes,2-Day Shipping,No,No,4,Cash,Bi-Weekly
+CUST-1242,23,FEMALE,Hoodie,Clothing,137.06,California,S,Brown,Fall,1.2,Yes,Standard,Yes,Yes,6,PayPal,Annually
+CUST-1243,61,Female,Hair Dryer,Beauty & Grooming,61.46,Colorado,N/A,Olive,Summer,5.0,No,Free Shipping,No,No,13,Apple Pay,Bi-Weekly
+CUST-1244,57,Other,Hat,Accessories,23.75,Ohio,N/A,Blue,Spring,5.0,No,Standard,No,No,39,Venmo,Bi-Weekly
+CUST-1245,68,Other,Tablet Case,Electronics,171.06,California,N/A,Olive,Fall,4.0,No,Express,No,No,36,Venmo,Monthly
+CUST-1246,50,Male,Belt,Accessories,21.12,Texas,N/A,Blue,Spring,4.5,Yes,Standard,No,No,13,Apple Pay,Monthly
+CUST-1247,46,FEMALE,Perfume,Beauty & Grooming,83.10,Arizona,N/A,White,Fall,4.5,No,Next Day Air,No,No,7,PayPal,Weekly
+CUST-1248,44,Male,Skincare Set,Beauty & Grooming,44.75,Georgia,N/A,Black,Spring,5.0,No,Express,Yes,Yes,2,Credit Card,Monthly
+CUST-1249,70,Female,Face Serum,Beauty & Grooming,29.18,New York,N/A,Blue,Winter,5.0,No,Express,No,No,15,Debit Card,Weekly
+CUST-1250,34,FEMALE,Smartwatch,Electronics,162.25,Washington,N/A,Navy,Summer,4.5,No,Express,No,No,5,Debit Card,Quarterly
+CUST-1251,50,male,Wireless Charger,Electronics,269.11,North Carolina,N/A,Gray,Winter,5.0,No,2-Day Shipping,No,No,10,Cash,Annually
+CUST-1252,33,MALE,Perfume,Beauty & Grooming,90.89,Florida,N/A,Red,Fall,4.0,No,Express,No,No,29,Cash,Bi-Weekly
+CUST-1253,69,female,Dress,Clothing,73.17,California,M,Navy,Winter,4.4,Yes,Standard,No,No,23,Credit Card,Annually
+CUST-1254,36,male,Wireless Charger,Electronics,61.81,Arizona,N/A,Black,Winter,4.2,No,Express,No,No,37,Debit Card,Weekly
+CUST-1255,40,MALE,Moisturizer,Beauty & Grooming,95.00,California,N/A,Navy,Summer,4.0,No,2-Day Shipping,No,No,9,Apple Pay,Annually
+CUST-1256,63,MALE,Moisturizer,Beauty & Grooming,67.94,California,N/A,Olive,Summer,1.0,No,Free Shipping,Yes,Yes,1,Cash,Bi-Weekly
+CUST-1257,19,Female,Bluetooth Speaker,Electronics,147.84,Pennsylvania,N/A,Navy,Winter,5.0,No,Standard,No,No,1,Cash,Bi-Weekly
+CUST-1258,48,female,Skincare Set,Beauty & Grooming,56.60,Florida,N/A,Gray,Fall,4.4,No,Free Shipping,No,No,15,Apple Pay,Quarterly
+CUST-1259,26,Other,Bluetooth Speaker,Electronics,119.30,North Carolina,N/A,Brown,Summer,2.2,No,Standard,No,No,19,Debit Card,Weekly
+CUST-1260,34,Male,Boots,Footwear,87.10,North Carolina,XL,Brown,Spring,4.0,No,2-Day Shipping,No,No,21,Cash,Monthly
+CUST-1261,32,MALE,Wireless Charger,Electronics,106.03,Arizona,N/A,Red,Winter,5.0,Yes,Standard,No,No,18,Apple Pay,Annually
+CUST-1262,19,Male,Smartwatch,Electronics,183.58,Texas,N/A,Red,Fall,1.5,Yes,Express,Yes,Yes,47,Credit Card,Bi-Weekly
+CUST-1263,50,Male,Jeans,Clothing,107.95,Washington,XL,Black,Fall,5.0,No,Standard,No,No,28,Apple Pay,Bi-Weekly
+CUST-1264,69,Female,Watch,Accessories,83.87,Washington,N/A,Red,Fall,4.8,No,Express,No,No,23,Apple Pay,Annually
+CUST-1265,41,Male,Belt,Accessories,81.07,New York,N/A,Blue,Fall,5.0,No,Express,No,No,2,Cash,Monthly
+CUST-1266,47,FEMALE,Face Serum,Beauty & Grooming,98.63,Arizona,N/A,Navy,Spring,4.4,No,Free Shipping,Yes,Yes,6,PayPal,Quarterly
+CUST-1267,34,female,Sneakers,Footwear,157.32,Colorado,M,Navy,Spring,5.0,No,Free Shipping,Yes,No,31,Debit Card,Bi-Weekly
+CUST-1268,68,Male,Moisturizer,Beauty & Grooming,23.49,Colorado,N/A,Navy,Fall,4.4,No,Standard,Yes,No,1,PayPal,Bi-Weekly
+CUST-1269,44,Male,Sweater,Clothing,128.51,Arizona,M,Blue,Fall,4.2,Yes,Free Shipping,No,No,4,Venmo,Quarterly
+CUST-1270,36,Other,Sneakers,Footwear,66.86,Georgia,S,Gray,Spring,2.7,No,Express,Yes,Yes,6,Venmo,Weekly
+CUST-1271,37,Other,Sunglasses,Accessories,26.31,New York,N/A,Gray,Summer,4.7,No,Next Day Air,Yes,No,20,Debit Card,Weekly
+CUST-1272,63,FEMALE,Jacket,Clothing,34.78,Georgia,XL,Blue,Spring,4.0,Yes,Free Shipping,No,No,32,Apple Pay,Monthly
+CUST-1273,49,Male,Scarf,Accessories,21.09,Texas,N/A,Olive,Winter,3.0,No,Free Shipping,Yes,Yes,6,Venmo,Weekly
+CUST-1274,60,FEMALE,Hoodie,Clothing,113.61,North Carolina,N/A,Red,Summer,2.5,No,Standard,Yes,Yes,7,Debit Card,Quarterly
+CUST-1275,63,Female,Running Shoes,Footwear,53.59,California,N/A,Brown,Spring,3.0,No,Standard,Yes,Yes,4,Apple Pay,Annually
+CUST-1276,62,MALE,Face Serum,Beauty & Grooming, $73.98 ,North Carolina,N/A,Brown,Summer,3.4,No,Free Shipping,Yes,Yes,3,Apple Pay,Weekly
+CUST-1277,54,female,Jeans,Clothing,130.72,Florida,N/A,Brown,Summer,4.7,No,Standard,No,No,15,Debit Card,Monthly
+CUST-1278,44,female,Scarf,Accessories,89.73,Texas,N/A,Black,Winter,3.5,No,2-Day Shipping,No,No,16,Apple Pay,Annually
+CUST-1279,25,FEMALE,Belt,Accessories,33.72,Pennsylvania,N/A,White,Spring,4.5,Yes,Standard,No,No,1,Credit Card,Annually
+CUST-1280,65,Male,Belt,Accessories,54.80,Georgia,N/A,Gray,Winter,4.4,No,2-Day Shipping,No,No,1,Apple Pay,Weekly
+CUST-1281,61,male,Belt,Accessories, $52.19 ,California,N/A,White,Spring,4.5,No,Standard,No,No,32,Venmo,Quarterly
+CUST-1282,35,FEMALE,Sneakers,Footwear,150.38,Georgia,M,Olive,Spring,5.0,No,Next Day Air,Yes,No,25,Cash,Annually
+CUST-1283,41,Male,Perfume,Beauty & Grooming,100.24,California,N/A,Gray,Fall,5.0,Yes,Standard,No,No,1,Credit Card,Quarterly
+CUST-1284,54,male,Moisturizer,Beauty & Grooming,51.99,Arizona,N/A,Red,Winter,4.4,Yes,Standard,No,No,6,Apple Pay,Quarterly
+CUST-1285,50,Male,T-Shirt,Clothing,72.71,Ohio,M,Blue,Fall,4.8,No,Next Day Air,Yes,Yes,21,Cash,Bi-Weekly
+CUST-1286,45,male,Face Serum,Beauty & Grooming,24.77,Ohio,N/A,White,Summer,4.7,No,Next Day Air,No,No,2,Credit Card,Monthly
+CUST-1287,54,male,Moisturizer,Beauty & Grooming,100.19,Florida,N/A,Olive,Fall,5.0,Yes,Standard,Yes,Yes,20,Cash,Quarterly
+CUST-1288,60,Female,Jeans,Clothing,72.67,New York,L,Navy,Spring,5.0,No,Next Day Air,No,No,8,Debit Card,Annually
+CUST-1289,25,Male,Watch,Accessories,83.21,Florida,N/A,Black,Winter,4.4,Yes,Free Shipping,No,No,7,Cash,Annually
+CUST-1290,66,male,Running Shoes,Footwear,149.63,Ohio,XL,Black,Spring,4.7,No,Next Day Air,Yes,Yes,8,Venmo,Bi-Weekly
+CUST-1291,54,MALE,Sweater,Clothing,72.05,Florida,N/A,Gray,Fall,4.5,No,Free Shipping,No,No,28,Cash,Weekly
+CUST-1292,65,female,Shorts,Clothing,112.06,California,N/A,Red,Winter,5.0,Yes,Standard,No,No,5,Venmo,Bi-Weekly
+CUST-1293,27,FEMALE,Bluetooth Speaker,Electronics,273.14,California,N/A,Brown,Fall,4.4,No,Express,No,No,16,Credit Card,Annually
+CUST-1294,46,MALE,Watch,Accessories,105.21,Texas,N/A,Navy,Spring,3.2,No,2-Day Shipping,Yes,Yes,16,Apple Pay,Bi-Weekly
+CUST-1295,46,Female,Sneakers,Footwear,148.78,California,XL,Gray,Fall,2.7,No,Next Day Air,Yes,Yes,18,Cash,Annually
+CUST-1296,54,MALE,T-Shirt,Clothing,107.81,North Carolina,M,Gray,Summer,4.2,Yes,Standard,Yes,No,24,PayPal,Quarterly
+CUST-1297,70,Female,Smartwatch,Electronics,44.01,Arizona,N/A,Black,Spring,4.7,No,Next Day Air,Yes,No,16,PayPal,Bi-Weekly
+CUST-1298,61,Male,Face Serum,Beauty & Grooming,27.42,Ohio,N/A,Black,Fall,4.5,Yes,Express,No,No,6,Cash,Weekly
+CUST-1299,60,female,Perfume,Beauty & Grooming,83.54,Arizona,N/A,Navy,Spring,4.8,No,Free Shipping,No,No,8,Apple Pay,Bi-Weekly
+CUST-1300,46,Female,Hair Dryer,Beauty & Grooming,31.95,Florida,N/A,Black,Summer,4.7,No,Express,No,No,6,PayPal,Weekly
+CUST-1301,28,Male,Face Serum,Beauty & Grooming,91.81,Colorado,N/A,Black,Summer,4.5,No,Free Shipping,No,No,7,Credit Card,Quarterly
+CUST-1302,37,female,Bluetooth Speaker,Electronics,208.03,North Carolina,N/A,Olive,Spring,5.0,Yes,Standard,Yes,No,18,Apple Pay,Annually
+CUST-1303,61,female,Sunglasses,Accessories,38.92,Illinois,N/A,Black,Summer,4.4,No,Free Shipping,Yes,Yes,10,Debit Card,Weekly
+CUST-1304,21,Female,T-Shirt,Clothing,101.15,Colorado,M,Olive,Winter,4.5,Yes,Free Shipping,Yes,No,4,Apple Pay,Annually
+CUST-1305,45,FEMALE,Headphones,Electronics,37.65,Arizona,N/A,Black,Winter,3.8,Yes,Standard,No,No,5,Cash,Bi-Weekly
+CUST-1306,57,male,Backpack,Accessories,21.12,Ohio,N/A,White,Winter,4.8,No,Express,No,No,34,Apple Pay,Quarterly
+CUST-1307,44,female,Moisturizer,Beauty & Grooming,41.04,Georgia,N/A,Black,Fall,3.7,Yes,Standard,No,No,14,Debit Card,Annually
+CUST-1308,46,female,Sweater,Clothing,85.80,Washington,S,Red,Fall,4.7,Yes,Standard,Yes,Yes,43,Cash,Annually
+CUST-1309,43,Other,Skincare Set,Beauty & Grooming,42.60,Washington,N/A,Navy,Spring,3.0,No,Express,No,No,24,Venmo,Weekly
+CUST-1310,44,MALE,Watch,Accessories,76.68,Illinois,N/A,Brown,Winter,5.0,Yes,Free Shipping,Yes,Yes,50,Apple Pay,Weekly
+CUST-1311,54,Other,Wireless Charger,Electronics,163.19,North Carolina,N/A,Black,Spring,5.0,Yes,Express,Yes,Yes,42,Debit Card,Quarterly
+CUST-1312,,Other,Loafers,Footwear,153.64,Ohio,M,Black,Spring,5.0,Yes,Free Shipping,No,No,10,Apple Pay,Annually
+CUST-1313,59,Other,Sweater,Clothing,58.95,Washington,S,Olive,Fall,2.0,No,Free Shipping,No,No,5,Debit Card,Weekly
+CUST-1314,49,Male,Headphones,Electronics,72.64,Georgia,N/A,Olive,Spring,4.8,Yes,Express,Yes,Yes,14,Apple Pay,Annually
+CUST-1315,20,MALE,Backpack,Accessories,101.82,Ohio,N/A,Brown,Fall,4.4,No,Free Shipping,Yes,Yes,13,Debit Card,Bi-Weekly
+CUST-1316,21,female,Moisturizer,Beauty & Grooming,29.92,California,N/A,White,Spring,5.0,No,Free Shipping,No,No,5,Venmo,Bi-Weekly
+CUST-1317,40,MALE,Hair Dryer,Beauty & Grooming,39.90,Colorado,N/A,Olive,Winter,4.8,No,Next Day Air,No,No,25,Venmo,Quarterly
+CUST-1318,43,Other,Perfume,Beauty & Grooming,32.69,Florida,N/A,Red,Spring,4.5,No,Free Shipping,No,No,3,Apple Pay,Quarterly
+CUST-1319,62,Male,Hair Dryer,Beauty & Grooming,41.25,Washington,N/A,Blue,Fall,4.4,Yes,Express,No,No,7,Venmo,Weekly
+CUST-1320,47,male,Watch,Accessories,86.85,Colorado,N/A,Black,Winter,3.7,No,Standard,Yes,Yes,44,Apple Pay,Quarterly
+CUST-1321,46,female,Boots,Footwear,142.80,New York,N/A,Olive,Summer,1.5,No,2-Day Shipping,No,No,1,Debit Card,Monthly
+CUST-1322,51,male,Perfume,Beauty & Grooming,92.60,New York,N/A,White,Winter,4.8,No,Express,No,No,3,Debit Card,Annually
+CUST-1323,68,FEMALE,Bluetooth Speaker,Electronics,75.14,Colorado,N/A,Blue,Spring,3.4,No,Express,Yes,Yes,16,PayPal,Bi-Weekly
+CUST-1324,65,female,T-Shirt,Clothing,84.91,Ohio,M,White,Fall,5.0,No,Standard,No,No,3,PayPal,Weekly
+CUST-1325,35,male,Headphones,Electronics,108.48,Arizona,N/A,White,Spring,4.2,No,Next Day Air,No,No,11,Apple Pay,Weekly
+CUST-1326,52,Other,Tablet Case,Electronics,85.19,Ohio,N/A,Navy,Fall,1.2,Yes,Standard,No,No,27,PayPal,Quarterly
+CUST-1327,61,FEMALE,Perfume,Beauty & Grooming,71.02,Illinois,N/A,Navy,Winter,4.5,No,Next Day Air,No,No,3,Venmo,Quarterly
+CUST-1328,40,Other,Sandals,Footwear,146.83,Ohio,M,Olive,Fall,4.2,Yes,Standard,Yes,Yes,5,PayPal,Annually
+CUST-1329,,Male,Boots,Footwear,78.41,Illinois,XL,Red,Winter,4.5,No,Express,No,No,24,Debit Card,Weekly
+CUST-1330,58,female,Sunglasses,Accessories,37.59,New York,N/A,Olive,Summer,4.0,No,Standard,No,No,3,Apple Pay,Bi-Weekly
+CUST-1331,,Other,T-Shirt,Clothing,117.61,Pennsylvania,L,Olive,Winter,4.2,Yes,Next Day Air,No,No,6,Apple Pay,Bi-Weekly
+CUST-1332,35,Other,Hair Dryer,Beauty & Grooming,22.26,Florida,N/A,Blue,Summer,4.7,No,Express,No,No,6,Debit Card,Weekly
+CUST-1333,23,Other,Tablet Case,Electronics,241.29,North Carolina,N/A,Navy,Winter,4.2,No,2-Day Shipping,Yes,Yes,1,PayPal,Bi-Weekly
+CUST-1334,32,Other,Moisturizer,Beauty & Grooming,60.54,Illinois,N/A,Gray,Winter,4.4,No,Free Shipping,No,No,25,PayPal,Quarterly
+CUST-1335,66,male,Headphones,Electronics,217.85,Texas,N/A,White,Summer,5.0,No,Standard,No,No,4,Venmo,Bi-Weekly
+CUST-1336,66,female,Sandals,Footwear,159.61,Washington,N/A,Red,Summer,4.0,No,Express,No,No,33,Venmo,Monthly
+CUST-1337,30,male,Sunglasses,Accessories,91.34,Georgia,N/A,Blue,Winter,4.2,No,Standard,Yes,Yes,1,Debit Card,Weekly
+CUST-1338,32,Other,Wireless Charger,Electronics,139.75,Washington,N/A,Olive,Fall,3.7,Yes,Next Day Air,Yes,Yes,20,Apple Pay,Annually
+CUST-1339,47,female,Hair Dryer,Beauty & Grooming,58.26,Illinois,N/A,White,Winter,3.7,Yes,Standard,No,No,17,PayPal,Quarterly
+CUST-1340,30,Female,Face Serum,Beauty & Grooming, $97.93 ,New York,N/A,White,Summer,4.4,No,2-Day Shipping,Yes,Yes,33,Debit Card,Annually
+CUST-1341,55,MALE,T-Shirt,Clothing,25.29,Illinois,XL,Black,Fall,5.0,No,2-Day Shipping,Yes,No,1,Debit Card,Quarterly
+CUST-1342,47,FEMALE,Sandals,Footwear,186.78,Florida,XL,Navy,Winter,4.8,Yes,Express,No,No,13,Apple Pay,Monthly
+CUST-1343,60,Other,Belt,Accessories, $35.52 ,New York,N/A,Olive,Fall,4.0,No,Express,No,No,21,Credit Card,Annually
+CUST-1344,50,MALE,Face Serum,Beauty & Grooming,80.62,Washington,N/A,Red,Winter,5.0,No,Standard,No,No,38,Apple Pay,Monthly
+CUST-1345,42,Female,Sandals,Footwear,116.46,Illinois,L,Brown,Winter,4.4,No,Next Day Air,No,No,15,Apple Pay,Quarterly
+CUST-1346,59,Male,Boots,Footwear,97.86,Illinois,N/A,Red,Fall,5.0,No,Standard,Yes,Yes,9,Debit Card,Annually
+CUST-1347,,Female,Skincare Set,Beauty & Grooming,36.79,Florida,N/A,Red,Winter,4.8,No,Next Day Air,Yes,No,1,Apple Pay,Weekly
+CUST-1348,42,Female,Boots,Footwear,90.56,Florida,N/A,Brown,Winter,3.4,No,Express,No,No,7,Debit Card,Quarterly
+CUST-1349,26,female,Loafers,Footwear,83.35,North Carolina,L,White,Spring,5.0,Yes,Express,Yes,No,44,Apple Pay,Weekly
+CUST-1350,34,MALE,Bluetooth Speaker,Electronics, $288.94 ,New York,N/A,Blue,Fall,3.4,No,Next Day Air,Yes,No,18,Credit Card,Monthly
+CUST-1351,61,Female,Headphones,Electronics,254.48,Ohio,N/A,Black,Winter,2.8,No,2-Day Shipping,No,No,20,Credit Card,Bi-Weekly
+CUST-1352,49,female,Belt,Accessories,116.37,Florida,N/A,Gray,Winter,4.7,No,Standard,No,No,10,Credit Card,Quarterly
+CUST-1353,19,Other,Wireless Charger,Electronics,87.27,Ohio,N/A,Blue,Summer,5.0,Yes,Free Shipping,Yes,Yes,17,Cash,Weekly
+CUST-1354,57,Female,Smartwatch,Electronics,256.05,Florida,N/A,Red,Fall,3.0,No,Free Shipping,Yes,Yes,3,Credit Card,Annually
+CUST-1355,38,FEMALE,Skincare Set,Beauty & Grooming,76.37,California,N/A,Olive,Summer,4.7,No,Standard,Yes,Yes,12,Venmo,Annually
+CUST-1356,30,Female,Sweater,Clothing,119.59,California,M,Black,Winter,4.7,Yes,Express,No,No,6,Debit Card,Bi-Weekly
+CUST-1357,27,Other,Moisturizer,Beauty & Grooming,46.30,Colorado,N/A,Navy,Spring,5.0,No,2-Day Shipping,Yes,No,7,Cash,Weekly
+CUST-1358,21,male,Scarf,Accessories,111.10,Ohio,N/A,Gray,Summer,3.8,No,Next Day Air,Yes,No,13,Debit Card,Bi-Weekly
+CUST-1359,50,Other,Sandals,Footwear,168.53,Washington,L,Brown,Winter,5.0,No,Standard,No,No,24,Credit Card,Annually
+CUST-1360,57,male,Belt,Accessories,25.85,Illinois,N/A,Blue,Spring,5.0,No,Express,Yes,Yes,15,Apple Pay,Weekly
+CUST-1361,56,male,Belt,Accessories,113.09,California,N/A,Navy,Summer,4.4,No,Free Shipping,No,No,3,Venmo,Bi-Weekly
+CUST-1362,25,Female,Loafers,Footwear,168.47,North Carolina,S,Black,Winter,2.4,No,2-Day Shipping,No,No,5,Cash,Quarterly
+CUST-1363,64,Other,Jacket,Clothing,74.03,Texas,L,Olive,Summer,4.0,No,Free Shipping,No,No,1,Debit Card,Monthly
+CUST-1364,67,Female,Smartwatch,Electronics,51.00,New York,N/A,Gray,Fall,2.8,No,Standard,Yes,Yes,3,Apple Pay,Annually
+CUST-1365,41,female,Sneakers,Footwear,125.95,Colorado,XL,Red,Winter,4.7,No,Next Day Air,No,No,5,Credit Card,Weekly
+CUST-1366,21,male,Sneakers,Footwear,98.73,Colorado,N/A,Brown,Summer,3.7,No,Standard,No,No,10,Cash,Quarterly
+CUST-1367,51,MALE,Moisturizer,Beauty & Grooming,91.10,North Carolina,N/A,White,Spring,2.2,Yes,Standard,Yes,Yes,6,PayPal,Bi-Weekly
+CUST-1368,49,MALE,Jeans,Clothing,129.61,Colorado,S,Gray,Fall,4.5,No,Free Shipping,Yes,Yes,3,PayPal,Weekly
+CUST-1369,62,Male,Boots,Footwear,156.06,Illinois,L,Black,Fall,4.7,Yes,Next Day Air,Yes,Yes,22,Venmo,Monthly
+CUST-1370,53,female,Wireless Charger,Electronics,169.25,Illinois,N/A,Red,Summer,5.0,No,Standard,Yes,Yes,12,PayPal,Annually
+CUST-1371,58,female,Perfume,Beauty & Grooming,105.96,Pennsylvania,N/A,White,Spring,4.7,Yes,Standard,No,No,46,Cash,Bi-Weekly
+CUST-1372,26,Female,Jeans,Clothing,78.79,Arizona,S,Gray,Winter,4.4,No,2-Day Shipping,No,No,16,Apple Pay,Monthly
+CUST-1373,38,FEMALE,Bluetooth Speaker,Electronics,129.82,Georgia,N/A,Black,Spring,5.0,Yes,Free Shipping,No,No,4,Apple Pay,Monthly
+CUST-1374,44,Female,Sandals,Footwear,104.61,Illinois,M,Black,Spring,4.0,No,Express,No,No,19,PayPal,Weekly
+CUST-1375,54,Male,Face Serum,Beauty & Grooming,53.67,Florida,N/A,Olive,Fall,1.0,No,2-Day Shipping,No,No,5,Debit Card,Quarterly
+CUST-1376,29,Other,Tablet Case,Electronics, $87.84 ,California,N/A,White,Winter,1.4,Yes,Next Day Air,No,No,6,Apple Pay,Annually
+CUST-1377,57,MALE,Hoodie,Clothing,122.43,New York,L,Gray,Fall,5.0,No,Standard,No,No,40,Debit Card,Monthly
+CUST-1378,22,Male,Skincare Set,Beauty & Grooming,61.02,Florida,N/A,Brown,Spring,4.5,Yes,Free Shipping,Yes,Yes,15,Credit Card,Bi-Weekly
+CUST-1379,43,Other,Jeans,Clothing, $50.49 ,Texas,L,Brown,Fall,4.2,No,2-Day Shipping,No,No,23,Cash,Weekly
+CUST-1380,25,Male,Hoodie,Clothing,128.89,North Carolina,S,Olive,Winter,5.0,No,Standard,No,No,6,Venmo,Bi-Weekly
+CUST-1381,41,Other,Loafers,Footwear,155.23,Illinois,N/A,Olive,Spring,5.0,No,Free Shipping,No,No,11,Cash,Annually
+CUST-1382,29,female,Watch,Accessories,80.95,Texas,N/A,Black,Fall,2.8,No,Standard,Yes,Yes,15,PayPal,Monthly
+CUST-1383,33,Female,Smartwatch,Electronics,231.92,Arizona,N/A,Black,Spring,4.7,No,Standard,No,No,4,Credit Card,Bi-Weekly
+CUST-1384,65,male,Headphones,Electronics,257.83,Florida,N/A,Gray,Winter,2.8,No,Express,Yes,Yes,9,Apple Pay,Annually
+CUST-1385,33,FEMALE,Skincare Set,Beauty & Grooming,84.90,North Carolina,N/A,White,Winter,4.7,Yes,Free Shipping,Yes,Yes,23,Credit Card,Annually
+CUST-1386,64,male,Jacket,Clothing,65.29,Arizona,L,Gray,Fall,4.8,No,2-Day Shipping,Yes,Yes,8,Debit Card,Annually
+CUST-1387,27,FEMALE,Sandals,Footwear,140.94,Colorado,XL,White,Spring,4.7,No,Standard,Yes,No,4,Credit Card,Annually
+CUST-1388,54,Male,Perfume,Beauty & Grooming,64.96,Texas,N/A,Black,Fall,5.0,No,Express,No,No,1,Credit Card,Monthly
+CUST-1389,62,female,Skincare Set,Beauty & Grooming,79.04,Pennsylvania,N/A,Blue,Winter,1.5,No,Next Day Air,No,No,5,Cash,Weekly
+CUST-1390,27,Male,Backpack,Accessories,40.22,Colorado,N/A,Brown,Fall,5.0,No,Express,Yes,Yes,7,Cash,Annually
+CUST-1391,41,MALE,Sweater,Clothing,40.03,Ohio,XL,Gray,Fall,5.0,No,Next Day Air,No,No,15,Apple Pay,Quarterly
+CUST-1392,66,Male,Boots,Footwear,50.23,Pennsylvania,N/A,White,Summer,4.5,Yes,Standard,No,No,19,PayPal,Weekly
+CUST-1393,66,MALE,Tablet Case,Electronics,68.81,Ohio,N/A,Olive,Summer,3.4,Yes,Next Day Air,Yes,Yes,4,Apple Pay,Quarterly
+CUST-1394,53,Female,Tablet Case,Electronics,128.94,Texas,N/A,Navy,Summer,4.0,No,Express,No,No,15,Venmo,Monthly
+CUST-1395,46,male,Hoodie,Clothing,62.45,Ohio,L,Gray,Spring,5.0,No,Standard,Yes,Yes,1,Cash,Monthly
+CUST-1396,55,Female,Smartwatch,Electronics,235.74,Washington,N/A,Brown,Fall,5.0,No,Standard,Yes,Yes,7,Debit Card,Weekly
+CUST-1397,38,Male,Tablet Case,Electronics,199.02,California,N/A,White,Spring,4.5,No,Next Day Air,Yes,Yes,1,Credit Card,Weekly
+CUST-1398,50,MALE,Hair Dryer,Beauty & Grooming,34.01,Colorado,N/A,Gray,Fall,4.4,Yes,Standard,No,No,18,Cash,Quarterly
+CUST-1399,47,male,Headphones,Electronics,108.00,Pennsylvania,N/A,Navy,Fall,5.0,No,Standard,No,No,30,Credit Card,Bi-Weekly
+CUST-1400,42,MALE,Running Shoes,Footwear,127.59,Colorado,L,Gray,Fall,4.0,No,Free Shipping,No,No,9,Cash,Weekly
+CUST-1401,33,MALE,Perfume,Beauty & Grooming,37.09,Illinois,N/A,White,Summer,1.2,Yes,Next Day Air,No,No,9,Venmo,Monthly
+CUST-1402,23,MALE,Belt,Accessories, $35.69 ,Georgia,N/A,Olive,Spring,4.5,No,Free Shipping,No,No,6,Apple Pay,Quarterly
+CUST-1403,63,male,Boots,Footwear,69.68,Illinois,M,Blue,Spring,4.4,Yes,Standard,No,No,4,Venmo,Annually
+CUST-1404,28,female,Sunglasses,Accessories,32.04,California,N/A,Navy,Spring,4.7,No,Free Shipping,No,No,5,Debit Card,Quarterly
+CUST-1405,22,FEMALE,Skincare Set,Beauty & Grooming,54.70,Washington,N/A,White,Winter,4.4,No,Next Day Air,No,No,12,Cash,Weekly
+CUST-1406,24,Male,Sneakers,Footwear,172.99,Texas,M,Blue,Summer,4.8,No,Free Shipping,Yes,No,13,Debit Card,Quarterly
+CUST-1407,67,Female,Jeans,Clothing,61.01,Ohio,S,Brown,Winter,4.4,No,Next Day Air,No,No,6,Cash,Annually
+CUST-1408,63,female,Bluetooth Speaker,Electronics,263.40,New York,N/A,Black,Winter,4.2,No,Free Shipping,Yes,Yes,19,Credit Card,Weekly
+CUST-1409,66,MALE,Smartwatch,Electronics,122.89,New York,N/A,Red,Summer,4.5,No,Express,No,No,5,Venmo,Monthly
+CUST-1410,60,Male,Skincare Set,Beauty & Grooming,37.25,Texas,N/A,Brown,Winter,4.5,No,Free Shipping,Yes,Yes,22,Cash,Bi-Weekly
+CUST-1411,41,MALE,Sneakers,Footwear,150.19,Washington,M,Blue,Winter,5.0,Yes,Express,No,No,3,Credit Card,Annually
+CUST-1412,37,MALE,Hat,Accessories,110.86,Pennsylvania,N/A,Red,Summer,5.0,No,Standard,Yes,Yes,49,Apple Pay,Annually
+CUST-1413,65,Female,Boots,Footwear, $93.81 ,Washington,N/A,White,Fall,4.7,No,Next Day Air,Yes,No,1,Venmo,Quarterly
+CUST-1414,61,Female,Smartwatch,Electronics, $275.41 ,New York,N/A,Brown,Summer,4.2,Yes,Standard,Yes,No,4,Credit Card,Bi-Weekly
+CUST-1415,29,Female,Perfume,Beauty & Grooming,67.37,Arizona,N/A,Gray,Fall,5.0,No,Free Shipping,No,No,11,Credit Card,Bi-Weekly
+CUST-1416,55,female,Sandals,Footwear,76.53,New York,S,Red,Summer,5.0,No,Free Shipping,Yes,No,1,Credit Card,Bi-Weekly
+CUST-1417,50,Other,Jeans,Clothing,106.07,Texas,S,Navy,Fall,2.4,Yes,Standard,Yes,Yes,23,Venmo,Quarterly
+CUST-1418,29,Other,Hoodie,Clothing,90.31,California,L,Gray,Fall,4.4,Yes,Standard,Yes,Yes,9,Credit Card,Monthly
+CUST-1419, -5 ,Male,Backpack,Accessories,53.47,California,N/A,Brown,Summer,4.2,No,Next Day Air,Yes,No,6,Credit Card,Quarterly
+CUST-1420,63,MALE,Face Serum,Beauty & Grooming,94.09,Ohio,N/A,Brown,Fall,5.0,No,Express,Yes,No,15,Venmo,Quarterly
+CUST-1421,20,male,Hair Dryer,Beauty & Grooming,50.74,Georgia,N/A,White,Winter,5.0,No,Express,No,No,43,Cash,Quarterly
+CUST-1422,20,Female,Hoodie,Clothing,125.78,Georgia,L,Gray,Winter,5.0,No,Standard,Yes,Yes,10,Cash,Annually
+CUST-1423,44,Female,Moisturizer,Beauty & Grooming,86.50,New York,N/A,Olive,Summer,4.8,No,Standard,No,No,6,Apple Pay,Bi-Weekly
+CUST-1424,66,Other,Jacket,Clothing,112.27,Georgia,N/A,Navy,Summer,5.0,No,Standard,Yes,No,16,Credit Card,Annually
+CUST-1425,22,Male,Boots,Footwear,144.77,Illinois,S,Black,Fall,4.5,No,Express,Yes,Yes,17,Apple Pay,Quarterly
+CUST-1426,53,female,Headphones,Electronics,153.11,Texas,N/A,Olive,Winter,5.0,No,Standard,No,No,32,PayPal,Monthly
+CUST-1427,67,MALE,Face Serum,Beauty & Grooming,81.14,Colorado,N/A,Black,Fall,5.0,No,Standard,No,No,5,Venmo,Annually
+CUST-1428,54,Female,Watch,Accessories,27.73,Georgia,N/A,Red,Fall,3.2,Yes,Standard,Yes,Yes,1,PayPal,Quarterly
+CUST-1429,70,female,T-Shirt,Clothing,53.26,Pennsylvania,XL,Blue,Spring,5.0,No,Express,Yes,No,10,Apple Pay,Monthly
+CUST-1430,55,Other,Dress,Clothing,40.81,California,S,Olive,Summer,3.8,No,Standard,No,No,15,Cash,Monthly
+CUST-1431,60,Female,Watch,Accessories,26.41,Arizona,N/A,Blue,Fall,5.0,No,Standard,Yes,No,18,Venmo,Bi-Weekly
+CUST-1432,59,MALE,Backpack,Accessories,79.26,Texas,N/A,Gray,Summer,3.7,No,Standard,Yes,Yes,6,Apple Pay,Bi-Weekly
+CUST-1433,19,Other,Wireless Charger,Electronics,57.45,Ohio,N/A,Gray,Fall,3.4,No,Express,Yes,No,3,Apple Pay,Annually
+CUST-1434,33,Male,Watch,Accessories,60.65,Texas,N/A,Red,Fall,4.2,No,Next Day Air,Yes,Yes,2,Venmo,Monthly
+CUST-1435,59,Other,Headphones,Electronics,250.84,Washington,N/A,Blue,Fall,5.0,No,Standard,No,No,7,PayPal,Bi-Weekly
+CUST-1436,47,Male,Tablet Case,Electronics,274.21,Illinois,N/A,Gray,Spring,4.0,Yes,Express,No,No,6,Venmo,Monthly
+CUST-1437,50,MALE,Belt,Accessories,75.19,Ohio,N/A,Blue,Winter,5.0,No,Standard,No,No,3,Debit Card,Annually
+CUST-1438,64,Female,Jacket,Clothing,106.61,Georgia,M,Navy,Summer,5.0,No,Standard,No,No,2,Debit Card,Quarterly
+CUST-1439,70,male,Shorts,Clothing,101.63,New York,M,Red,Summer,4.0,No,Express,No,No,5,Cash,Annually
+CUST-1440,59,male,Scarf,Accessories,112.87,Pennsylvania,N/A,Brown,Winter,5.0,Yes,Standard,No,No,7,Cash,Quarterly
+CUST-1441,63,female,Skincare Set,Beauty & Grooming,106.27,California,N/A,Navy,Winter,1.5,No,Standard,Yes,Yes,5,Debit Card,Annually
+CUST-1442,68,Other,Sunglasses,Accessories, $109.77 ,Texas,N/A,Black,Summer,2.5,Yes,Next Day Air,No,No,2,PayPal,Quarterly
+CUST-1443,32,Male,Loafers,Footwear,72.95,California,M,Brown,Fall,4.8,Yes,Standard,No,No,44,Credit Card,Quarterly
+CUST-1444,59,FEMALE,Headphones,Electronics,184.01,Texas,N/A,Gray,Fall,4.0,Yes,Standard,No,No,5,Venmo,Quarterly
+CUST-1445,41,female,Perfume,Beauty & Grooming,68.46,California,N/A,Blue,Spring,4.0,Yes,Free Shipping,Yes,No,24,Cash,Annually
+CUST-1446,51,FEMALE,Wireless Charger,Electronics,36.25,Illinois,N/A,Olive,Spring,4.5,Yes,Standard,Yes,Yes,24,Debit Card,Monthly
+CUST-1447,36,Other,Sneakers,Footwear,185.31,California,L,Red,Summer,2.5,Yes,Standard,Yes,No,1,Debit Card,Quarterly
+CUST-1448,46,MALE,Hair Dryer,Beauty & Grooming,95.23,Washington,N/A,Brown,Fall,4.0,Yes,Next Day Air,No,No,21,Apple Pay,Weekly
+CUST-1449,59,MALE,Tablet Case,Electronics,48.36,Florida,N/A,White,Winter,5.0,No,Next Day Air,No,No,15,Debit Card,Annually
+CUST-1450,,female,Hoodie,Clothing,29.52,Washington,XL,Navy,Winter,5.0,Yes,Standard,No,No,6,Cash,Bi-Weekly
+CUST-1451,39,Other,Headphones,Electronics,82.07,California,N/A,Black,Fall,4.7,No,Standard,No,No,17,PayPal,Monthly
+CUST-1452,18,MALE,Perfume,Beauty & Grooming,56.65,Arizona,N/A,Gray,Spring,3.4,Yes,2-Day Shipping,Yes,Yes,24,Apple Pay,Quarterly
+CUST-1453,57,FEMALE,Hair Dryer,Beauty & Grooming,64.85,California,N/A,Black,Winter,3.5,Yes,Standard,Yes,No,26,Apple Pay,Annually
+CUST-1454,49,male,Sunglasses,Accessories,84.33,Georgia,N/A,Brown,Winter,3.0,No,2-Day Shipping,No,No,6,Apple Pay,Monthly
+CUST-1455,45,female,Sweater,Clothing,42.16,Washington,M,White,Fall,2.8,No,Express,Yes,Yes,1,Cash,Bi-Weekly
+CUST-1456,54,Other,Face Serum,Beauty & Grooming, $90.69 ,Arizona,N/A,White,Summer,5.0,No,Standard,No,No,19,Debit Card,Quarterly
+CUST-1457,41,Other,Backpack,Accessories,88.05,North Carolina,N/A,Gray,Spring,5.0,No,Free Shipping,Yes,Yes,6,Debit Card,Quarterly
+CUST-1458,64,female,Bluetooth Speaker,Electronics,178.35,Arizona,N/A,Olive,Summer,4.4,No,Standard,Yes,Yes,43,Venmo,Annually
+CUST-1459,55,MALE,Hair Dryer,Beauty & Grooming,35.00,Colorado,N/A,Olive,Spring,4.7,Yes,Free Shipping,No,No,4,Cash,Monthly
+CUST-1460,48,Female,Watch,Accessories,76.34,Florida,N/A,Black,Summer,2.8,Yes,Express,No,No,10,Credit Card,Weekly
+CUST-1461,60,Male,Wireless Charger,Electronics,162.03,Washington,N/A,Navy,Winter,2.0,No,Express,No,No,5,PayPal,Monthly
+CUST-1462,54,MALE,Loafers,Footwear,179.19,North Carolina,XL,Gray,Summer,5.0,No,Next Day Air,No,No,16,Credit Card,Quarterly
+CUST-1463,38,FEMALE,Headphones,Electronics,288.26,Pennsylvania,N/A,Navy,Fall,5.0,No,Express,No,No,31,Debit Card,Annually
+CUST-1464,41,Other,Jacket,Clothing,136.10,California,S,Black,Summer,4.5,No,Next Day Air,Yes,No,6,Cash,Bi-Weekly
+CUST-1465,60,female,Sneakers,Footwear,63.01,Illinois,L,Red,Summer,5.0,No,Next Day Air,Yes,Yes,15,Venmo,Bi-Weekly
+CUST-1466,51,Female,Sunglasses,Accessories,48.92,Florida,N/A,Black,Winter,4.7,No,Free Shipping,Yes,Yes,29,Apple Pay,Annually
+CUST-1467,40,Male,Wireless Charger,Electronics,89.15,Georgia,N/A,Black,Winter,1.4,Yes,Standard,No,No,44,Credit Card,Quarterly
+CUST-1468,29,Female,Hat,Accessories,28.57,Ohio,N/A,Red,Fall,4.5,No,Express,No,No,18,Apple Pay,Annually
+CUST-1469,24,Female,Bluetooth Speaker,Electronics,182.92,Texas,N/A,Blue,Summer,4.0,No,2-Day Shipping,Yes,No,33,PayPal,Bi-Weekly
+CUST-1470,48,MALE,Face Serum,Beauty & Grooming,60.18,Arizona,N/A,White,Summer,4.7,No,Standard,No,No,22,Apple Pay,Annually
+CUST-1471,41,male,Headphones,Electronics,223.55,Texas,N/A,Black,Winter,5.0,No,Next Day Air,Yes,No,16,PayPal,Quarterly
+CUST-1472,70,Female,Hair Dryer,Beauty & Grooming, $103.09 ,California,N/A,Brown,Summer,3.5,No,Express,Yes,Yes,45,Venmo,Quarterly
+CUST-1473,48,Male,Sweater,Clothing,130.34,California,XL,Gray,Summer,4.8,No,Next Day Air,No,No,20,Apple Pay,Annually
+CUST-1474,53,FEMALE,Watch,Accessories,43.79,Illinois,N/A,Red,Fall,4.8,No,Free Shipping,Yes,No,34,Cash,Quarterly
+CUST-1475,47,male,Smartwatch,Electronics,287.28,Ohio,N/A,Red,Winter,4.7,No,Next Day Air,Yes,Yes,45,PayPal,Bi-Weekly
+CUST-1476,29,MALE,Wireless Charger,Electronics,178.81,Washington,N/A,White,Fall,4.5,No,Next Day Air,No,No,45,PayPal,Bi-Weekly
+CUST-1477,35,Male,Sunglasses,Accessories,21.03,Florida,N/A,Brown,Summer,3.7,Yes,Standard,No,No,3,Cash,Bi-Weekly
+CUST-1478,58,male,T-Shirt,Clothing,107.37,Illinois,S,Brown,Winter,4.8,No,Standard,No,No,2,Cash,Monthly
+CUST-1479,61,MALE,T-Shirt,Clothing,134.35,North Carolina,L,Gray,Winter,5.0,No,Express,Yes,Yes,6,Apple Pay,Weekly
+CUST-1480,29,male,Smartwatch,Electronics,179.22,Texas,N/A,Olive,Winter,5.0,No,Next Day Air,Yes,No,6,Venmo,Bi-Weekly
+CUST-1481,61,male,Smartwatch,Electronics,197.70,Pennsylvania,N/A,Red,Spring,1.0,No,Standard,No,No,4,Venmo,Quarterly
+CUST-1482,42,Other,Face Serum,Beauty & Grooming,107.47,Illinois,N/A,Black,Summer,4.8,No,Next Day Air,Yes,No,10,PayPal,Monthly
+CUST-1483,52,Female,Sneakers,Footwear,123.95,North Carolina,S,Navy,Summer,4.5,No,Free Shipping,No,No,1,Cash,Bi-Weekly
+CUST-1484,22,female,Sneakers,Footwear,98.22,Texas,M,White,Summer,3.5,No,Next Day Air,No,No,13,Credit Card,Bi-Weekly
+CUST-1485,25,MALE,Hair Dryer,Beauty & Grooming,74.40,Florida,N/A,White,Winter,4.4,No,Next Day Air,No,No,25,Cash,Weekly
+CUST-1486,66,FEMALE,Jacket,Clothing,68.27,Illinois,N/A,Gray,Fall,5.0,No,Express,Yes,Yes,4,Venmo,Weekly
+CUST-1487,21,FEMALE,Hair Dryer,Beauty & Grooming,22.99,California,N/A,Gray,Spring,5.0,No,Standard,No,No,14,PayPal,Weekly
+CUST-1488,19,male,Skincare Set,Beauty & Grooming,86.24,Arizona,N/A,Brown,Winter,3.2,No,Standard,Yes,Yes,39,Venmo,Monthly
+CUST-1489,65,Female,Sandals,Footwear,48.85,Pennsylvania,XL,Red,Summer,5.0,Yes,Standard,Yes,Yes,22,PayPal,Weekly
+CUST-1490,54,male,Jacket,Clothing,103.86,California,L,Gray,Spring,4.4,No,Standard,Yes,Yes,16,Venmo,Monthly
+CUST-1491,49,female,Jeans,Clothing, $114.89 ,Colorado,M,Black,Winter,4.8,No,Standard,No,No,8,Credit Card,Quarterly
+CUST-1492,47,FEMALE,Hair Dryer,Beauty & Grooming,30.60,Florida,N/A,Navy,Spring,4.0,No,Standard,Yes,Yes,5,Credit Card,Weekly
+CUST-1493,41,Male,Boots,Footwear,90.65,Ohio,S,White,Winter,1.5,No,Express,No,No,24,Venmo,Quarterly
+CUST-1494,23,Female,Backpack,Accessories,17.65,Florida,N/A,White,Spring,5.0,No,2-Day Shipping,Yes,No,6,Debit Card,Quarterly
+CUST-1495,55,Other,Sunglasses,Accessories,18.04,Ohio,N/A,Red,Fall,4.5,No,Express,No,No,29,Cash,Bi-Weekly
+CUST-1496,40,Female,Watch,Accessories,63.35,California,N/A,Olive,Summer,4.7,No,Express,Yes,No,2,Venmo,Annually
+CUST-1497,58,FEMALE,Hat,Accessories,16.67,North Carolina,N/A,Gray,Winter,4.2,No,Free Shipping,Yes,Yes,22,PayPal,Annually
+CUST-1498,66,female,Sunglasses,Accessories,73.07,Texas,N/A,Brown,Summer,4.2,No,Free Shipping,No,No,1,Credit Card,Quarterly
+CUST-1499,67,Male,Hoodie,Clothing,104.48,Washington,M,Red,Summer,4.7,No,Standard,Yes,Yes,33,Apple Pay,Monthly
+CUST-1500,65,FEMALE,Sunglasses,Accessories,30.47,North Carolina,N/A,Blue,Fall,5.0,No,Standard,No,No,42,Venmo,Monthly
